@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:53:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:04:27 +0000</lastBuildDate>
     <item>
       <title>Simon Willison氏が提唱するコード駆動型AIイラストとBybitの巨額ハッキング事案 11-29</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news.html</guid>
       <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
       <description>Claude Codeでコード生成時の性能低下やサボタージュの可能性を示す予備ベンチマーク結果を解説します。またAIが個人の自由や思考に与える影響、Audibleの機能削除による所有権問題など最新の技術動向を網羅しています。</description>
+    </item>
+    <item>
+      <title>PocketBaseのGitHub脱退とBybitの巨額ハッキング事案から見る技術動向 11-29</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news-3.html</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <description>PocketBaseのGitHub脱退とBugStageへの移行に伴う技術的影響や、Bybitで発生した14億ドル規模のハッキング事案の報告書について解説します。またコード駆動型AIイラストレーションの有用性についても紹介します。</description>
     </item>
     <item>
       <title>WebRTCの脆弱性を突いたクレジットカード盗難とLTX-2.5による動画生成の最前線 11-28</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-19-ai-news-2.html</guid>
       <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
       <description>DaisyRose-27Bモデルによるポストトレーニングの効率化や、Microsoftが発表したコストパフォーマンス重視の7つの新AIモデルを解説します。また、Palmer Luckey氏のサイバー攻撃への警告やNginxの脆弱性情報も網羅しています。</description>
-    </item>
-    <item>
-      <title>Gemini 4 Neonの登場とSatya Nadellaが予測するAIエージェントによるWeb経済の再編 11-19</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-19-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-19-ai-news-4.html</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
-      <description> 本記事はHorizonを使いAI/LLM・バイブコーディング・Web3・スタートアップのニュースを自動収集・要約したものです。</description>
     </item>
   </channel>
 </rss>

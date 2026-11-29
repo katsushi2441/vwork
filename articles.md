@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [PocketBaseのGitHub脱退とBybitの巨額ハッキング事案から見る技術動向 11-29](2026-11-29-ai-news-3.html)
 - [Simon Willison氏が提唱するコード駆動型AIイラストとBybitの巨額ハッキング事案 11-29](2026-11-29-ai-news-2.html)
 - [Claude Codeの性能低下疑惑とAIが個人の自由に与える影響 11-29](2026-11-29-ai-news.html)
 - [UnkernelによるWebAssemblyへのLinuxカーネル移植とGoogleのDeepCrossAttention技術革新 11-28](2026-11-28-ai-news-4.html)
