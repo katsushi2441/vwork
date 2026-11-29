@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 04:04:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 10:15:21 +0000</lastBuildDate>
     <item>
       <title>Simon Willison氏が提唱するコード駆動型AIイラストとBybitの巨額ハッキング事案 11-29</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news-2.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news-2.html</guid>
       <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
       <description>Simon Willison氏が提唱するコード駆動型AIイラストの手法や、Donald Knuth氏によるソフトウェア品質への議論を解説します。また、Bybitで発生した約14億ドルのハッキング事案に関するポストモーテムの動向も紹介します。</description>
+    </item>
+    <item>
+      <title>Bybitの14億ドル規模のハッキング事案と、コード駆動型AIイラストレーションの有用性 11-29</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news-4.html</guid>
+      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
+      <description>暗号資産取引所Bybitで発生した総額14億ドルのハッキング事案に関する調査報告の動向と、コード駆動型AIイラストレーションが専用モデルより実用性が高いという最新の研究結果を詳しく解説します。</description>
     </item>
     <item>
       <title>Claude Codeの性能低下疑惑とAIが個人の自由に与える影響 11-29</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-20-ai-news.html</guid>
       <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
       <description>AnthropicのIPOに向けたAIインフラへの資金流動性や、Binanceが獲得した65億ドルの資産凍結命令など、最新の技術ニュースを解説します。Matrixの導入事例やSuperhumanのAI展開も網羅しています。</description>
-    </item>
-    <item>
-      <title>CryptoとLuckeyで読む：DaisyRose-27Bの登場とMicrosoftが示すAIコスト効率への戦略 11-19</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-19-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-19-ai-news-2.html</guid>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
-      <description>DaisyRose-27Bモデルによるポストトレーニングの効率化や、Microsoftが発表したコストパフォーマンス重視の7つの新AIモデルを解説します。また、Palmer Luckey氏のサイバー攻撃への警告やNginxの脆弱性情報も網羅しています。</description>
     </item>
   </channel>
 </rss>
