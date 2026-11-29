@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Google Geminiの利用におけるクォータ消費とアカウント停止リスクへの注意点 11-30](2026-11-30-ai-news.html)
 - [Bybitの14億ドル規模のハッキング事案と、コード駆動型AIイラストレーションの有用性 11-29](2026-11-29-ai-news-4.html)
 - [PocketBaseのGitHub脱退とBybitの巨額ハッキング事案から見る技術動向 11-29](2026-11-29-ai-news-3.html)
 - [Simon Willison氏が提唱するコード駆動型AIイラストとBybitの巨額ハッキング事案 11-29](2026-11-29-ai-news-2.html)
