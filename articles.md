@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Anthropicの暗号解読とLocalhostによるBitcoinの量子耐性強化など、AI・Web3の最前線ニュース 12-01](2026-12-01-ai-news-2.html)
 - [Gemini 4による「重みのコード化」とAppleのSiri AI戦略など最新AI動向 12-01](2026-12-01-ai-news.html)
 - [耐量子計算機暗号（PQC）の導入とClaudeによる小惑星発見：最新技術動向 11-30](2026-11-30-ai-news-4.html)
 - [Simon WillisonとClaudeが示す、AIによるソフトウェア開発と科学的発見の新時代 11-30](2026-11-30-ai-news-3.html)
