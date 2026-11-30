@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 21:51:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:03:44 +0000</lastBuildDate>
+    <item>
+      <title>Simon WillisonとClaudeが示す、AIによるソフトウェア開発と科学的発見の新時代 11-30</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news-3.html</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+      <description>Simon Willison氏が語るAIによるコーディング自動化とエンジニアの役割変化や、Claudeを用いた準惑星候補の発見など、AIがソフトウェア開発や科学的探査にもたらす最新動向を解説します。カオスエンジニアリングの重要性も紹介します。</description>
+    </item>
     <item>
       <title>TopとWhyで読む：AIによる暗号技術の突破と、堅牢なシステム構築に向けたインフラ戦略 11-30</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-20-ai-news-3.html</guid>
       <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
       <description>Gemini 4 NeonがModels Engineering Indexで第1位を獲得したニュースや、AppleによるMac向け独自AIエージェントの開発動向を解説します。さらにAnthropicの20億ドルの資金調達や最新の医療研究も紹介します。</description>
-    </item>
-    <item>
-      <title>Nvidiaのジェンセン・ファン氏を巡る疑惑とGoogle GeminiのMac操作機能など、最新AI・テック動向 11-20</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-20-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-20-ai-news-2.html</guid>
-      <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
-      <description>Nvidiaのジェンセン・ファンCEOの辞任疑惑やGoogle GeminiのMac自律操作機能など、最新のAI動向を解説します。Claudeによる物理学の難問解決やPostgreSQL 19のリリース情報も網羅しています。</description>
     </item>
   </channel>
 </rss>
