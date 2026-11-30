@@ -54,7 +54,7 @@ X-Direct でベビーカステラを焼ける機械は、サンテックの **�
 
 - [ワッフルベーカー ST-2（丸型・2連式）](https://www.exdirect.net/product/35004#ref=vibeblog-baby-castella)：直径174mm・厚さ16mmのワッフルを一度に2枚焼けます。AC100V・1480W、幅510mmです。ワッフルの専用機の中で、X-Direct でいちばん多くご注文をいただいてきた型です。
 - [ワッフルベーカー ST-1（丸型・1枚焼き）](https://www.exdirect.net/product/35003#ref=vibeblog-baby-castella)：同じ大きさのワッフルを1枚ずつ焼く卓上型です。AC100V・740W、幅255mmで、温度調節とタイマーが付いています。
-- [プチワッフルベーカー PT-2（丸型）](https://www.exdirect.net/product/35153#ref=vibeblog-baby-castella)：直径130mm・厚さ14mmの小さめのワッフルを2個焼けます。AC100V・1000W、温度は30〜200℃で調節でき、5分計のタイマー付きです。
+- [プチワッフルベーカー SPT-2（丸型）](https://www.exdirect.net/product/77383#ref=vibeblog-baby-castella)：直径130mm・厚さ14mmの小さめのワッフルを2個焼けます。AC100V・1000W、幅370mmの卓上サイズで、PT-2 の後継機種です。受注生産品です。
 
 ST-1・ST-2 は、特注で200V仕様にもできます。
 

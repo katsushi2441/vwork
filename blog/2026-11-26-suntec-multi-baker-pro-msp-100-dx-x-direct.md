@@ -78,7 +78,7 @@ X-Direct では、次のプレートを1枚ずつ買えるようにしていま�
 - **マルチベーカーPRO（MSP-100-DX）**：プレートの種類がいちばん多く、1台でメニューを広げたい方に。
 - [マルチベーカーMAX（MAX-1）](https://www.exdirect.net/product/57206#ref=vibeblog-suntec)・[MAX-2](https://www.exdirect.net/product/57207#ref=vibeblog-suntec)：一度にたくさん焼きたいお店に。
 - マルチベーカーE-MAX：クロワッサンバーやフィナンシェ・マドレーヌなど、焼き菓子のプレートが多い型です。[E-MAX-1B](https://www.exdirect.net/product/94117#ref=vibeblog-suntec) ほか。
-- [マルチベーカーMINI（MSM-1）](https://www.exdirect.net/product/46274#ref=vibeblog-suntec)・[マルチベーカーPetit（MPT-1）](https://www.exdirect.net/product/57208#ref=vibeblog-suntec)：置き場所が限られるカウンターやキッチンカーに。
+- [マルチベーカーPetit（MPT-1）](https://www.exdirect.net/product/57208#ref=vibeblog-suntec)：置き場所が限られるカウンターやキッチンカーに。
 
 焼いたあとの離型には、サンテックの [サンクリーン（離型用オイル）2kg](https://www.exdirect.net/product/85253#ref=vibeblog-suntec) が使えます。サンテックの商品で、いちばん多くご注文いただいている消耗品です。
 
