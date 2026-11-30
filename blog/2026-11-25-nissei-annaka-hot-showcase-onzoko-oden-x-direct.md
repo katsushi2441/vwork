@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/nissei-annaka-hot-showcase-onzoko-oden"
 title: "ニッセイ（アンナカ）の業務用ホットショーケース・遠赤外線温蔵庫・おでん鍋・焼き芋機を X-Direct で取り扱い開始"
 title_aixsns: "業務用の保温機器メーカー、ニッセイ（株式会社アンナカ）の商品を X-Direct で扱い始めました。ホットショーケース、遠赤外線温蔵庫、弁当温蔵庫、おでん鍋、タオルポット、カップウォーマー、焼き芋機「ほくほく君」などです"
 title_hatena: "ニッセイ ホットショーケース・温蔵庫・おでん鍋・焼き芋機"

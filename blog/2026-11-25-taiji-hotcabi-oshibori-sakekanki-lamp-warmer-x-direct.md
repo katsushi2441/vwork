@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/taiji-hotcabi-oshibori-sakekanki-lamp-warmer"
 title: "タイジのおしぼりウォーマー「ホットキャビ」・酒燗器・ランプウォーマー・クールプレートを X-Direct で96品掲載"
 title_aixsns: "業務用の保温・保冷機器のメーカー、タイジの商品を X-Direct に96品載せました。おしぼりウォーマー「ホットキャビ」、全自動酒燗器、ランプウォーマー、ビュッフェ用のクールプレートとプレートヒーター、温蔵庫「フードキャビ」、フローズンマシンなどです"
 title_hatena: "タイジ ホットキャビ・酒燗器・ランプウォーマー・クールプレート"

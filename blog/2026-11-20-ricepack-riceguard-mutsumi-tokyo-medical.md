@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/ricepack-riceguard-mutsumi-tokyo-medical"
 title: "ご飯の保温コンテナに使う吸水袋「ライスパック」「ライスガード」｜名古屋の睦化学工業と東京メディカルの炊飯用品"
 title_aixsns: "炊飯工場・給食・お弁当の現場で、炊いたご飯を保温コンテナに入れるときに使う吸水袋をまとめました。名古屋市西区の睦化学工業の「ライスパック」「魔法のシート」と、東京メディカルの「ライスガード」です。X-Direct で取り扱いを始めました"
 title_hatena: "ご飯の保温コンテナ用の吸水袋 ライスパックとライスガード"

@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/suzuki-kogyo-maki-stove-d51"
 title: "鈴木工業の薪ストーブ D-51・D-51ロクマルを X-Direct で取り扱い｜廃材ストーブと集塵機ダスタック"
 title_aixsns: "焼却炉の鈴木工業の薪ストーブ（廃材ストーブ D-51・D-51L、機関車の形の小型ストーブ D-51ロクマル 6色）と、木工所向けの集塵機ダスタック・集塵袋を X-Direct に載せました。メーカーから直接お届けします"
 title_hatena: "鈴木工業の薪ストーブ D-51・ロクマルを取り扱い開始"

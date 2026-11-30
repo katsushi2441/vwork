@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/bras-cold-drink-dispenser-jolly-extra-rakuten"
 title: "ブラス（BRAS）コールドドリンクディスペンサー JOLLY8.1G・EXTRA12.1A・EXTRA12.2A｜業務用ジュースディスペンサーを楽天より安く買える理由"
 title_aixsns: "イタリアのブラス（BRAS）の業務用コールドドリンクディスペンサー JOLLY8.1G・EXTRA12.1A・EXTRA12.2A を X-Direct で取り扱い始めました。ジュースやお茶を冷やしながら、かき混ぜて注げる機械です。JOLLY8.1G と EXTRA12.1A は楽天市場より安い価格で出しています。その理由も書きました"
 title_hatena: "ブラス コールドドリンクディスペンサー JOLLY8.1G・EXTRA12.1A"

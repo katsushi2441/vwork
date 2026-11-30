@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/shanetsu-toryo-danest-glacoat-seiwa-airless"
 title: "遮熱塗料・断熱塗料「ダンネスト」とガラス用「グラコート」｜SG化学の塗料と、塗るための精和産業のエアレス塗装機"
 title_aixsns: "名古屋の展示会で、遮熱・断熱塗料を開発しているSG化学さんにお会いしました。屋根・外壁用の「ダンネスト」、窓ガラス用の「グラコート」の特長と、ダンネストを塗るのに使える精和産業のエアレス塗装機をまとめました"
 title_hatena: "遮熱塗料ダンネストとガラス用グラコート、塗るためのエアレス塗装機"

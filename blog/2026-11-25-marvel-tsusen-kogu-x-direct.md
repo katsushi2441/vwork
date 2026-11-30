@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/marvel-tsusen-kogu"
 title: "マーベル（MARVEL）の通線工具を X-Direct で取り扱い｜スーパーイエロー・ケーブルキャッチャー・電線リール"
 title_aixsns: "電設工具のマーベル（MARVEL）の商品111点を X-Direct に載せました。通線ワイヤーのスーパーイエロー、天井裏で使うケーブルキャッチャー、ケーブルローラー、電線リール・CD管リールまで、電気工事の現場で使う工具をメーカーから直接お届けします"
 title_hatena: "マーベルの通線工具・電設工具を取り扱い開始"

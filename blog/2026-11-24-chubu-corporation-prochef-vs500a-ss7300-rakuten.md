@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/chubu-corporation-prochef-vs500a-ss7300-rakuten"
 title: "中部コーポレーション 野菜脱水機 VS-500A・キャベツスライサー SS-7300・ミニスライサー SS-350A/SS-250F・バームクーヘンオーブン BUE01B｜楽天より安く買える理由"
 title_aixsns: "三重県桑名市の中部コーポレーションの業務用調理機器「PRO CHEF」を X-Direct で取り扱い始めました。野菜脱水機 VS-500A、キャベツスライサー SS-7300、ミニスライサー SS-350A・SS-250F と専用の円盤、バームクーヘンオーブン BUE01B です。楽天市場より安い価格で出せる理由と、銀行振込の特別価格についても書きました"
 title_hatena: "中部コーポレーション PRO CHEF 野菜脱水機 VS-500A とスライサー"

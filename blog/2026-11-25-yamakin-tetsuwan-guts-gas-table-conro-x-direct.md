@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/yamakin-tetsuwan-guts-gas-table-conro"
 title: "山金（山岡金属工業）の業務用ガステーブルコンロ「鉄腕ガッツ」・焼物器「赤鬼」・焼肉器を X-Direct で193品掲載"
 title_aixsns: "業務用ガス機器メーカーの山金（山岡金属工業）の商品を、X-Direct に193品載せました。ガステーブルコンロ「鉄腕ガッツ」「ピビンパガッツ」、ガスバーナー付焼物器「赤鬼」、焼肉・鉄板焼の器具ユニット、パラソルヒーターなどです"
 title_hatena: "山金（山岡金属工業）鉄腕ガッツ・赤鬼・焼肉器ユニット"

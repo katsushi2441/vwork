@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/asahi-koki-itonokoban"
 title: "旭工機（アサヒ）の糸鋸盤と糸鋸刃を X-Direct で取り扱い｜卓上型 AF-eco・GR-700・大型 SAB-130"
 title_aixsns: "糸鋸盤のメーカー、旭工機（アサヒ）の商品57点を X-Direct に載せました。卓上型の AF-eco シリーズ、スタンド型の GR-700、業務用の SCR シリーズ、集塵装置付きの大型糸鋸盤 SAB-130 と、替えの糸鋸刃をメーカーから直接お届けします"
 title_hatena: "旭工機（アサヒ）の糸鋸盤・糸鋸刃を取り扱い開始"

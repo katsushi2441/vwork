@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/world-kitchen-tech-gyoza-ron-mizono-rakuten"
 title: "ワールドキッチンテックの電気式餃子焼器「龍」GS-1STR-N・GS-2STR-Nとアイスクリームマシン ミゾーノ 21PS・45PS｜楽天より安く買える理由"
 title_aixsns: "ワールドキッチンテックの業務用厨房機器を X-Direct で取り扱い始めました。南部鉄器の焼き板で餃子を焼く電気式餃子焼器「龍（ロン）」GS-1STR-N・GS-2STR-N と、店で作りたてのアイスクリームを出せるミゾーノ 21PS・45PS です。楽天市場より安い価格で出せている理由も書きました"
 title_hatena: "ワールドキッチンテック 餃子焼器 龍 GS-1STR-N とミゾーノ 21PS"

@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/riken-yuatsu-pump"
 title: "理研機器（RIKEN）の油圧ポンプを買うなら X-Direct｜手動・足踏・電動ポンプの選び方と、よく売れているミニプレス・シリンダ・部品"
 title_aixsns: "理研機器（RIKEN）の油圧ポンプ・油圧シリンダを、X-Direct では2012年から販売しています。手動・足踏・電動ポンプの選び方と、ミニプレスセット・シャットオフ弁・カプラなど、実際によくご注文いただいている商品をまとめました"
 title_hatena: "理研機器の油圧ポンプの選び方と、X-Direct でよく売れている商品"

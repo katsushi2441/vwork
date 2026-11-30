@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/nichiwa-denki-gyomuyo-denki-fryer"
 title: "ニチワ電機の業務用電気フライヤー・電気グリドル・包丁まな板殺菌庫を X-Direct で165品掲載"
 title_aixsns: "業務用の電気厨房機器メーカー、ニチワ電機の商品を X-Direct に165品載せました。電気フライヤー、電気グリドル、IH調理器、包丁まな板殺菌庫、食器消毒保管機、電気おでん鍋などです。新製品の包丁まな板殺菌庫 NSC シリーズや電気サラマンダーも加えました"
 title_hatena: "ニチワ電機 業務用電気フライヤー・殺菌庫・IH調理器"

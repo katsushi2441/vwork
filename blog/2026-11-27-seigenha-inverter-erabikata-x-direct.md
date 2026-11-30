@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/seigenha-inverter-erabikata"
 title: "正弦波インバーターの選び方｜12V・24V・48Vと出力W数で選ぶ、電菱・未来舎の業務用機種"
 title_aixsns: "正弦波インバーターの選び方を、バッテリーの電圧（12V・24V・48V）と出力のW数、ファンの有無、停電時の切り替えといった項目ごとにまとめました。X-Direct でご注文の多い電菱（DIASINE）と未来舎（PowerTite）の機種を、車載・太陽光の独立電源・非常用電源の用途別に紹介します"
 title_hatena: "正弦波インバーターの選び方（12V・24V・48V）"

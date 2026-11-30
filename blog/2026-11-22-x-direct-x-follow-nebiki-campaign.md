@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/x-direct-x-follow-nebiki-campaign"
 title: "工具・機械の通販 X-Direct で X フォロー値引き｜@xb_bittensor をフォローして見積もりを頼むと、通常より大きく値引き"
 title_aixsns: "工具・機械の通販サイト X-Direct の見積もり値引きキャンペーン（税別10万円以上・銀行振込）に、X フォロー特典を足しました。X の当社アカウント @xb_bittensor をフォローし、お問い合わせのときにフォローしたアカウント名をお知らせいただくと、通常より大きく値引きしたお見積書をお出しします"
 title_hatena: "X-Direct の見積もり値引きに、X フォロー特典を足しました"

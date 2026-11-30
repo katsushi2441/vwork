@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/nantsune-meat-chopper-reito-slicer"
 title: "なんつね（南常鉄工）の業務用ミートチョッパー・冷凍肉スライサー・ジャカードを X-Direct で取り扱い開始"
 title_aixsns: "食肉加工機械のメーカー、なんつね（南常鉄工）の商品を X-Direct で扱い始めました。業務用ミートチョッパーのスタンダードミンチ MS-12B・デラックスミンチ MD-22K・アルゴス、冷凍肉スライサー、焼豚スライサー、ジャカードのミートテンダライザーです"
 title_hatena: "なんつね ミートチョッパー・冷凍肉スライサー・ジャカード"

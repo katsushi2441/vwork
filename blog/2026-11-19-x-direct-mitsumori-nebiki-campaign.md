@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/x-direct-mitsumori-nebiki-campaign"
 title: "工具・機械の通販 X-Direct で見積もり値引きキャンペーン｜税別10万円以上・銀行振込なら特別値引きのお見積書をご提案"
 title_aixsns: "工具・機械の通販サイト X-Direct で、キャンペーンを始めました。ご注文の合計が税別10万円以上で、お支払いが銀行振込のお客様に、特別値引きをしたお見積書をご提案します。終了日は未定です"
 title_hatena: "X-Direct で見積もり値引きキャンペーン（税別10万円以上・銀行振込）"

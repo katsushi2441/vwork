@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/fmi-robot-coupe-magimix-kitchenaid"
 title: "エフ・エム・アイ（FMI）のロボ・クープ・マジミックス・キッチンエイド・パコジェットを X-Direct で198品掲載"
 title_aixsns: "業務用厨房機器の輸入元、エフ・エム・アイ（FMI）の商品を X-Direct に198品載せました。ロボ・クープのカッターミキサーと野菜スライサー、マジミックスのフードプロセッサー、キッチンエイドのミキサー、パコジェット、交換用の刃や盤などです"
 title_hatena: "FMI ロボ・クープ・マジミックス・キッチンエイド・パコジェット"

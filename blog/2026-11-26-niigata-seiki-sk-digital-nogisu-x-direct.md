@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/niigata-seiki-sk-digital-nogisu"
 title: "新潟精機（SK）の測定工具を X-Direct で取り扱い｜デジタルノギス・シリンダゲージ・ハイトゲージ・デュロメータ"
 title_aixsns: "測定工具の新潟精機（SK）の商品を、最新の価格表に合わせて X-Direct に載せ直しました。デジタルノギス、シリンダゲージ、ハイトゲージ、デュロメータ（硬度計）、LED拡大鏡まで、工場や検査の現場で使う測定工具をメーカーから直接お届けします"
 title_hatena: "新潟精機（SK）の測定工具を取り扱い"

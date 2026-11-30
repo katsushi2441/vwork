@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/kojima-kogyo-taitetsu-hikishimeki"
 title: "小島鋼業の帯鉄引締機・バンド引締機を X-Direct で｜KK34・KK4E・KK220E など、長くご注文をいただいてきた荷造り工具"
 title_aixsns: "荷造り工具の小島鋼業の商品から、X-Direct でこれまでよくご注文をいただいてきたものを紹介します。帯鉄（スチールバンド）を締める KK34、エステルバンドを締める KK4E、エステルバンド用封緘機 KK220E、PPバンド用の KK4・KK220、帯鉄封緘機やシールまで"
 title_hatena: "小島鋼業の帯鉄引締機・バンド引締機"

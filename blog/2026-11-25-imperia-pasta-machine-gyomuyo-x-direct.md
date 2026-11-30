@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/imperia-pasta-machine-gyomuyo"
 title: "インペリアの業務用パスタマシン（手動 R-220・電動 PRO-220・RBT-220・パスタプレスト720）を X-Direct で取り扱い開始"
 title_aixsns: "イタリアのパスタマシンメーカー、インペリアの商品を X-Direct で扱い始めました。手動式の SP-150・R-220、電動式の PRO-220・RBT-220・パスタプレスト720 と、麺の幅を変えるカッターなどです"
 title_hatena: "インペリア パスタマシン R-220・PRO-220・RBT-220"

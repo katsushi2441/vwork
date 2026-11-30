@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/ac-jido-kirikaeki-act-102b-miraisha"
 title: "AC自動切替器 ACT-102B（未来舎 PowerTite）｜商用電源とインバーターを自動で切り替える使い方と活用事例"
 title_aixsns: "停電したら蓄電池に、バッテリーが減ったら商用電源に。AC100V を自動で切り替える未来舎（PowerTite）の AC自動切替器 ACT-102B の仕組みと、停電対策・オフグリッド太陽光・キャンピングカーでの使い方をまとめました。X-Direct でよくご注文いただく商品です"
 title_hatena: "商用電源とインバーターを自動で切り替える ACT-102B の使い方"
