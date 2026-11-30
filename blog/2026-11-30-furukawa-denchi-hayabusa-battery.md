@@ -19,6 +19,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーの歴史を調べていて、驚いたことがあります。小惑星探査機「はやぶさ」に積まれていたリチウムイオン電池を作ったのは、**古河電池** でした。X-Direct で、非常用の電源や火災報知器の予備電源の鉛蓄電池を扱っている、あの古河電池です。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「はやぶさの電池」。小惑星に近づく探査機の背景に大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/aa57ef0de59b49b5.jpg)](https://kurage.exbridge.jp/kuragev.php?id=aa57ef0de59b49b5#ref=vibeblog-furukawa-hayabusa)
+
+- [Kurage の紹介ショート「はやぶさの電池を作った日本のメーカー」（1分）](https://kurage.exbridge.jp/kuragev.php?id=aa57ef0de59b49b5#ref=vibeblog-furukawa-hayabusa)
+
 ## 「はやぶさ」のリチウムイオン電池を作ったのは古河電池
 
 「はやぶさ」は、2003年5月に打ち上げられた JAXA（宇宙航空研究開発機構）の小惑星探査機です。小惑星イトカワに着陸してかけらを採り、2010年に地球に帰ってきました。
@@ -49,6 +57,8 @@ X-Direct で扱っているメーカーの歴史を調べていて、驚いた�
 ## 同じ古河電池の、地上で働く電池
 
 宇宙の電池を作るメーカーは、地上でも、止まってはいけない設備の電池を作っています。停電のときに通信機器や非常用照明、火災報知器を動かし続けるための、**小形制御弁式鉛蓄電池** です。X-Direct では、古河電池の小形制御弁式鉛蓄電池と、火災報知器の受信機用の蓄電池をあわせて36品扱っています。
+
+<div style="max-width:320px;margin:12px auto"><img src="https://www.exdirect.net/img/furukawa_745833eeb8.jpg" alt="古河電池 小形制御弁式鉛蓄電池 FLHシリーズ" style="width:100%;height:auto;border-radius:8px"></div>
 
 - [FLH12650（FLHシリーズ・超長寿命品・12V/65Ah）](https://www.exdirect.net/product/89920#ref=vibeblog-furukawa-hayabusa)：期待寿命は約13年です。通信機器や防犯システム、光通信システムのバックアップ電源など、交換の手間を減らしたい設備に使われています。
 - [FML1270（FMLシリーズ・長寿命品・12V/7Ah）](https://www.exdirect.net/product/89912#ref=vibeblog-furukawa-hayabusa)：スタンバイ用途で約6年の期待寿命があります。他社の RE7-12・HF7-12 と同じクラスの12V7Ah級です。
