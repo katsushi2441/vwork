@@ -20,6 +20,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーのことを調べていて、驚いた数字があります。工事現場で使う、トラックで運べるエンジン発電機の国内シェアを、**デンヨー** は約7割と説明しているのです。X-Direct で、発電機や溶接機を扱っている、あのデンヨーです。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「発電機シェア7割」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/98ac336a2629523c.jpg)](https://kurage.exbridge.jp/kuragev.php?id=98ac336a2629523c#ref=vibeblog-denyo-share)
+
+- [Kurage の紹介ショート「デンヨーの発電機は工事現場で国内シェア約7割と同社」（1分）](https://kurage.exbridge.jp/kuragev.php?id=98ac336a2629523c#ref=vibeblog-denyo-share)
+
 ## 工事現場で使う発電機の、国内シェアは約7割
 
 デンヨーの2027年3月期 中間期の決算説明資料には、製品ごとの国内シェアが載っています。どれも同社の調べによる、5年の平均です。

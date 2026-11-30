@@ -20,6 +20,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーのことを調べていて、知らなかったことがありました。**オリオン機械** の真空ポンプが、国の後援する「省エネ大賞」を受けていたのです。X-Direct で、ドライポンプやエアードライヤー、チラーを扱っている、あのオリオン機械です。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「真空ポンプが受賞」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/abccae2286b8c7ea.jpg)](https://kurage.exbridge.jp/kuragev.php?id=abccae2286b8c7ea#ref=vibeblog-orion-shoene)
+
+- [Kurage の紹介ショート「オリオン機械の真空ポンプが省エネ大賞」（1分）](https://kurage.exbridge.jp/kuragev.php?id=abccae2286b8c7ea#ref=vibeblog-orion-shoene)
+
 ## オリオン機械の「KCEシリーズ」が省エネ大賞の中小企業庁長官賞に
 
 省エネ大賞は、一般財団法人 省エネルギーセンターが主催し、経済産業省が後援している表彰です。省エネや脱炭素の取り組みと、省エネ性に優れた製品やビジネスモデルを選んで表彰しています。

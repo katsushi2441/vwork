@@ -20,6 +20,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーの歴史を調べていて、驚いたことがあります。カフェや飲食店の厨房でよく見かけるブレンダーの **バイタミックス**（Vitamix）は、テレビで商品を実演して売る「インフォマーシャル」を最初に流した会社だと、自社の歴史に書いています。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「テレビ通販の始まり」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/305d10ab8cc848c8.jpg)](https://kurage.exbridge.jp/kuragev.php?id=305d10ab8cc848c8#ref=vibeblog-vitamix-infomercial)
+
+- [Kurage の紹介ショート「「世界初のインフォマーシャル」を流したメーカー」（1分）](https://kurage.exbridge.jp/kuragev.php?id=305d10ab8cc848c8#ref=vibeblog-vitamix-infomercial)
+
 ## 1949年、「世界初のインフォマーシャル」
 
 バイタミックスの公式サイトの「Company History」によると、1949年、創業者の息子のビル・バーナードが父を説得して、オハイオ州クリーブランドのテレビ局 WEWS で **30分のインフォマーシャル** を流しました。同社はこれを「first-of-its-kind（初めての種類の）」番組と書き、年表の見出しには「World's First Infomercial（世界初のインフォマーシャル）」と載せています。

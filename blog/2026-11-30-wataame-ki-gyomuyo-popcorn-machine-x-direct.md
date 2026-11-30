@@ -24,6 +24,14 @@ permalink: /blog/2026-11-30-wataame-ki-gyomuyo-popcorn-machine-x-direct.html
 
 - [X-Direct のサンテックの商品一覧](https://www.exdirect.net/maker/suntec#ref=vibeblog-wataame)
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「業務用の綿菓子機」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/fa5321a4b7c19f30.jpg)](https://kurage.exbridge.jp/kuragev.php?id=fa5321a4b7c19f30#ref=vibeblog-wataame)
+
+- [Kurage の紹介ショート「業務用の綿菓子機（わたあめ機）とポップコーンマシーン」（1分）](https://kurage.exbridge.jp/kuragev.php?id=fa5321a4b7c19f30#ref=vibeblog-wataame)
+
 ## 業務用の綿菓子機は、まず「1分に何本作れるか」で選ぶ
 
 わたあめは、温めた機械の中心にザラメを入れ、回転で飛び出した糸状の砂糖を割り箸に巻き取って作ります。業務用の綿菓子機を選ぶときに、いちばん差が出るのは **1分あたりに作れる本数（標準能力）** です。行列ができそうなイベントでは、ここで待ち時間が変わります。

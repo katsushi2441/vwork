@@ -20,6 +20,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーの歴史を調べていて、驚いたことがあります。オイルを使わない「スクロールコンプレッサ」を、世界で初めて商品にしたのは **アネスト岩田** だと、同社は紹介しています。X-Direct で、塗装ブースの水に入れる処理剤「スラッジキラー」を扱っている、あのアネスト岩田です。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「世界初と同社が説明」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/2deb67b51d50f960.jpg)](https://kurage.exbridge.jp/kuragev.php?id=2deb67b51d50f960#ref=vibeblog-anest-scroll)
+
+- [Kurage の紹介ショート「アネスト岩田「世界初」のオイルフリースクロールコンプレッサ」（1分）](https://kurage.exbridge.jp/kuragev.php?id=2deb67b51d50f960#ref=vibeblog-anest-scroll)
+
 ## 1991年、世界初のオイルフリースクロールコンプレッサを発売
 
 アネスト岩田は、塗装の機械と、空気を圧縮するコンプレッサを手がけてきたメーカーです。

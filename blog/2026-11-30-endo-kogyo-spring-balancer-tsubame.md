@@ -20,6 +20,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーの歴史を調べていて、驚いたことがあります。工場の天井から工具を吊るしておく「スプリングバランサー」で知られる **遠藤工業**（新潟県燕市）は、もともと銅器と洋食器を作っていた会社でした。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「洋食器から工具へ」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/9c7bca514de7a793.jpg)](https://kurage.exbridge.jp/kuragev.php?id=9c7bca514de7a793#ref=vibeblog-endo-kogyo)
+
+- [Kurage の紹介ショート「遠藤工業は燕の洋食器メーカーだった」（1分）](https://kurage.exbridge.jp/kuragev.php?id=9c7bca514de7a793#ref=vibeblog-endo-kogyo)
+
 ## 国内シェア9割超といわれる、スプリングバランサーのメーカー
 
 スプリングバランサーは、ゼンマイの力で工具の重さを打ち消す道具です。天井やレールから工具を吊るしておくと、作業する人は重さをほとんど感じずに工具を動かせて、手を離せば工具は上に戻ります。電気は使いません。

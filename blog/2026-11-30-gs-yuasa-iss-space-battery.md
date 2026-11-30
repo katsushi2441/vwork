@@ -20,6 +20,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーの歴史を調べていて、驚いたことがあります。いま地球の上空を回っている国際宇宙ステーション（ISS）の電池には、**GSユアサ** グループのリチウムイオン電池が使われていました。X-Direct で、UPS（無停電電源装置）の交換用バッテリーや、防災設備の鉛蓄電池を扱っている、あの GSユアサです。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「宇宙基地を動かす電池」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/6cf4d2757a76fa1c.jpg)](https://kurage.exbridge.jp/kuragev.php?id=6cf4d2757a76fa1c#ref=vibeblog-gs-yuasa)
+
+- [Kurage の紹介ショート「国際宇宙ステーションの電池を作った日本のメーカー」（1分）](https://kurage.exbridge.jp/kuragev.php?id=6cf4d2757a76fa1c#ref=vibeblog-gs-yuasa)
+
 ## 国際宇宙ステーションの電池48台を、GSユアサの電池24台に置き換えた
 
 GSユアサが2020年5月に出したニュースリリースによると、JAXA（宇宙航空研究開発機構）は2012年に、ISS の新しい世代の電池に、GSユアサグループのジーエス・ユアサ テクノロジーのリチウムイオン電池（セル）を採用しました。

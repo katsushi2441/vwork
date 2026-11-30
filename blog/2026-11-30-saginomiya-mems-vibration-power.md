@@ -20,6 +20,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーの歴史を調べていて、驚いたことがあります。冷凍機や空調機の圧力スイッチで知られる **鷺宮製作所** は、機械や建物のまわりにある小さな揺れから電気を作る部品を研究していて、その研究で **経済産業大臣賞** を受けていました。X-Direct で、圧力スイッチや温度スイッチを扱っている、あの鷺宮製作所です。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「揺れで発電」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/677778e581a45e4f.jpg)](https://kurage.exbridge.jp/kuragev.php?id=677778e581a45e4f#ref=vibeblog-saginomiya-mems)
+
+- [Kurage の紹介ショート「揺れで発電する小さな部品で経済産業大臣賞」（1分）](https://kurage.exbridge.jp/kuragev.php?id=677778e581a45e4f#ref=vibeblog-saginomiya-mems)
+
 ## まわりの揺れで発電する部品で、経済産業大臣賞
 
 鷺宮製作所の沿革によると、2019年、同社のR&Dセンターの研究テーマ「未利用環境振動でIoTセンサが駆動するMEMSエナジーハーベスタ」が、**第33回独創性を拓く先端技術大賞で経済産業大臣賞** を受けました。

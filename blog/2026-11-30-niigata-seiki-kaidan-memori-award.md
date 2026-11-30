@@ -20,6 +20,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーの歴史を調べていて、驚いたことがあります。新潟県三条市の測定工具メーカー、**新潟精機（SK）** の小さな金属のスケールが、2025年に **経済産業大臣賞** を受けていました。X-Direct で、ノギスやハイトゲージ、スケールなどを扱っている、あの新潟精機です。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「78社の頂点」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/9f73c08c10a2f227.jpg)](https://kurage.exbridge.jp/kuragev.php?id=9f73c08c10a2f227#ref=vibeblog-sk-kaidan)
+
+- [Kurage の紹介ショート「78社の頂点・経済産業大臣賞のスケール」（1分）](https://kurage.exbridge.jp/kuragev.php?id=9f73c08c10a2f227#ref=vibeblog-sk-kaidan)
+
 ## 78社の中から最高賞の経済産業大臣賞
 
 新潟精機が2025年8月に出した発表によると、同社の「フック付スケール 快段目盛 両面 HSD-15KD」が、第61回 JAPAN DIY HOMECENTER SHOW 2025 の新商品コンテストで、**参加企業78社の中の最高賞である経済産業大臣賞** を受けました。

@@ -20,6 +20,14 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 X-Direct で扱っているメーカーの歴史を調べていて、驚いたことがあります。庭の水やりに使うホースリールと、台所の蛇口一体型浄水器で、ドイツの有名なデザイン賞を2つ、同じ年に受賞したメーカーがありました。福岡県北九州市の **タカギ** です。X-Direct で、散水ホースや水やりタイマーを扱っている、あのタカギです。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「ドイツで2冠」。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/8dd2cdf6ed0e1f80.jpg)](https://kurage.exbridge.jp/kuragev.php?id=8dd2cdf6ed0e1f80#ref=vibeblog-takagi)
+
+- [Kurage の紹介ショート「ホースリールがドイツのデザイン賞を2つ同時受賞」（1分）](https://kurage.exbridge.jp/kuragev.php?id=8dd2cdf6ed0e1f80#ref=vibeblog-takagi)
+
 ## タカギのホースリールと浄水器が、ドイツの2つのデザイン賞を受賞
 
 2021年6月1日にタカギが出した報道発表によると、同社のハイエンドホースリール「VTYGG100」と、蛇口一体型浄水器「LS」が、「iF DESIGN AWARD 2021」と「Red Dot Award 2021」をそろって受賞しました。
