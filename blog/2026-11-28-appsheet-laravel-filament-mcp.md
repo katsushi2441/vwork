@@ -7,8 +7,8 @@ tags: [AppSheet, Laravel, Filament, MCP, 業務アプリ, ノーコード, AIシ
 description: "AppSheet や kintone は利用する人数に応じて料金がかかり、データも外のクラウドに置きます。MITライセンスの Laravel と Filament で業務アプリの土台を作り、MCP で Claude・ChatGPT・Copilot などのAIがつながる形にすると、AIに頼むだけで表ができ、メールから登録し、集計までできます。まだ作っていない構想を、画面イメージ付きでまとめました。"
 seo_title: "AppSheetの料金が気になる会社へ｜Laravel Filament と MCP の業務アプリ"
 head_keyword: "AppSheet 料金"
-og_stat: "AppSheetの代わりを考える"
-og_stat_label: "Laravel Filament × MCP で、AIが作る業務アプリ"
+og_stat: "AppSheet 料金"
+og_stat_label: "代わりに Laravel Filament × MCP"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-11-28
 layout: default
