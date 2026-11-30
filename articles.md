@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [耐量子計算機暗号（PQC）の導入とClaudeによる小惑星発見：最新技術動向 11-30](2026-11-30-ai-news-4.html)
 - [Simon WillisonとClaudeが示す、AIによるソフトウェア開発と科学的発見の新時代 11-30](2026-11-30-ai-news-3.html)
 - [TopとWhyで読む：AIによる暗号技術の突破と、堅牢なシステム構築に向けたインフラ戦略 11-30](2026-11-30-ai-news-2.html)
 - [Google Geminiの利用におけるクォータ消費とアカウント停止リスクへの注意点 11-30](2026-11-30-ai-news.html)
