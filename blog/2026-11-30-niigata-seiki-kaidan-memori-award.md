@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/niigata-seiki-kaidan-memori-award"
 title: "新潟精機（SK）の快段目盛が経済産業大臣賞｜階段状の目盛で読み違えにくいスケール"
 title_aixsns: "測定工具の新潟精機（SK）の「フック付スケール 快段目盛 両面」が、2025年の JAPAN DIY HOMECENTER SHOW の新商品コンテストで、参加78社の中の最高賞、経済産業大臣賞を受けました。目盛を階段の形に並べた「快段目盛」は、もとは目盛が読みにくくなった年配の作業者のために作られたものでした。X-Direct で扱っている快段目盛の測定工具とあわせて紹介します"
 title_hatena: "新潟精機（SK）の快段目盛が経済産業大臣賞"

@@ -1,4 +1,5 @@
 ---
+moved_to: "https://www.exdirect.net/guide/takagi-design-award-hose-reel"
 title: "タカギのホースリールと浄水器は、ドイツの2つのデザイン賞を同じ年に受賞していた｜特許庁の知財功労賞も"
 title_aixsns: "北九州市のタカギが作ったアルミ合金のホースリール「VTYGG100」と、スリムな蛇口一体型浄水器「LS」は、2021年にドイツの iF DESIGN AWARD と Red Dot Award をそろって受賞しました。前の年には特許庁の知財功労賞も受けています。同じタカギの散水ホースや水やりタイマーも紹介します"
 title_hatena: "タカギのホースリールと浄水器は、ドイツの2つのデザイン賞を同じ年に受賞していた"
