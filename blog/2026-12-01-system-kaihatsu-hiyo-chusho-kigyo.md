@@ -19,6 +19,14 @@ permalink: /blog/2026-12-01-system-kaihatsu-hiyo-chusho-kigyo.html
 
 その立場から、中小企業のシステム開発について、ずっと考えていることがあります。中小企業が、システム開発会社に高い費用を払ってシステムを頼む意味が、私にはもう分からなくなっています。その理由を書きます。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「会社員より稼げる」。夜の部屋で画面に向かう技術者の背景に大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/465d580c2ea571c9.jpg)](https://kurage.exbridge.jp/kuragev.php?id=465d580c2ea571c9#ref=vibeblog-ai-engineer-nenshu)
+
+- [Kurage の紹介ショート「AIエンジニアの年収は会社員より稼げる」（1分）](https://kurage.exbridge.jp/kuragev.php?id=465d580c2ea571c9#ref=vibeblog-ai-engineer-nenshu)
+
 ## AI をいちばんうまく使いこなせるのは、AIエンジニア
 
 AI をいちばんうまく使いこなせる人のひとつは、AIエンジニアです。AI を使えば、システムを作る時間は1/30〜1/50になります。1人でこなせる仕事の量が、まったく変わりました。
