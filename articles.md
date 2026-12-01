@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [OpenAIの歴史的謎解明とAnthropicによる暗号技術への警鐘：AI進化の光と影 12-01](2026-12-01-ai-news-4.html)
 - [Nvidiaのチップ管理強化とGoogleのAI学習方針転換：技術と規制の最前線 12-01](2026-12-01-ai-news-3.html)
 - [Anthropicの暗号解読とLocalhostによるBitcoinの量子耐性強化など、AI・Web3の最前線ニュース 12-01](2026-12-01-ai-news-2.html)
 - [Gemini 4による「重みのコード化」とAppleのSiri AI戦略など最新AI動向 12-01](2026-12-01-ai-news.html)

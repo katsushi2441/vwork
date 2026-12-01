@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 04:01:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 10:12:10 +0000</lastBuildDate>
+    <item>
+      <title>OpenAIの歴史的謎解明とAnthropicによる暗号技術への警鐘：AI進化の光と影 12-01</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-01-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-01-ai-news-4.html</guid>
+      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Anthropicによる格子暗号の調査結果やOpenAIのペース配分への同調など、最新のAI動向を解説します。Granite Docling V2やOlmicroの登場、Hugging Faceのレポートから技術進化の光と影を詳述します。</description>
+    </item>
     <item>
       <title>Nvidiaのチップ管理強化とGoogleのAI学習方針転換：技術と規制の最前線 12-01</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-01-ai-news-3.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-22-ai-news-2.html</guid>
       <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
       <description>Inkling-2-Miniを5.4GBのメモリで動作させる量子化手法や、Chainflipで発生した約486万ドルの流出疑惑など、最新のAI技術とWeb3セキュリティに関する動向を解説します。エッジAIの最適化やDeFiのリスクについても触れています。</description>
-    </item>
-    <item>
-      <title>Fairmintが挑むSECの実験とKalshiを巡る規制の最前線 11-21</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-21-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-21-ai-news-3.html</guid>
-      <pubDate>Sat, 21 Nov 2026 09:00:00 +0000</pubDate>
-      <description>FairmintがSECの監督下でCantonネットワーク上での証券トークン化取引場を開設する計画や、予測市場プラットフォームKalshiの規制対応など、Web3と金融規制の最前線の動向を解説します。</description>
     </item>
   </channel>
 </rss>
