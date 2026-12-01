@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [UpholdがDLT Financeを買収：欧州の規制対応型トークン化証券市場への進出を加速 12-02](2026-12-02-ai-news.html)
 - [OpenAIの歴史的謎解明とAnthropicによる暗号技術への警鐘：AI進化の光と影 12-01](2026-12-01-ai-news-4.html)
 - [Nvidiaのチップ管理強化とGoogleのAI学習方針転換：技術と規制の最前線 12-01](2026-12-01-ai-news-3.html)
 - [Anthropicの暗号解読とLocalhostによるBitcoinの量子耐性強化など、AI・Web3の最前線ニュース 12-01](2026-12-01-ai-news-2.html)

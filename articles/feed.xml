@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 10:12:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:39:46 +0000</lastBuildDate>
+    <item>
+      <title>UpholdがDLT Financeを買収：欧州の規制対応型トークン化証券市場への進出を加速 12-02</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news.html</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <description>暗号資産プラットフォームのUpholdがDLT Financeを買収しました。この買収により、高度な規制が求められる欧州のトークン化証券市場における存在感を高め、同地域でのサービス提供を大幅に強化する方針です。</description>
+    </item>
     <item>
       <title>OpenAIの歴史的謎解明とAnthropicによる暗号技術への警鐘：AI進化の光と影 12-01</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-01-ai-news-4.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-22-ai-news-4.html</guid>
       <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
       <description>リーマン仮説の簡潔な検証に向けた進展や、SignalがAI監視対策としてスクリーンショットを制限する動向を紹介します。また、トヨタ等の部品標準化やNVIDIAの二面性など、最新の技術とプライバシーに関するニュースを解説します。</description>
-    </item>
-    <item>
-      <title>Inkling-2-Miniの軽量化とChainflipの大規模な流出事件から見る技術動向 11-22</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-22-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-22-ai-news-2.html</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
-      <description>Inkling-2-Miniを5.4GBのメモリで動作させる量子化手法や、Chainflipで発生した約486万ドルの流出疑惑など、最新のAI技術とWeb3セキュリティに関する動向を解説します。エッジAIの最適化やDeFiのリスクについても触れています。</description>
     </item>
   </channel>
 </rss>
