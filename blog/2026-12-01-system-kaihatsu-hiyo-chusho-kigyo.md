@@ -19,6 +19,14 @@ permalink: /blog/2026-12-01-system-kaihatsu-hiyo-chusho-kigyo.html
 
 先に結論を書きます。**中小企業が、システム開発会社に高い費用を払ってシステムを頼む意味は、もう無い**と私は考えています。AI を使いこなす優秀なエンジニアは、そこにはほとんどいないからです。高い費用で開発会社に頼むより、AI ソロ企業やフリーランスの AIエンジニアに直接頼むほうが、費用対効果はずっと高くなります。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の話を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「頼む意味は、もう無い」。夜の部屋で画面に向かう技術者の背景に大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/c08c6cc973d75b60.jpg)](https://kurage.exbridge.jp/kuragev.php?id=c08c6cc973d75b60#ref=vibeblog-system-hiyo)
+
+- [Kurage の紹介ショート「中小企業がシステム開発会社に高い費用を払う意味は、もう無い」（1分）](https://kurage.exbridge.jp/kuragev.php?id=c08c6cc973d75b60#ref=vibeblog-system-hiyo)
+
 ## 中小企業がシステム開発会社に高い費用を払う意味は、もう無い
 
 中小企業がシステム開発会社やWeb制作会社にシステムを頼むと、数百万円の見積もりになることも珍しくありません。
