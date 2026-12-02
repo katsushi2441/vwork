@@ -6,7 +6,7 @@ topics: ["vaultwarden", "パスワード管理", "docker", "oss", "セキュリ�
 description: "パスワード管理のオープンソース Vaultwarden（1.37.5）を Docker と Caddy の HTTPS で自社のサーバーに立て、架空の会社のデータで確かめた記録です。経理と営業でお互いの共有が見えないこと、閲覧のみの権限でもパスワードは取り出せること、2段階認証を組織で必須にすると未設定の社員が即時に外れて自動では戻らないこと、Shift_JIS の CSV が文字化けしたまま入ることなど、移行と運用の落とし穴を実測でまとめました。"
 seo_title: "Vaultwarden を Docker で自社に立てる日本語手順｜部署ごとの共有"
 head_keyword: "vaultwarden docker"
-og_stat: "Vaultwarden を Docker で"
+og_stat: "Vaultwarden の使い方"
 og_stat_label: "部署ごとの共有と退職者・移行の落とし穴"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 title_hatena: "Vaultwarden で2段階認証を組織の必須にしたら、未設定の社員3人がその場で共有から外れた話"
