@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 20:38:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 21:14:20 +0000</lastBuildDate>
+    <item>
+      <title>RustDesk の使い方を自社サーバーで｜中継サーバー hbbs/hbbr を立てて、社員と取引先のPCをつなぐまでに確かめたこと</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-rustdesk-jisha-server-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-rustdesk-jisha-server-nihongo-dounyu-kit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>リモートデスクトップのオープンソース RustDesk の中継サーバー（hbbs/hbbr 1.1.16）を自社のサーバーに立て、クライアント 1.5.3 を2台つないで確かめた記録です。hbbr は -k _ を付けないと鍵を確かめないこと、操作される側の鍵だけが違うと直結ではつながり中継のときだけ「接続中...」で止まること、設定ファイルを複製して配ると ID と固定パスワードが使えなくなること、鍵を退避してあればサーバーを作り直しても配ったPCに触らずに済むことを、実測でまとめました。</description>
+    </item>
     <item>
       <title>文書管理システム paperless-ngx を日本語の請求書・契約書で使う｜書類の電子化を自社サーバーで回す組み方と導入キット</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-paperless-ngx-bunsho-kanri-nihongo-dounyu-kit.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-24-ai-news-3.html</guid>
       <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
       <description>NvidiaのJensen Huang氏再任やAnthropicによるAIエージェント「Claude Ship」の発表など、最新のテック動向をまとめました。Ladybirdブラウザのアルファ版公開やRoboTrackの技術解説も網羅しています。</description>
-    </item>
-    <item>
-      <title>Datasetteで読む：AnthropicのClaude Ship登場とNVIDIAによるジェンセン・ファンCEO再任で揺れるAI… 11-24</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-24-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-24-ai-news-4.html</guid>
-      <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
-      <description>AnthropicがAIエージェントによるコード修正と承認を実現するClaude Shipを発表しました。またNVIDIAのジェンセン・ファンCEO再任や、新ブラウザLadybird、ロボット技術RoboTrackなどの最新動向を解説します。</description>
     </item>
   </channel>
 </rss>
