@@ -20,6 +20,10 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Excalidraw の使い方を自社サーバーで｜公式のままだと社外へ通信するホワイトボードを、宛先の差し替えで社外0件・日本語100%にした記録](2026-12-03-excalidraw-nihongo-dounyu-kit.html)
+- [Vaultwarden を Docker で自社に立てる｜部署ごとのパスワード共有・退職者・2段階認証の必須化・移行で確かめたこと](2026-12-03-vaultwarden-nihongo-dounyu-kit.html)
+- [Penpot の使い方を自社サーバーで｜日本語の書き出しが豆腐になる・社外に出さない設定・取引先の招待まで確かめたこと](2026-12-03-penpot-nihongo-dounyu-kit.html)
+- [AnythingLLM の使い方を自社サーバーで｜社内文書に日本語で答えさせるまでに、埋め込み・作り話・思考型モデルで確かめたこと](2026-12-03-anythingllm-nihongo-dounyu-kit.html)
 - [Apache Guacamole を自社に立てる｜ブラウザだけで社内のPC・サーバーに SSH・RDP・VNC でつなぐまでに確かめたこと](2026-12-03-apache-guacamole-nihongo-dounyu-kit.html)
 - [NSAの耐量子暗号移行勧告とNVIDIAジェンセン・ファンCEOの証言から見る技術安全保障 12-03](2026-12-03-ai-news-2.html)
 - [RustDesk の使い方を自社サーバーで｜中継サーバー hbbs/hbbr を立てて、社員と取引先のPCをつなぐまでに確かめたこと](2026-12-03-rustdesk-jisha-server-nihongo-dounyu-kit.html)

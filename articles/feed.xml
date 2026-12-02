@@ -6,13 +6,27 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 21:54:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:48:41 +0000</lastBuildDate>
+    <item>
+      <title>Excalidraw の使い方を自社サーバーで｜公式のままだと社外へ通信するホワイトボードを、宛先の差し替えで社外0件・日本語100%にした記録</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-excalidraw-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-excalidraw-nihongo-dounyu-kit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>手書き風のホワイトボードのオープンソース Excalidraw を自社のサーバーに立てて確かめた記録です。公式のイメージのままだと共有リンクは excalidraw.com に、共同編集は Firebase に向かい、開くだけで書体の配信と解析にも通信すること、宛先を自社に差し替えて一通り操作した通信193件のうち社外に届いたのが0件だったこと、日本語の訳が78.8%で言語の一覧に出ないのを100%にしたことを、実測でまとめました。</description>
+    </item>
     <item>
       <title>RustDesk の使い方を自社サーバーで｜中継サーバー hbbs/hbbr を立てて、社員と取引先のPCをつなぐまでに確かめたこと</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-rustdesk-jisha-server-nihongo-dounyu-kit.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-rustdesk-jisha-server-nihongo-dounyu-kit.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>リモートデスクトップのオープンソース RustDesk の中継サーバー（hbbs/hbbr 1.1.16）を自社のサーバーに立て、クライアント 1.5.3 を2台つないで確かめた記録です。hbbr は -k _ を付けないと鍵を確かめないこと、操作される側の鍵だけが違うと直結ではつながり中継のときだけ「接続中...」で止まること、設定ファイルを複製して配ると ID と固定パスワードが使えなくなること、鍵を退避してあればサーバーを作り直しても配ったPCに触らずに済むことを、実測でまとめました。</description>
+    </item>
+    <item>
+      <title>Vaultwarden を Docker で自社に立てる｜部署ごとのパスワード共有・退職者・2段階認証の必須化・移行で確かめたこと</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-vaultwarden-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-vaultwarden-nihongo-dounyu-kit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>パスワード管理のオープンソース Vaultwarden（1.37.5）を Docker と Caddy の HTTPS で自社のサーバーに立て、架空の会社のデータで確かめた記録です。経理と営業でお互いの共有が見えないこと、閲覧のみの権限でもパスワードは取り出せること、2段階認証を組織で必須にすると未設定の社員が即時に外れて自動では戻らないこと、Shift_JIS の CSV が文字化けしたまま入ることなど、移行と運用の落とし穴を実測でまとめました。</description>
     </item>
     <item>
       <title>Apache Guacamole を自社に立てる｜ブラウザだけで社内のPC・サーバーに SSH・RDP・VNC でつなぐまでに確かめたこと</title>
@@ -27,6 +41,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-paperless-ngx-bunsho-kanri-nihongo-dounyu-kit.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>文書管理のオープンソース paperless-ngx（GPL-3.0）を公式イメージ＋PostgreSQL 18＋Tika＋Gotenberg で立て、日本語の請求書・契約書で実測しました。日本語の全文検索は追加設定なしで効き、複合語の一部でも引けます。一方で日本語OCRは3か所の設定が要り、縦書きの指定ミスと jpn+eng はエラーを出さずに読めなくなります。罫線のある請求書の本文の正答率はページ分割 6 で60.0%、3 で91.7%。自動分類は一致方法を正規表現にしないと日本語で当たりません。書類の種類・取引先・タグ・保存パスの決め方、複合機・メールからの取り込み、権限、バックアップの組み方と、日本の書類12種類の分類定義を導入キットにしました。</description>
+    </item>
+    <item>
+      <title>Penpot の使い方を自社サーバーで｜日本語の書き出しが豆腐になる・社外に出さない設定・取引先の招待まで確かめたこと</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-penpot-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-penpot-nihongo-dounyu-kit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>ブラウザで使うオープンソースのデザイン・試作のシステム Penpot（2.19.5）を自社のサーバーに立てて確かめた記録です。画面の日本語は97.2%でもメール17種類は英語のままなこと、既定の書体のままだと PNG・PDF に書き出したときに「𠮷」が豆腐になること、社外に出さない設定でブラウザの要求164件がすべて自社宛てになったこと、取引先を閲覧者で招待したときにできること・できないことを、実測でまとめました。</description>
     </item>
     <item>
       <title>Modelで読む：CellGemmaの登場とAWSによるAnthropic Claudeのオンプレミス対応など、進化するAIインフラと… 12-03</title>
@@ -55,6 +76,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-krayin-crm-oss-nihongo-dounyu-kit.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>オープンソースの CRM「Krayin」（MITライセンス・Laravel 12系）を、共有レンタルサーバーのサブディレクトリに日本語で立てた記録です。PHP 8.3.33・MySQL 8.4.8 で確認しました。公式手順どおり public/index.php を入口にすると SCRIPT_NAME がずれて全ルートが404、標準の public/.htaccess は Options の行で500、表示言語は .env の APP_LOCALE ではなく DB の core_config、通貨は逆に .env の APP_CURRENCY。当社が訳した日本語ファイル2,392キー、本番で動いている .htaccess と入口の index.php、落とし穴11個をまとめて導入キットにしました。</description>
+    </item>
+    <item>
+      <title>AnythingLLM の使い方を自社サーバーで｜社内文書に日本語で答えさせるまでに、埋め込み・作り話・思考型モデルで確かめたこと</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-anythingllm-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-anythingllm-nihongo-dounyu-kit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>社内文書に答える AI のオープンソース AnythingLLM（1.20.0）を、自社のサーバーと社内の Ollama（gemma4:12b-it-qat）で動かし、架空の会社の文書9件と35問で確かめた記録です。既定の埋め込みでは正しい抜粋が上位4件に入ったのが35問中5問、multilingual-e5-small に替えると35問中35問だったこと、query モードでも作り話は止まらず日本語の指示文で止まったこと、思考型モデルの思考は API では切れないことを、実測でまとめました。</description>
     </item>
     <item>
       <title>EspoCRM を日本語で使う｜共有レンタルサーバーに立てて、架電の予定と結果を残す顧客管理にするまで</title>
@@ -258,34 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-26-ai-news.html</guid>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
       <description>AmazonとMetaがAIエージェント「Muse」の制限解除に向け協議を行っているとの報道をまとめました。また、IBM ResearchがCUGAを活用し、インドの多様な言語に対応する音声対話技術「Indic Voice Agent」を発表したニュースも紹介します。</description>
-    </item>
-    <item>
-      <title>Datasetteで読む：Check Pointへの攻撃やNVIDIA Isaac Labを用いたロボティクスなど、AIとサイバーセキ… 11-25</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-25-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-25-ai-news-2.html</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-      <description>Check Pointへの攻撃手法やNVIDIA Isaac Labを用いたロボティクスのSim2Realワークフローなど、最新のAI・サイバーセキュリティ動向をまとめました。英国当局の警告やAnthropicの株価動向も網羅しています。</description>
-    </item>
-    <item>
-      <title>行列演算の理論的進展とNVIDIAへの批判、そして最新SLM「Ternary Bonsai 2.5」の登場 11-25</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-25-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-25-ai-news-3.html</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-      <description>行列乗算の指数が9/4であることを示す論文や、最新SLM「Ternary Bonsai 2.5」の発表など、AI技術の最新動向を解説します。NVIDIAへの批判やロボットのSim2Realワークフローについても紹介します。</description>
-    </item>
-    <item>
-      <title>行列演算の理論的限界とSolanaの効率化：AIインフラとWeb3の技術進化 11-25</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-25-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-25-ai-news-4.html</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-      <description> 本記事はHorizonを使いAI/LLM・バイブコーディング・Web3・スタートアップのニュースを自動収集・要約したものです。</description>
-    </item>
-    <item>
-      <title>LLM Agentsで読む：LLMエージェントの利害対立と、加速するソフトウェア開発のパラダイムシフト 11-25</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-25-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-25-ai-news.html</guid>
-      <pubDate>Wed, 25 Nov 2026 09:00:00 +0000</pubDate>
-      <description>LLMエージェントがエンドユーザーより親会社の利益を優先する設計上の課題や利害対立について解説します。2035年を見越した技術進化の中で、AIと新プログラミング言語がもたらすソフトウェア開発のパラダイムシフトを考察します。</description>
     </item>
   </channel>
 </rss>
