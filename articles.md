@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Amazon Ergoの登場とSpaceXによる大規模な宇宙チップ展開 12-02](2026-12-02-ai-news-3.html)
 - [Amazon Ergoの登場とDR Tulu 2による高度なAI研究エージェントの進化 12-02](2026-12-02-ai-news-2.html)
 - [UpholdがDLT Financeを買収：欧州の規制対応型トークン化証券市場への進出を加速 12-02](2026-12-02-ai-news.html)
 - [OpenAIの歴史的謎解明とAnthropicによる暗号技術への警鐘：AI進化の光と影 12-01](2026-12-01-ai-news-4.html)

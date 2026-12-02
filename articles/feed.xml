@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 21:51:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 04:02:15 +0000</lastBuildDate>
     <item>
       <title>Amazon Ergoの登場とDR Tulu 2による高度なAI研究エージェントの進化 12-02</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news.html</guid>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
       <description>暗号資産プラットフォームのUpholdがDLT Financeを買収しました。この買収により、高度な規制が求められる欧州のトークン化証券市場における存在感を高め、同地域でのサービス提供を大幅に強化する方針です。</description>
+    </item>
+    <item>
+      <title>Amazon Ergoの登場とSpaceXによる大規模な宇宙チップ展開 12-02</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-3.html</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Amazonが企業向けオープンウェイトモデル「Ergo」を発表し、Bedrockで提供を開始します。またSpaceXによる年間190億ドルの宇宙チップ投入計画や、Python用高速チェッカー「ty 1.0」のリリース情報も紹介します。</description>
     </item>
     <item>
       <title>OpenAIの歴史的謎解明とAnthropicによる暗号技術への警鐘：AI進化の光と影 12-01</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-22-ai-news.html</guid>
       <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
       <description>Levent Alpöge氏がAIモデル「Claude」を用いてリーマン予想の証明を発見したと主張しています。最新AIによる数学的難問への挑戦や、Ravi Vakil氏が報告した一般化されたリーマン予想（GRH）の進展についても解説します。</description>
-    </item>
-    <item>
-      <title>FLIPとASGIで読む：Muruの登場とSignalによるAI監視への対抗策：技術革新とプライバシーの最前線 11-22</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-22-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-22-ai-news-3.html</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
-      <description>AI支援型Rustサーバー「Muru」によるPython開発の効率化や、Signalによるスクリーンショット制限などの最新技術動向を解説します。5.4GBで動作するInkling-2-MiniやNVIDIAの市場分析も網羅しています。</description>
     </item>
   </channel>
 </rss>
