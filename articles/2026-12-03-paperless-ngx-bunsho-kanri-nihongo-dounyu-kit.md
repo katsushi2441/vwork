@@ -1,18 +1,17 @@
 ---
 title: "文書管理システム paperless-ngx を日本語の請求書・契約書で使う｜書類の電子化を自社サーバーで回す組み方と導入キット"
-title_aixsns: "紙とPDFの書類を検索できる形で一か所に貯める文書管理のオープンソース paperless-ngx を、日本語の請求書・契約書で実用になるところまで実機で詰めました。日本語の全文検索は設定なしで「業務委託契約書」を「委託」でも「契約書」でも引ける一方、日本語OCRは3か所直さないと効かず、そのうち2か所は間違えてもエラーが出ない。自動分類は一致方法を正規表現にしないと日本語で当たらない。日本の書類12種類の分類定義と、複合機・メールからの取り込み、権限、バックアップまでの組み方を導入キットにしました"
-title_hatena: "paperless-ngx で日本語の書類を電子化する。全文検索はそのまま効き、OCRと自動分類は設定しないと黙って外れる"
-title_blogger: "書類の電子化を paperless-ngx で。日本語OCRの3か所と、正規表現で当てる分類、複合機とメールからの取り込みの組み方"
-date: 2026-12-03
-layout: default
-permalink: /blog/2026-12-03-paperless-ngx-bunsho-kanri-nihongo-dounyu-kit.html
-tags: [文書管理システム, paperless-ngx, 書類の電子化, ペーパーレス, OCR, オープンソース, 日本語化, 請求書, Docker, Kurage App Store]
+emoji: "📄"
+type: "tech"
+topics: ["paperlessngx", "文書管理", "ocr", "oss", "docker"]
 description: "文書管理のオープンソース paperless-ngx（GPL-3.0）を公式イメージ＋PostgreSQL 18＋Tika＋Gotenberg で立て、日本語の請求書・契約書で実測しました。日本語の全文検索は追加設定なしで効き、複合語の一部でも引けます。一方で日本語OCRは3か所の設定が要り、縦書きの指定ミスと jpn+eng はエラーを出さずに読めなくなります。罫線のある請求書の本文の正答率はページ分割 6 で60.0%、3 で91.7%。自動分類は一致方法を正規表現にしないと日本語で当たりません。書類の種類・取引先・タグ・保存パスの決め方、複合機・メールからの取り込み、権限、バックアップの組み方と、日本の書類12種類の分類定義を導入キットにしました。"
 seo_title: "文書管理システム paperless-ngx 日本語｜書類の電子化を自社で"
 head_keyword: "文書管理システム"
 og_stat: "paperless-ngx を日本語で"
 og_stat_label: "日本語OCR・全文検索・自動分類・複合機とメールの取り込み"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
+title_hatena: "paperless-ngx で日本語の書類を電子化する。全文検索はそのまま効き、OCRと自動分類は設定しないと黙って外れる"
+title_blogger: "書類の電子化を paperless-ngx で。日本語OCRの3か所と、正規表現で当てる分類、複合機とメールからの取り込みの組み方"
+published: true
 ---
 
 名古屋でAIシステムの開発をしている小嶋です。

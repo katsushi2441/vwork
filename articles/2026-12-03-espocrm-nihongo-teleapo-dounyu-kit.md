@@ -1,18 +1,17 @@
 ---
 title: "EspoCRM を日本語で使う｜共有レンタルサーバーに立てて、架電の予定と結果を残す顧客管理にするまで"
-title_aixsns: "オープンソースの CRM「EspoCRM」（AGPL-3.0・v10.0.6）を、VPS も Docker もなく共有レンタルサーバーのサブディレクトリに日本語で立てました。日本語は公式配布に入っているのに、リードが「鉛」、問い合わせが「場合」、完了ボタンが「近い」という機械翻訳が残っている。8つのファイルで訳を直し、通話の結果と次回予定日でテレアポの顧客管理にする組み方、本番で動いている .htaccess、落とし穴10個を導入キットにしました"
-title_hatena: "EspoCRM を共有レンタルサーバーで日本語の顧客管理に。リードが「鉛」の訳を直し、架電の記録に組むまで"
-title_blogger: "オープンソースの CRM「EspoCRM」を、レンタルサーバーでテレアポの顧客管理として使うための設定と落とし穴"
-date: 2026-12-03
-layout: default
-permalink: /blog/2026-12-03-espocrm-nihongo-teleapo-dounyu-kit.html
-tags: [EspoCRM, CRM, 顧客管理, オープンソース, テレアポ, 営業管理, 日本語化, レンタルサーバー, kintone, Kurage App Store]
+emoji: "📞"
+type: "tech"
+topics: ["espocrm", "crm", "顧客管理", "oss", "php"]
 description: "オープンソースの CRM「EspoCRM」（AGPL-3.0・v10.0.6）を、共有レンタルサーバーのサブディレクトリに日本語で立てた記録です。PHP 8.3.33・MySQL 8.4.8、展開後173MBで動きました。日本語は36言語の一つとして公式配布に入っていますが、Lead が「鉛」、Case が「場合」、Contact の役職欄が「アカウント名」のような機械翻訳が残ります。custom/ に重ねる8つのファイルで直し、通話の結果の選択肢と必須の次回予定日でテレアポの顧客管理に組む方法、本番で動いている .htaccess、落とし穴10個とあわせて導入キットにしました。"
 seo_title: "EspoCRM を日本語で｜オープンソースの CRM をレンタルサーバーで顧客管理に"
 head_keyword: "espocrm"
 og_stat: "EspoCRM を日本語で"
 og_stat_label: "取引先・リード・通話・商談をレンタルサーバーで"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
+title_hatena: "EspoCRM を共有レンタルサーバーで日本語の顧客管理に。リードが「鉛」の訳を直し、架電の記録に組むまで"
+title_blogger: "オープンソースの CRM「EspoCRM」を、レンタルサーバーでテレアポの顧客管理として使うための設定と落とし穴"
+published: true
 ---
 
 名古屋でAIシステムの開発をしている小嶋です。

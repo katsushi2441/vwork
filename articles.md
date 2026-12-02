@@ -20,6 +20,10 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [CRM OSS を日本語で、共有レンタルサーバーに｜かんばん式の顧客管理 Krayin を立てて踏んだ穴11個](2026-12-03-krayin-crm-oss-nihongo-dounyu-kit.html)
+- [文書管理システム paperless-ngx を日本語の請求書・契約書で使う｜書類の電子化を自社サーバーで回す組み方と導入キット](2026-12-03-paperless-ngx-bunsho-kanri-nihongo-dounyu-kit.html)
+- [ローコード開発ツール Appsmith を自社サーバーで｜社内の管理画面を既存のデータベースにつないで作る](2026-12-03-appsmith-lowcode-kaihatsu-nihongo-dounyu-kit.html)
+- [EspoCRM を日本語で使う｜共有レンタルサーバーに立てて、架電の予定と結果を残す顧客管理にするまで](2026-12-03-espocrm-nihongo-teleapo-dounyu-kit.html)
 - [Modelで読む：CellGemmaの登場とAWSによるAnthropic Claudeのオンプレミス対応など、進化するAIインフラと… 12-03](2026-12-03-ai-news.html)
 - [OpenAIも採用する「ty 1.0」のリリースとSpaceXによる大規模な宇宙チップ展開 12-02](2026-12-02-ai-news-4.html)
 - [Amazon Ergoの登場とSpaceXによる大規模な宇宙チップ展開 12-02](2026-12-02-ai-news-3.html)

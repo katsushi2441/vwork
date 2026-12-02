@@ -6,13 +6,41 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:33:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 20:38:04 +0000</lastBuildDate>
+    <item>
+      <title>文書管理システム paperless-ngx を日本語の請求書・契約書で使う｜書類の電子化を自社サーバーで回す組み方と導入キット</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-paperless-ngx-bunsho-kanri-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-paperless-ngx-bunsho-kanri-nihongo-dounyu-kit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>文書管理のオープンソース paperless-ngx（GPL-3.0）を公式イメージ＋PostgreSQL 18＋Tika＋Gotenberg で立て、日本語の請求書・契約書で実測しました。日本語の全文検索は追加設定なしで効き、複合語の一部でも引けます。一方で日本語OCRは3か所の設定が要り、縦書きの指定ミスと jpn+eng はエラーを出さずに読めなくなります。罫線のある請求書の本文の正答率はページ分割 6 で60.0%、3 で91.7%。自動分類は一致方法を正規表現にしないと日本語で当たりません。書類の種類・取引先・タグ・保存パスの決め方、複合機・メールからの取り込み、権限、バックアップの組み方と、日本の書類12種類の分類定義を導入キットにしました。</description>
+    </item>
     <item>
       <title>Modelで読む：CellGemmaの登場とAWSによるAnthropic Claudeのオンプレミス対応など、進化するAIインフラと… 12-03</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>Google DeepMindが創薬向けAI「CellGemma」を発表したほか、AWSによるAnthropic Claudeのオンプレミス対応やOra社の資金調達など、最新のAIインフラと技術動向を網羅的に解説します。</description>
+    </item>
+    <item>
+      <title>ローコード開発ツール Appsmith を自社サーバーで｜社内の管理画面を既存のデータベースにつないで作る。画面は英語のまま、日本語の業務データと起動しない時の復旧を実測</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-appsmith-lowcode-kaihatsu-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-appsmith-lowcode-kaihatsu-nihongo-dounyu-kit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>ローコード開発のオープンソース Appsmith（Apache-2.0）を公式 docker イメージで自社サーバーに立て、日本の会社の社内の管理画面として使えるかを実測しました。Appsmith には翻訳の仕組みが無く、画面の文言1,397件がプログラムに直書き・言語ファイル0本なので、作る側の画面は英語のままです。日本語の業務データ・日本語のテーブル名と列名・日本語入力は問題なく、CSV の書き出しだけは BOM が付かず Excel で化けます。公式イメージは初回起動の最初の20秒を中断すると、画面は200なのに API が全部502、コンテナは永久に unhealthy という状態になり、同梱 MongoDB の rs.initiate() を手で実行すればデータを消さずに直ることを確かめました。読み替え表・CSV の書き出しコード・復旧を自動で判定するスクリプトと一緒に導入キットにしています。</description>
+    </item>
+    <item>
+      <title>CRM OSS を日本語で、共有レンタルサーバーに｜かんばん式の顧客管理 Krayin を立てて踏んだ穴11個</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-krayin-crm-oss-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-krayin-crm-oss-nihongo-dounyu-kit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>オープンソースの CRM「Krayin」（MITライセンス・Laravel 12系）を、共有レンタルサーバーのサブディレクトリに日本語で立てた記録です。PHP 8.3.33・MySQL 8.4.8 で確認しました。公式手順どおり public/index.php を入口にすると SCRIPT_NAME がずれて全ルートが404、標準の public/.htaccess は Options の行で500、表示言語は .env の APP_LOCALE ではなく DB の core_config、通貨は逆に .env の APP_CURRENCY。当社が訳した日本語ファイル2,392キー、本番で動いている .htaccess と入口の index.php、落とし穴11個をまとめて導入キットにしました。</description>
+    </item>
+    <item>
+      <title>EspoCRM を日本語で使う｜共有レンタルサーバーに立てて、架電の予定と結果を残す顧客管理にするまで</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-espocrm-nihongo-teleapo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-espocrm-nihongo-teleapo-dounyu-kit.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>オープンソースの CRM「EspoCRM」（AGPL-3.0・v10.0.6）を、共有レンタルサーバーのサブディレクトリに日本語で立てた記録です。PHP 8.3.33・MySQL 8.4.8、展開後173MBで動きました。日本語は36言語の一つとして公式配布に入っていますが、Lead が「鉛」、Case が「場合」、Contact の役職欄が「アカウント名」のような機械翻訳が残ります。custom/ に重ねる8つのファイルで直し、通話の結果の選択肢と必須の次回予定日でテレアポの顧客管理に組む方法、本番で動いている .htaccess、落とし穴10個とあわせて導入キットにしました。</description>
     </item>
     <item>
       <title>Amazon Ergoの登場とDR Tulu 2による高度なAI研究エージェントの進化 12-02</title>
@@ -258,34 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-24-ai-news-4.html</guid>
       <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
       <description>AnthropicがAIエージェントによるコード修正と承認を実現するClaude Shipを発表しました。またNVIDIAのジェンセン・ファンCEO再任や、新ブラウザLadybird、ロボット技術RoboTrackなどの最新動向を解説します。</description>
-    </item>
-    <item>
-      <title>Jensen HuangのNVIDIA再任とGLM-5.4が示す次世代AIの進化 11-24</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-24-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-24-ai-news.html</guid>
-      <pubDate>Tue, 24 Nov 2026 09:00:00 +0000</pubDate>
-      <description>NVIDIAのJensen Huang氏がCEOに再任されたニュースや、Loop Transformerを採用したGLM-5.4の技術革新を解説します。さらにSierraの企業価値急騰やAIエージェントの評価フレームワークについても紹介します。</description>
-    </item>
-    <item>
-      <title>Perplexityの指標とOpenAIの規制議論：AIの進歩を測る鍵と課題 11-23</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news-2.html</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-      <description>Perplexity（当惑度）と汎用知能（AGI）の理論的関連性や、OpenAIが提唱するAI開発の規制に向けた測定指標の重要性を解説します。また、データセンターへの批判やビットコインの量子セキュリティ課題についても触れています。</description>
-    </item>
-    <item>
-      <title>Anthropicへの巨額投資とOpenAIが示すAI開発の制御フレームワーク 11-23</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news-3.html</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-      <description>AnthropicへのNotable Capitalらによる巨額投資の背景や、OpenAIが提言するAI開発の制御フレームワークを解説します。さらにローカルLLM導入ガイドやビットコインの量子セキュリティ課題についても網羅しています。</description>
-    </item>
-    <item>
-      <title>Bitcoinで読む：量子コンピューティングの脅威がビットコインのブリッジやカストディアンに波及 11-23</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news.html</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-      <description>量子コンピューティングの進歩がビットコインのセキュリティに与える脅威を解説します。個人の秘密鍵だけでなく、クロスチェーン・ブリッジや機関投資家向けのカストディアンといった複雑なインフラへの影響についても詳しく紹介します。</description>
     </item>
   </channel>
 </rss>

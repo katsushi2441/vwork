@@ -1,18 +1,17 @@
 ---
 title: "CRM OSS を日本語で、共有レンタルサーバーに｜かんばん式の顧客管理 Krayin を立てて踏んだ穴11個"
-title_aixsns: "オープンソースの CRM「Krayin」（MITライセンス・Laravel 12）を、VPSでも Docker でもなく共有レンタルサーバーのサブディレクトリに日本語で立てました。公式手順のままだと全ページが404、標準の .htaccess は500、日本語は .env では切り替わらず、金額は $ のまま。当社が訳した日本語ファイル2,392キーと、本番で動いている .htaccess・入口の index.php、落とし穴11個を導入キットにしています"
-title_hatena: "CRMのオープンソース「Krayin」を共有レンタルサーバーで日本語にするまでに踏んだ穴11個"
-title_blogger: "かんばんで営業の進み具合を動かす CRM「Krayin」を、レンタルサーバーで日本語で使う手順と落とし穴"
-date: 2026-12-03
-layout: default
-permalink: /blog/2026-12-03-krayin-crm-oss-nihongo-dounyu-kit.html
-tags: [CRM, 顧客管理, 営業管理, オープンソース, OSS, Krayin, Laravel, 日本語化, レンタルサーバー, Kurage App Store]
+emoji: "🗂️"
+type: "tech"
+topics: ["crm", "krayin", "laravel", "oss", "顧客管理"]
 description: "オープンソースの CRM「Krayin」（MITライセンス・Laravel 12系）を、共有レンタルサーバーのサブディレクトリに日本語で立てた記録です。PHP 8.3.33・MySQL 8.4.8 で確認しました。公式手順どおり public/index.php を入口にすると SCRIPT_NAME がずれて全ルートが404、標準の public/.htaccess は Options の行で500、表示言語は .env の APP_LOCALE ではなく DB の core_config、通貨は逆に .env の APP_CURRENCY。当社が訳した日本語ファイル2,392キー、本番で動いている .htaccess と入口の index.php、落とし穴11個をまとめて導入キットにしました。"
 seo_title: "CRM OSS｜日本語の Krayin を共有レンタルサーバーで"
 head_keyword: "crm oss"
 og_stat: "CRM OSS を日本語で"
 og_stat_label: "かんばん式の顧客管理 Krayin・共有レンタルサーバーで動く"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
+title_hatena: "CRMのオープンソース「Krayin」を共有レンタルサーバーで日本語にするまでに踏んだ穴11個"
+title_blogger: "かんばんで営業の進み具合を動かす CRM「Krayin」を、レンタルサーバーで日本語で使う手順と落とし穴"
+published: true
 ---
 
 名古屋でAIシステムの開発をしている小嶋です。
