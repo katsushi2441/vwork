@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:14:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:33:40 +0000</lastBuildDate>
+    <item>
+      <title>Modelで読む：CellGemmaの登場とAWSによるAnthropic Claudeのオンプレミス対応など、進化するAIインフラと… 12-03</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Google DeepMindが創薬向けAI「CellGemma」を発表したほか、AWSによるAnthropic Claudeのオンプレミス対応やOra社の資金調達など、最新のAIインフラと技術動向を網羅的に解説します。</description>
+    </item>
     <item>
       <title>Amazon Ergoの登場とDR Tulu 2による高度なAI研究エージェントの進化 12-02</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news.html</guid>
       <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
       <description>量子コンピューティングの進歩がビットコインのセキュリティに与える脅威を解説します。個人の秘密鍵だけでなく、クロスチェーン・ブリッジや機関投資家向けのカストディアンといった複雑なインフラへの影響についても詳しく紹介します。</description>
-    </item>
-    <item>
-      <title>OpenAIのAI開発制限とiPhoneを狙う仮想通貨詐欺など、最新テック動向まとめ 11-23</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news-4.html</guid>
-      <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIのチーフサイエンティストが提唱するAI開発への速度制限や、Linux上でOS Xを動作させるXNU Linuxプロジェクトなど最新テック動向をまとめました。iPhoneを狙う仮想通貨詐欺の手口も解説します。</description>
     </item>
   </channel>
 </rss>

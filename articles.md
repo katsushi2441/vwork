@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Modelで読む：CellGemmaの登場とAWSによるAnthropic Claudeのオンプレミス対応など、進化するAIインフラと… 12-03](2026-12-03-ai-news.html)
 - [OpenAIも採用する「ty 1.0」のリリースとSpaceXによる大規模な宇宙チップ展開 12-02](2026-12-02-ai-news-4.html)
 - [Amazon Ergoの登場とSpaceXによる大規模な宇宙チップ展開 12-02](2026-12-02-ai-news-3.html)
 - [Amazon Ergoの登場とDR Tulu 2による高度なAI研究エージェントの進化 12-02](2026-12-02-ai-news-2.html)
