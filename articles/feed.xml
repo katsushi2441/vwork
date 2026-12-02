@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 04:02:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 10:14:07 +0000</lastBuildDate>
     <item>
       <title>Amazon Ergoの登場とDR Tulu 2による高度なAI研究エージェントの進化 12-02</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news.html</guid>
       <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
       <description>暗号資産プラットフォームのUpholdがDLT Financeを買収しました。この買収により、高度な規制が求められる欧州のトークン化証券市場における存在感を高め、同地域でのサービス提供を大幅に強化する方針です。</description>
+    </item>
+    <item>
+      <title>OpenAIも採用する「ty 1.0」のリリースとSpaceXによる大規模な宇宙チップ展開 12-02</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-4.html</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenAIも採用する型チェックツール「ty 1.0」のリリースや、SpaceXが年間約190億ドル規模で宇宙へチップを投入する計画など、最新のAI・宇宙技術ニュースを要約します。Amazonの新型モデルErgoの情報も網羅しています。</description>
     </item>
     <item>
       <title>Amazon Ergoの登場とSpaceXによる大規模な宇宙チップ展開 12-02</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-23-ai-news-4.html</guid>
       <pubDate>Mon, 23 Nov 2026 09:00:00 +0000</pubDate>
       <description>OpenAIのチーフサイエンティストが提唱するAI開発への速度制限や、Linux上でOS Xを動作させるXNU Linuxプロジェクトなど最新テック動向をまとめました。iPhoneを狙う仮想通貨詐欺の手口も解説します。</description>
-    </item>
-    <item>
-      <title>Riemannで読む：Claudeと数学者が挑むリーマン予想の解明：AIによる証明への挑戦 11-22</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-22-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-22-ai-news.html</guid>
-      <pubDate>Sun, 22 Nov 2026 09:00:00 +0000</pubDate>
-      <description>Levent Alpöge氏がAIモデル「Claude」を用いてリーマン予想の証明を発見したと主張しています。最新AIによる数学的難問への挑戦や、Ravi Vakil氏が報告した一般化されたリーマン予想（GRH）の進展についても解説します。</description>
     </item>
   </channel>
 </rss>
