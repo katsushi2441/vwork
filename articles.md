@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Apache Guacamole を自社に立てる｜ブラウザだけで社内のPC・サーバーに SSH・RDP・VNC でつなぐまでに確かめたこと](2026-12-03-apache-guacamole-nihongo-dounyu-kit.html)
 - [NSAの耐量子暗号移行勧告とNVIDIAジェンセン・ファンCEOの証言から見る技術安全保障 12-03](2026-12-03-ai-news-2.html)
 - [RustDesk の使い方を自社サーバーで｜中継サーバー hbbs/hbbr を立てて、社員と取引先のPCをつなぐまでに確かめたこと](2026-12-03-rustdesk-jisha-server-nihongo-dounyu-kit.html)
 - [CRM OSS を日本語で、共有レンタルサーバーに｜かんばん式の顧客管理 Krayin を立てて踏んだ穴11個](2026-12-03-krayin-crm-oss-nihongo-dounyu-kit.html)
