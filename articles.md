@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Cryptographyで読む：NSAの量子耐性暗号移行勧告とNvidia CEOジェンセン・ファン氏の証言から見る技術動向 12-03](2026-12-03-ai-news-3.html)
 - [Excalidraw の使い方を自社サーバーで｜公式のままだと社外へ通信するホワイトボードを、宛先の差し替えで社外0件・日本語100%にした記録](2026-12-03-excalidraw-nihongo-dounyu-kit.html)
 - [Vaultwarden を Docker で自社に立てる｜部署ごとのパスワード共有・退職者・2段階認証の必須化・移行で確かめたこと](2026-12-03-vaultwarden-nihongo-dounyu-kit.html)
 - [Penpot の使い方を自社サーバーで｜日本語の書き出しが豆腐になる・社外に出さない設定・取引先の招待まで確かめたこと](2026-12-03-penpot-nihongo-dounyu-kit.html)
