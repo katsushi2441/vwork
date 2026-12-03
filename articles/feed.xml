@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 10:10:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:41:18 +0000</lastBuildDate>
+    <item>
+      <title>Cloudflareの耐量子暗号移行と、AIデザインツールを統合するAutomatticの動向 12-04</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-04-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-04-ai-news.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Cloudflareが2027年までの耐量子暗号（PQC）移行ロードマップを発表しました。また、AutomatticによるAIデザインツールMilesの買収や、Dew社のAIエージェント搭載ブラウザなど最新技術動向を解説します。</description>
+    </item>
     <item>
       <title>Excalidraw の使い方を自社サーバーで｜公式のままだと社外へ通信するホワイトボードを、宛先の差し替えで社外0件・日本語100%にした記録</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-excalidraw-nihongo-dounyu-kit.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-26-ai-news-3.html</guid>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
       <description>AnthropicによるGRH Lean検証の短縮版公開やAIエージェントの安全性に関する議論を解説します。また、EUの銀行監視機関によるDeFi貸付への規制要求やOpenAIの利用制限方針など、最新の技術動向を網羅しています。</description>
-    </item>
-    <item>
-      <title>Character.AIのデータ売却問題とOpenAIによるChatGPT利用制限の動向 11-26</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-26-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-26-ai-news-2.html</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
-      <description>Character.AIによるユーザーのプライベートチャット売却計画への法的対抗や、OpenAIが発表したChatGPTのChatとWorkの統合に伴う利用制限の動向を解説します。さらに1Passwordのセキュリティ事案やDeFi規制の最新情報も網羅しています。</description>
     </item>
   </channel>
 </rss>
