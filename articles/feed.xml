@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 03:59:10 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 10:10:35 +0000</lastBuildDate>
     <item>
       <title>Excalidraw の使い方を自社サーバーで｜公式のままだと社外へ通信するホワイトボードを、宛先の差し替えで社外0件・日本語100%にした記録</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-excalidraw-nihongo-dounyu-kit.html</link>
@@ -83,6 +83,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-krayin-crm-oss-nihongo-dounyu-kit.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>オープンソースの CRM「Krayin」（MITライセンス・Laravel 12系）を、共有レンタルサーバーのサブディレクトリに日本語で立てた記録です。PHP 8.3.33・MySQL 8.4.8 で確認しました。公式手順どおり public/index.php を入口にすると SCRIPT_NAME がずれて全ルートが404、標準の public/.htaccess は Options の行で500、表示言語は .env の APP_LOCALE ではなく DB の core_config、通貨は逆に .env の APP_CURRENCY。当社が訳した日本語ファイル2,392キー、本番で動いている .htaccess と入口の index.php、落とし穴11個をまとめて導入キットにしました。</description>
+    </item>
+    <item>
+      <title>Nvidiaのジェンセン・ファンCEOが証言、NSAは量子耐性暗号への移行を警告 12-03</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-4.html</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Nvidiaのジェンセン・ファンCEOが中国へのチップ流出を認めるなど衝撃的な証言を行う一方で、NSAは量子コンピュータの脅威に対するポスト量子暗号（PQC）への移行を勧告しました。最新のAI技術動向も解説します。</description>
     </item>
     <item>
       <title>AnythingLLM の使い方を自社サーバーで｜社内文書に日本語で答えさせるまでに、埋め込み・作り話・思考型モデルで確かめたこと</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-26-ai-news-2.html</guid>
       <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
       <description>Character.AIによるユーザーのプライベートチャット売却計画への法的対抗や、OpenAIが発表したChatGPTのChatとWorkの統合に伴う利用制限の動向を解説します。さらに1Passwordのセキュリティ事案やDeFi規制の最新情報も網羅しています。</description>
-    </item>
-    <item>
-      <title>TheとSQLiteで読む：Anthropicの技術進展とビットコインマイニングを標的とした大規模サイバー攻撃の衝撃 11-26</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-26-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-26-ai-news-4.html</guid>
-      <pubDate>Thu, 26 Nov 2026 09:00:00 +0000</pubDate>
-      <description>AnthropicによるGRH検証の短縮化やNemotron 3.5 Parseの進展など、最新のAI技術動向を解説します。また、1,000台以上のビットコインマイナーを標的としたサイバー攻撃や1Passwordのインシデントも報じます。</description>
     </item>
   </channel>
 </rss>
