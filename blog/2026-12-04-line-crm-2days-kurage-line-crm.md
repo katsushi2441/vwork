@@ -23,10 +23,10 @@ permalink: /blog/2026-12-04-line-crm-2days-kurage-line-crm.html
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-line)
 
 <div style="width:100%;max-width:960px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
-  <video src="https://kurage.exbridge.jp/pv/klcrm-pv-30s.mp4" poster="https://kurage.exbridge.jp/pv/klcrm-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-line-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-line-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
 </div>
 
-土台にする Kurage LINE CRM の紹介動画です（音声が出ます）。シリーズ全体の紹介は[こちらの動画](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-line)でも見られます。
+第10弾の紹介動画です（音声が出ます）。シリーズ全体の紹介は[こちらの動画](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-line)でも見られます。
 
 ## こんなことで困っていませんか
 
