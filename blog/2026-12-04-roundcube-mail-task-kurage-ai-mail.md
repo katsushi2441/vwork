@@ -22,6 +22,12 @@ permalink: /blog/2026-12-04-roundcube-mail-task-kurage-ai-mail.html
 - [Kurage AI Mail のデモ（架空の会社の受信箱で、ボードを動かせます）](https://proto.exbridge.jp/kaimail/#ref=vibeblog-kaimail)
 - [Kurage AI Mail の販売ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=aab2d76b795ae2f3#ref=vibeblog-kaimail)
 
+40秒ほどの紹介動画です（音声が出ます）。
+
+<div style="width:100%;max-width:960px;margin:16px auto;border-radius:10px;overflow:hidden;background:#000">
+  <video src="https://kurage.exbridge.jp/pv/kaimail-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/kaimail-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
 見積から出荷までを案件ごとに追う [Kurage Order Desk](2026-12-01-kurage-order-desk-mitsumori-kanri.html) と同じく、毎日 AI と一緒に仕事をしている中で「これが要る」となって作ったものです。
 
 ## 返事をするはずのメールが、受信箱に埋もれる
@@ -55,9 +61,9 @@ Kurage AI Mail は、受信箱のやりとりを1枚ずつのカードにして�
 
 ## AI に頼んで、列を変える
 
-当社では、メールの返事の案を Claude Code が書いています。そのついでに、ボードの列も AI が変えます。付属の道具 `kaimail_board.py` で、AI がボードを読み、列と優先度を変え、完了したやりとりをフォルダへ振り分けます。
+当社では、メールの返事の案を Claude Code が書いています。そのついでに、ボードの列も AI が変えます。Claude など MCP に対応した AI は、付属の MCP の窓口（`kaimail_mcp.py`）でボードを読み、列と優先度を変え、完了したやりとりをフォルダへ振り分けます。コマンドで使う道具 `kaimail_board.py` も同じ中身です。
 
-![デモの「AI に頼む」。頼んだ内容と、AI が実行したコマンド、結果が並ぶ](assets/2026-12-04-kaimail/ai.png)
+![デモの「AI に頼む」。頼んだ内容と、AI が呼んだ MCP の道具、結果が並ぶ](assets/2026-12-04-kaimail/ai.png)
 
 たとえば、お客様に納期を返信したら、その場で「相手待ち・急ぎ」にしておきます。朝は「督促どきのものを教えて」と聞けば、止まっているやりとりの一覧が返ってきます。
 
@@ -78,3 +84,5 @@ Roundcube のプラグインなので、いま使っているメールサーバ�
 [Kurage AI Mail のデモ](https://proto.exbridge.jp/kaimail/#ref=vibeblog-kaimail)では、架空の会社「くらげ商事」の受信箱で、カードの移動・優先度・督促どき・振り分けと、「AI に頼む」を試せます。ログインは要らず、ブラウザの中だけで動くので、メールは送られません。
 
 自社のメールで使ってみたい方は、[Kurage App Store の販売ページ](https://kappstore.exbridge.jp/app.php?id=aab2d76b795ae2f3#ref=vibeblog-kaimail)から、プラグインと AI の道具、導入の手順一式を入手できます。
+
+御社のメールに合わせて、エンジニアと一緒に2日でつくる回もあります。[AIでタスク管理をメールで｜2日で作る（第9弾）](2026-12-04-ai-task-kanri-mail-2days-kurage-ai-mail.html)をご覧ください。
