@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Datasetteで読む：Qwen4の登場とDeepSeekの驚異的な軽量化：オープンモデルが示す進化の最前線 12-04](2026-12-04-ai-news-3.html)
 - [Molmo 3の3D空間理解とNVIDIAによるチップ供給制限など、AIインフラの最前線 12-04](2026-12-04-ai-news-2.html)
 - [Cloudflareの耐量子暗号移行と、AIデザインツールを統合するAutomatticの動向 12-04](2026-12-04-ai-news.html)
 - [Nvidiaのジェンセン・ファンCEOが証言、NSAは量子耐性暗号への移行を警告 12-03](2026-12-03-ai-news-4.html)
