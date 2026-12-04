@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 04:08:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:21:24 +0000</lastBuildDate>
+    <item>
+      <title>Qwen 4の登場とNVIDIA CEOジェンセン・ファン氏を巡る米上院での論争 12-04</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-04-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-04-ai-news-4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Alibabaが開発したQwen 4のリリースや、NVIDIA CEOジェンセン・ファン氏が米上院でチップ密輸問題について証言した内容を解説します。さらにChromeのPQC移行やHyperliquidの耐量子対応など最新技術動向を網羅します。</description>
+    </item>
     <item>
       <title>Datasetteで読む：Qwen4の登場とDeepSeekの驚異的な軽量化：オープンモデルが示す進化の最前線 12-04</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-04-ai-news-3.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-27-ai-news-2.html</guid>
       <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
       <description>BitcoinウォレットのIPアドレス特定に関する脆弱性や、NVIDIAによる東南アジアへのチップ出荷停止など、最新の技術動向を解説します。またLlama.cppのAMD最適化やマルチエージェントシステムの構築手法も紹介します。</description>
-    </item>
-    <item>
-      <title>llama.cppのAMD最適化ベンチマークとマルチエージェントシステムの構築ガイド 11-27</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-27-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-27-ai-news.html</guid>
-      <pubDate>Fri, 27 Nov 2026 09:00:00 +0000</pubDate>
-      <description>llama.cppにおけるAMD RyzenやRadeon向けのベンチマーク公開情報に加え、自然界の群れを応用したマルチエージェントシステムの構築・学習・評価ガイドを紹介します。最新のAI技術動向を網羅的に解説します。</description>
     </item>
   </channel>
 </rss>
