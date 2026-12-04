@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [OpenAIの評価制限とNVIDIAの経営課題：AIインフラを巡る経済的・政治的障壁 12-05](2026-12-05-ai-news-2.html)
 - [Ashの登場とEthereumの量子耐性強化：AIインフラとWeb3の最新動向 12-05](2026-12-05-ai-news.html)
 - [Qwen 4の登場とNVIDIA CEOジェンセン・ファン氏を巡る米上院での論争 12-04](2026-12-04-ai-news-4.html)
 - [Datasetteで読む：Qwen4の登場とDeepSeekの驚異的な軽量化：オープンモデルが示す進化の最前線 12-04](2026-12-04-ai-news-3.html)
