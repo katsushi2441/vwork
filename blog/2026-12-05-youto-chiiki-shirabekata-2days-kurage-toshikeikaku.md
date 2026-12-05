@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-youto-chiiki-shirabekata-2days-kurage-toshikeikaku.h
 
 **お客さまに用語を説明しきれない。** 第一種低層住居専用地域、建ぺい率、容積率といった言葉を、お客さまに毎回口で説明している。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 都市計画ナビ](https://kappstore.exbridge.jp/app.php?id=4bb2a5775eaad593#ref=vibeblog-2days-toshi) です。国土交通省 都市局「都市計画決定GISデータ（全国）」令和7年度版（47都道府県・1,377市区町村・約41.8万区域）を、PHP 1ファイルと都道府県ごとの SQLite で引けるようにした Kurage 都市計画ナビが土台です。2日間はゼロから作ることには使わず、御社のサーバーに置いて営業エリアで確かめることと、御社の名前・問い合わせへの導線を合わせることに使います。
 
@@ -94,7 +94,7 @@ AI の窓口（MCP）は製品に最初から入っています。Claude など�
 - **置き場所**：PHP 8 と PDO SQLite が使えるサーバー（レンタルサーバーでも可）。データベースサーバーも常駐プロセスも要りません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第43弾のページ](https://kappstore.exbridge.jp/ai-2days-toshi#ref=vibeblog-2days-toshi)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第43弾のページ](https://kappstore.exbridge.jp/ai-2days-toshi#ref=vibeblog-2days-toshi)に書いています。
 
 ## よくある質問
 

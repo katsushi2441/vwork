@@ -40,7 +40,7 @@ permalink: /blog/2026-12-05-sfa-teleapo-2days-kurage-callcrm.html
 
 **誰が何件掛けて、何件アポを取ったか数えられない。** 日報に手で書いた数字を集めて、月末に Excel で集計している。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage テレアポCRM・SFA](https://kappstore.exbridge.jp/app.php?id=0931d2dfecffc022#ref=vibeblog-2days-teleapo) です。当社の公開デモで、架空の会社と人のデータを使って、どなたでも触れる形で動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社の架電リスト・結果の言い方・商談の段階に合わせることに使います。
 
@@ -96,7 +96,7 @@ AI ができるのは、架電先の検索・再コール・集計を読むこ�
 - **置き場所**：PHP 8 と SQLite が動くホームページのレンタルサーバー、いまお使いのサーバー、新しく用意する Linux のマシンのどれか。データベースの用意は要りません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第19弾のページ](https://kappstore.exbridge.jp/ai-2days-teleapo#ref=vibeblog-2days-teleapo)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第19弾のページ](https://kappstore.exbridge.jp/ai-2days-teleapo#ref=vibeblog-2days-teleapo)に書いています。
 
 ## よくある質問
 

@@ -36,7 +36,7 @@ permalink: /blog/2026-12-03-ai-gijiroku-2days-kurage-ai-mom.html
 
 **前の会議で何が決まったか、すぐに探せない。** 議事録がファイルやメールに散らばり、「先月の定例で決まったことは？」に答えるのに時間がかかる。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage AI MOM](https://kappstore.exbridge.jp/app.php?id=cd1eda3248c87920#ref=vibeblog-2days-aimom) です。すでに動いている製品なので、2日間はゼロから作ることには使わず、御社のデータと業務に合わせることに使います。
 
@@ -84,7 +84,7 @@ AI が作るのは下書きまでです。概要・決定事項・ToDo・課題�
 - **置き場所**：文字起こしの部品（whisper.cpp）が動く Linux のマシン（社内のPCかサーバー）。レンタルサーバーでは動きません。下書きをローカルの生成AIで作るなら、GPU のあるマシンか、生成AIの API。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第5弾のページ](https://kappstore.exbridge.jp/ai-2days-aimom#ref=vibeblog-2days-aimom)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第5弾のページ](https://kappstore.exbridge.jp/ai-2days-aimom#ref=vibeblog-2days-aimom)に書いています。
 
 ## よくある質問
 

@@ -40,7 +40,7 @@ permalink: /blog/2026-12-05-anken-kanri-2days-kurage-deal-desk.html
 
 **次に何を提案すればいいか、担当によってばらばら。** 自社の製品や価格のどれを勧めるかが担当ごとに違い、新しい担当ほど迷う。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Deal Desk](https://kappstore.exbridge.jp/app.php?id=63000166082c7a26#ref=vibeblog-2days-dealdesk) です。当社の公開デモで、架空の顧客の商談を使って、どなたでも触れる形で動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社の商談・段階・製品情報に合わせることに使います。
 
@@ -92,7 +92,7 @@ AI が作れるのは下書きだけで、担当者が承認したときに初�
 - **置き場所**：PHP 8 と SQLite が動くホームページのレンタルサーバー、いまお使いのサーバー、新しく用意する Linux のマシンのどれか。AI はクラウドの AI（OpenAI 互換）か、社内に置く AI（Ollama など）を使います。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第20弾のページ](https://kappstore.exbridge.jp/ai-2days-dealdesk#ref=vibeblog-2days-dealdesk)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第20弾のページ](https://kappstore.exbridge.jp/ai-2days-dealdesk#ref=vibeblog-2days-dealdesk)に書いています。
 
 ## よくある質問
 

@@ -32,7 +32,7 @@ permalink: /blog/2026-12-05-youkaigo-nintei-chousa-koumoku-2days-kurage-nintei.h
 
 **サイトにご家族が知りたいことが無い。** 事業所のサイトに、要介護認定を調べているご家族が読みたい中身が無く、検索から相談につながらない。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 要介護認定ナビ](https://kappstore.exbridge.jp/app.php?id=0b560e1299f406a5#ref=vibeblog-2days-kaigo) です。認定調査55問・選択肢181個・特別な医療12項目と、全国1,912市区町村の申請の窓口ページを、PHP 1ファイルと SQLite 1本にした Kurage 要介護認定ナビが土台です。2日間はゼロから作ることには使わず、御社のサイトに置いてご家族の目で見直すことと、御社の名前・窓口・相談の申し込みへの導線を合わせることに使います。
 
@@ -88,7 +88,7 @@ Kurage 要介護認定ナビは生成 AI を使いません。設問・選択肢
 - **置き場所**：PHP 8 と PDO SQLite が使えるサーバー（レンタルサーバーでも可）。データベースサーバーも常駐プロセスも要りません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第46弾のページ](https://kappstore.exbridge.jp/ai-2days-kaigo#ref=vibeblog-2days-kaigo)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第46弾のページ](https://kappstore.exbridge.jp/ai-2days-kaigo#ref=vibeblog-2days-kaigo)に書いています。
 
 ## よくある質問
 

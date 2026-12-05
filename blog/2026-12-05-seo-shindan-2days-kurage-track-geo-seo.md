@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-seo-shindan-2days-kurage-track-geo-seo.html
 
 **診断サービスは月額で、点が毎回ぶれる。** SEO 診断のサービスは月額がかかり、生成AIで判定するものは同じページでも測るたびに点が変わる。直したのに点が下がる。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Track & GEO & SEO](https://kappstore.exbridge.jp/app.php?id=85d96326308722b1#ref=vibeblog-2days-track) です。当社の公開デモで、どなたでも点数まで診断できる形で動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社のサイトを実際に診断して直すところまでに使います。
 
@@ -94,7 +94,7 @@ AI の窓口は読むだけで、新しい診断をかける・設定を変え�
 - **置き場所**：ホームページと同じレンタルサーバー（PHP 8.0 以上・curl・dom・mbstring・gd）。データベースは要りません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第24弾のページ](https://kappstore.exbridge.jp/ai-2days-track#ref=vibeblog-2days-track)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第24弾のページ](https://kappstore.exbridge.jp/ai-2days-track#ref=vibeblog-2days-track)に書いています。
 
 ## よくある質問
 

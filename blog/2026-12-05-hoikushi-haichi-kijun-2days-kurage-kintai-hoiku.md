@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-hoikushi-haichi-kijun-2days-kurage-kintai-hoiku.html
 
 **シフトを組んでから不足に気づく。** シフトを組んで実際に動いてから、朝夕の合同保育や昼の休憩の時間帯に保育士が足りないことに気づく。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 勤怠 保育園版](https://kappstore.exbridge.jp/app.php?id=b7e010bb0869cbde#ref=vibeblog-2days-hoikuen) です。顔打刻の勤怠（Kurage 勤怠）に、クラスと児童数・配置基準の設定・15分ごとの判定・シフト表を足した保育園版です。2日間はゼロから作ることには使わず、園のサーバーに置いてクラスと職員を入れることと、合同保育の時間帯やシフトのパターンを園の運用に合わせることに使います。
 
@@ -94,7 +94,7 @@ AI ができるのは読むことだけで、打刻・クラス・シフト・�
 - **置き場所**：PHP 7.0 以上と SQLite が使えるサーバー（レンタルサーバーでも可・カメラを使うので HTTPS）と、入口に置くタブレットか PC。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第41弾のページ](https://kappstore.exbridge.jp/ai-2days-hoikuen#ref=vibeblog-2days-hoikuen)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第41弾のページ](https://kappstore.exbridge.jp/ai-2days-hoikuen#ref=vibeblog-2days-hoikuen)に書いています。
 
 ## よくある質問
 

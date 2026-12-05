@@ -32,7 +32,7 @@ permalink: /blog/2026-12-05-nakunatta-ato-no-tetsuzuki-2days-kurage-aftercare-na
 
 **期限の根拠を聞かれると困る。** 死亡届は「知った日から7日」、相続登記は2024年から3年以内の義務と、期限は改正で動く。古い解説のまま案内してしまうのが怖い。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage AfterCare Navi](https://kappstore.exbridge.jp/app.php?id=60a6c07508d735ac#ref=vibeblog-2days-aftercare) です。亡くなった後の手続き48件・故人の状況37項目・全国1,912市区町村の窓口ページを、PHP 1ファイルと SQLite 1本にした Kurage AfterCare Navi が土台です。2日間はゼロから作ることには使わず、御社のサイトに置いていつもの相談で試すことと、御社の名前・地域の窓口・提携先への導線を合わせることに使います。
 
@@ -88,7 +88,7 @@ Kurage AfterCare Navi の絞り込みには生成 AI を使いません。手続
 - **置き場所**：PHP 8 と PDO SQLite が使えるサーバー（レンタルサーバーでも可）。データベースサーバーも常駐プロセスも要りません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第45弾のページ](https://kappstore.exbridge.jp/ai-2days-aftercare#ref=vibeblog-2days-aftercare)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第45弾のページ](https://kappstore.exbridge.jp/ai-2days-aftercare#ref=vibeblog-2days-aftercare)に書いています。
 
 ## よくある質問
 

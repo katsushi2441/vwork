@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-kaiin-kanri-system-2days-kurage-db-agent.html
 
 **AI に台帳を任せたいが、全部は見せたくない。** 「要フォローの人を出して」「在庫を直して」と AI に頼みたい。でも、見せたくない列や、消されては困る表がある。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage DB Agent](https://kappstore.exbridge.jp/app.php?id=719429354f079793#ref=vibeblog-2days-dbagent) です。当社でも、通販サイトの商品の台帳を AI に読み書きさせるときの入口に使っている、すでに動いている製品です。2日間はゼロから作ることには使わず、御社の台帳を移すことと、見せる範囲を決めることに使います。
 
@@ -90,7 +90,7 @@ Kurage DB Agent には AI の窓口（MCP）と、AI が叩けるコマンドが
 - **置き場所**：PHP が動くホームページのレンタルサーバー、いまお使いのサーバー、新しく用意する Linux のマシンのどれか。データベースは MySQL か、ファイル1つ（SQLite）で動きます。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第14弾のページ](https://kappstore.exbridge.jp/ai-2days-dbagent#ref=vibeblog-2days-dbagent)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第14弾のページ](https://kappstore.exbridge.jp/ai-2days-dbagent#ref=vibeblog-2days-dbagent)に書いています。
 
 ## よくある質問
 

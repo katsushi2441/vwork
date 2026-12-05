@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-kaizan-kenchi-2days-kurage-security-watch.html
 
 **知らせが多すぎて、見なくなる。** 更新のたびに「ファイルが変わりました」と届く仕組みでは、本当に危ない知らせが埋もれてしまう。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Security Watch](https://kappstore.exbridge.jp/app.php?id=9dd7d5be638f9cb8#ref=vibeblog-2days-secwatch) です。当社の4つのサイト（約17万ファイル）で毎時動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社のサイトの CMS に合わせて誤検知を減らすことに使います。
 
@@ -94,7 +94,7 @@ AI の窓口はデータベースを読み取り専用で開くだけで、見�
 - **置き場所**：見張られる側：PHP 8 が動き、FTPS でファイルを置けるレンタルサーバー（管理者の権限は要りません）。見張る側：Python が動く社内の Linux サーバー1台（外から受ける口は開けません）。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第30弾のページ](https://kappstore.exbridge.jp/ai-2days-secwatch#ref=vibeblog-2days-secwatch)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第30弾のページ](https://kappstore.exbridge.jp/ai-2days-secwatch#ref=vibeblog-2days-secwatch)に書いています。
 
 ## よくある質問
 

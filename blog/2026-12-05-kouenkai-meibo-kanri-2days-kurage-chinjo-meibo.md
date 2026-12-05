@@ -32,7 +32,7 @@ permalink: /blog/2026-12-05-kouenkai-meibo-kanri-2days-kurage-chinjo-meibo.html
 
 **訪問がしばらく空いた人に気づけない。** どの地区の誰をしばらく訪問できていないかが分からず、回る順番も毎回地図を見て考えている。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 陳情・名簿](https://kappstore.exbridge.jp/app.php?id=693d908eee26177a#ref=vibeblog-2days-chinjo) です。名簿の取り込みと重複・家族の判定、訪問の計画と地図、陳情・相談の板、行事の出欠、操作の記録と毎日の控えを、PHP と SQLite だけで動くようにした Kurage 陳情・名簿が土台です。2日間はゼロから作ることには使わず、事務所のサーバーに置いて名簿を入れることと、陳情の段階や地区の分け方を事務所の流れに合わせることに使います。
 
@@ -88,7 +88,7 @@ Kurage 陳情・名簿の名簿・訪問・陳情の管理には生成 AI を使
 - **置き場所**：PHP 8.1 以上と SQLite が使えるサーバー（事務所のサーバーかレンタルサーバー）。MySQL は使いません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第49弾のページ](https://kappstore.exbridge.jp/ai-2days-chinjo#ref=vibeblog-2days-chinjo)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第49弾のページ](https://kappstore.exbridge.jp/ai-2days-chinjo#ref=vibeblog-2days-chinjo)に書いています。
 
 ## よくある質問
 

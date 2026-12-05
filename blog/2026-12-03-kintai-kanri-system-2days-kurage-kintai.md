@@ -36,7 +36,7 @@ permalink: /blog/2026-12-03-kintai-kanri-system-2days-kurage-kintai.html
 
 **勤怠のクラウドは、1人いくらの月額が重い。** 人数が増えるほど月額が増える。パート・アルバイトまで入れると、勤怠だけでかなりの金額になる。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Kintai](https://kappstore.exbridge.jp/app.php?id=f0f56c6e4da881be#ref=vibeblog-2days-kintai) です。すでに動いている製品なので、2日間はゼロから作ることには使わず、御社のデータと業務に合わせることに使います。
 
@@ -88,7 +88,7 @@ permalink: /blog/2026-12-03-kintai-kanri-system-2days-kurage-kintai.html
 - **置き場所**：ホームページのレンタルサーバー（PHP・HTTPS が使えるもの）か、いまお使いのサーバーと、入口に置くカメラ付きのタブレットか PC。顔認証のカメラは HTTPS でないと動きません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第7弾のページ](https://kappstore.exbridge.jp/ai-2days-kintai#ref=vibeblog-2days-kintai)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第7弾のページ](https://kappstore.exbridge.jp/ai-2days-kintai#ref=vibeblog-2days-kintai)に書いています。
 
 ## よくある質問
 

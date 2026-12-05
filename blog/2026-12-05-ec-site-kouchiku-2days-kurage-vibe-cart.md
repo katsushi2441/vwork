@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-ec-site-kouchiku-2days-kurage-vibe-cart.html
 
 **商品の登録や価格改定が、担当の手作業。** 新しい商品の登録や、メーカーの値上げに合わせた価格の直しを、管理画面で1件ずつ打ち込んでいる。品数が増えるほど追いつかない。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Vibe-Cart](https://kappstore.exbridge.jp/app.php?id=754c7ddb5f1c8f26#ref=vibeblog-2days-vibecart) です。当社の X-Direct が毎日の受注・発送に使っている、すでに動いている製品なので、2日間はゼロから作ることには使わず、御社の商品・送料・支払い方法に合わせることに使います。
 
@@ -90,7 +90,7 @@ AI が動くのは、人が頼んだときだけです。AI の窓口から使�
 - **置き場所**：PHP 8.2 以上が動き HTTPS で公開できるレンタルサーバー（独自ドメイン）。データベースのサーバーは要らず、ファイル1つ（SQLite）に保存します。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第13弾のページ](https://kappstore.exbridge.jp/ai-2days-vibecart#ref=vibeblog-2days-vibecart)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第13弾のページ](https://kappstore.exbridge.jp/ai-2days-vibecart#ref=vibeblog-2days-vibecart)に書いています。
 
 ## よくある質問
 

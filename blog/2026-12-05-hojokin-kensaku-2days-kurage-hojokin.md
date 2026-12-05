@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-hojokin-kensaku-2days-kurage-hojokin.html
 
 **地元の制度が全国の公募に埋もれる。** 検索すると全国向けの大きな補助金ばかりが出て、県や市の小さな制度が見つけにくい。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 補助金ナビ](https://kappstore.exbridge.jp/app.php?id=0ad3f1528024edcd#ref=vibeblog-2days-hojokin) です。Jグランツの公開データを毎日取り込んで公開している製品です（2026年12月5日の取り込みで469件・うち受付中281件）。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、Jグランツに載らない地元の自治体の制度を足すことに使います。
 
@@ -94,7 +94,7 @@ Jグランツに載らない地元の自治体の制度を、公式ページか�
 - **置き場所**：Python 3.10 以上が動く社内の Linux サーバー1台（データベースは SQLite・外部の有料サービスは要りません）。公開するなら PHP のレンタルサーバーから中継できます。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第35弾のページ](https://kappstore.exbridge.jp/ai-2days-hojokin#ref=vibeblog-2days-hojokin)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第35弾のページ](https://kappstore.exbridge.jp/ai-2days-hojokin#ref=vibeblog-2days-hojokin)に書いています。
 
 ## よくある質問
 

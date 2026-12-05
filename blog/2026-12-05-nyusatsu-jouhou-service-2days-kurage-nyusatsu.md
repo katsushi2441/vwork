@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-nyusatsu-jouhou-service-2days-kurage-nyusatsu.html
 
 **どの発注機関が、何を出しているか分からない。** どの機関が、どんな分野の公告をどのくらい出しているかが分からないので、営業の的を絞れない。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 入札情報ナビ](https://kappstore.exbridge.jp/app.php?id=464a65ef3e6a3646#ref=vibeblog-2days-nyusatsu) です。全国の入札公告 約3万2千件（直近120日・発注機関 約1,450）を毎日取り込んで公開している製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社の分野のキーワードに合わせて毎朝使える形にすることに使います。
 
@@ -94,7 +94,7 @@ AI ができるのは検索だけで、データを書き換える口はあり�
 - **置き場所**：PHP 8.1 以上と SQLite が使えるサーバー（レンタルサーバーでも可）。データを取り込むのは Python 3.10 以上（標準ライブラリだけ）が動くサーバー1台。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第36弾のページ](https://kappstore.exbridge.jp/ai-2days-nyusatsu#ref=vibeblog-2days-nyusatsu)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第36弾のページ](https://kappstore.exbridge.jp/ai-2days-nyusatsu#ref=vibeblog-2days-nyusatsu)に書いています。
 
 ## よくある質問
 

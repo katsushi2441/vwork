@@ -32,7 +32,7 @@ permalink: /blog/2026-12-05-shuro-keizoku-shien-jigyosho-navi-2days-kurage-shuro
 
 **地域の様子を数字で説明できない。** A型・B型がこの市にいくつあるのか、減っているのか、を聞かれても、すぐに数字で答えられない。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 就労継続支援ナビ](https://kappstore.exbridge.jp/app.php?id=790cee5b922df2e4#ref=vibeblog-2days-shuro) です。WAM NET（福祉医療機構）の障害福祉サービス等情報公表システムの公開データ（毎年3月末・9月末に更新）を、半年ごとの時点つきで SQLite に入れ、PHP の1ファイルで探せるようにした Kurage 就労継続支援ナビが土台です。2日間はゼロから作ることには使わず、御社のサイトに置いていつものご相談で試すことと、御社の名前・ご相談への導線を合わせることに使います。
 
@@ -86,7 +86,7 @@ Kurage 就労継続支援ナビの検索には生成 AI を使いません。住
 - **置き場所**：PHP 8 と PDO SQLite が動くサーバー（レンタルサーバーでも可）。データベースサーバーは使いません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第48弾のページ](https://kappstore.exbridge.jp/ai-2days-shuro#ref=vibeblog-2days-shuro)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第48弾のページ](https://kappstore.exbridge.jp/ai-2days-shuro#ref=vibeblog-2days-shuro)に書いています。
 
 ## よくある質問
 

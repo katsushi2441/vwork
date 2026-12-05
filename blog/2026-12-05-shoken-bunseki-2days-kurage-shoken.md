@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-shoken-bunseki-2days-kurage-shoken.html
 
 **円で描いた商圏は、実際の道とずれる。** 川や線路をまたぐと、直線では近くても歩いては遠い。半径の円で数えた人口は、実際に来られる人の数とずれてしまう。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 商圏分析](https://kappstore.exbridge.jp/app.php?id=a5ac4b9f1fdb6d19#ref=vibeblog-2days-shoken) です。当社の公開ページで、どなたでも試せる形で動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社の使い方に合わせることに使います。
 
@@ -90,7 +90,7 @@ Kurage 商圏分析には AI の窓口（MCP）が入っています。Claude �
 - **置き場所**：Python と Docker が動くサーバー（VPS か、新しく用意する Linux のマシン。メモリ4GB以上）。ホームページのレンタルサーバーでは動きません。外に公開する画面だけをレンタルサーバーに置くことはできます。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第15弾のページ](https://kappstore.exbridge.jp/ai-2days-shoken#ref=vibeblog-2days-shoken)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第15弾のページ](https://kappstore.exbridge.jp/ai-2days-shoken#ref=vibeblog-2days-shoken)に書いています。
 
 ## よくある質問
 

@@ -36,7 +36,7 @@ permalink: /blog/2026-12-03-bi-tool-2days-kurage-bi-base.html
 
 **AI に聞いてみたいが、数字を渡すのが怖い。** 売上や得意先のデータを、そのまま外のAIサービスに貼るのは避けたい。見せてよい範囲を決めてから使いたい。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage BI Base](https://kappstore.exbridge.jp/app.php?id=c96057eb101e86e2#ref=vibeblog-2days-bi) です。すでに動いている製品なので、2日間はゼロから作ることには使わず、御社のデータと業務に合わせることに使います。
 
@@ -88,7 +88,7 @@ permalink: /blog/2026-12-03-bi-tool-2days-kurage-bi-base.html
 - **置き場所**：ホームページのレンタルサーバー（PHP 8.3）、いまお使いのサーバー、新しく用意する Linux のマシンのどれか。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第1弾のページ](https://kappstore.exbridge.jp/ai-2days-bi#ref=vibeblog-2days-bi)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第1弾のページ](https://kappstore.exbridge.jp/ai-2days-bi#ref=vibeblog-2days-bi)に書いています。
 
 ## よくある質問
 

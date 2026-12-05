@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-denwa-ai-bunseki-2days-kurage-tsuwa-ai-bunseki.html
 
 **不在着信や留守電が、そのままになっている。** 折り返したつもりの不在着信が、誰も掛け直していなかった。そのお客様は、もう別の会社に頼んでいる。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 通話AI分析](https://kappstore.exbridge.jp/app.php?id=040964c27c153ec2#ref=vibeblog-2days-callai) です。当社の公開デモで、架空の水まわり修理会社の電話を使って、どなたでも触れる形で動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社の電話の通知・用件・言い回しに合わせることに使います。
 
@@ -94,7 +94,7 @@ AI の窓口はデータベースを読み取り専用で開くだけで、取�
 - **置き場所**：Python が動く社内のサーバー1台（Linux）。外から受ける口は開けず、こちらからメールを読みに行くだけです。AI の要点を付けるなら、社内に置く AI か OpenAI 互換の API（無くても動きます）。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第27弾のページ](https://kappstore.exbridge.jp/ai-2days-callai#ref=vibeblog-2days-callai)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第27弾のページ](https://kappstore.exbridge.jp/ai-2days-callai#ref=vibeblog-2days-callai)に書いています。
 
 ## よくある質問
 

@@ -40,7 +40,7 @@ permalink: /blog/2026-12-05-groupware-2days-kurage-vibe-groupware.html
 
 **人数が増えるたびに、毎月の料金が上がる。** クラウドのグループウェアは1人あたりの月額で、人数が増えるほど料金が上がる。パートさんまで入れると、とても払えない。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Vibe Groupware](https://kappstore.exbridge.jp/app.php?id=fe433e5061769cba#ref=vibeblog-2days-groupware) です。当社の公開デモで、架空の会社のデータを使って、どなたでも触れる形で動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社の施設・申請の様式・承認の順番に合わせることに使います。
 
@@ -92,7 +92,7 @@ Kurage Vibe Groupware には、AI の窓口（MCP）を入れました。Claude 
 - **置き場所**：PHP が動くホームページのレンタルサーバー、いまお使いのサーバー、新しく用意する Linux のマシンのどれか（PHP 7.0 以上）。データベースは要らず、ファイルに保存します。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第16弾のページ](https://kappstore.exbridge.jp/ai-2days-groupware#ref=vibeblog-2days-groupware)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第16弾のページ](https://kappstore.exbridge.jp/ai-2days-groupware#ref=vibeblog-2days-groupware)に書いています。
 
 ## よくある質問
 

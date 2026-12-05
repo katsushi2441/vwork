@@ -32,7 +32,7 @@ permalink: /blog/2026-12-06-leantime-nihongo-customize-2days.html
 
 **自社の進め方に合わない。** 部署と案件の分け方や、優先度・状態の言葉が自社の言い方と違い、使われないまま終わってしまう。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社が公式の docker イメージ v3.13.2 で実測して作った [Leantime 日本語導入キット](https://kappstore.exbridge.jp/app.php?id=b3654ce58ec539b3#ref=vibeblog-2days-leantime) です。インストール、日本語の差し込み（本家の訳3,645項目中3,539＝97.6%に、残りと誤訳の71項目を足したもの）、Excel・Trello・Asana からの CSV 移行、部署と案件の設計、バックアップと復元テストまでを手順にしてあるので、2日間は立てることではなく、御社の体制と要件に合わせることに使えます。
 
@@ -87,7 +87,7 @@ Leantime は毎週のように新しい版が出ます。版を固定して、�
 - **データ**：手元の工程表やタスクの一覧（Excel・Trello・Asana から CSV で）、部署と案件の分け方、使う人の名前と役割。
 - **置き場所**：Docker が動く Linux のサーバー（Leantime 本体と MySQL 8.4 を docker compose で動かします）。社内のマシンでもクラウドでも置けます。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第51弾のページ](https://kappstore.exbridge.jp/ai-2days-leantime#ref=vibeblog-2days-leantime)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第51弾のページ](https://kappstore.exbridge.jp/ai-2days-leantime#ref=vibeblog-2days-leantime)に書いています。
 
 ## よくある質問
 

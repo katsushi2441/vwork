@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-shinseisho-jidou-kinyu-2days-kurage-fillout.html
 
 **AI に書かせるのは怖い。** 申請書の文章を AI に作文されると事故になる。会社の情報や書類を外部の AI サービスに渡すのにも抵抗がある。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 申請書記入アシスト](https://kappstore.exbridge.jp/app.php?id=6ae90e27bf778a42#ref=vibeblog-2days-shinsei) です。Word・Excel・PDF（旧形式の .doc・.xls も）の様式を埋める仕組みと、AI の窓口（MCP）を同梱した製品です。2日間はゼロから作ることには使わず、御社のサーバーに置いて、いつも書く様式で埋まり方を確かめることと、御社の書類に合わせて整えることに使います。
 
@@ -94,7 +94,7 @@ AI の窓口（MCP）も製品に入っています。Claude などの AI から
 - **置き場所**：Python 3.10 以上と LibreOffice が動くサーバー（VPS・社内のサーバー）と、AI を動かすサーバー（Ollama・GPU があると速い）。共有のレンタルサーバーでは動きません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第40弾のページ](https://kappstore.exbridge.jp/ai-2days-shinsei#ref=vibeblog-2days-shinsei)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第40弾のページ](https://kappstore.exbridge.jp/ai-2days-shinsei#ref=vibeblog-2days-shinsei)に書いています。
 
 ## よくある質問
 

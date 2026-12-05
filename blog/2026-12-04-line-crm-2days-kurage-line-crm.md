@@ -36,7 +36,7 @@ permalink: /blog/2026-12-04-line-crm-2days-kurage-line-crm.html
 
 **月額の LINE CRM は、うちの規模には高い。** LINE 向けの顧客管理ツールは月額制が多く、使う人数や友だちの数で料金が上がる。相談の窓口に使いたいだけなのに、毎月の費用が続く。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage LINE CRM](https://kappstore.exbridge.jp/app.php?id=0e723e981c922df6#ref=vibeblog-2days-line) です。すでに動いている製品なので、2日間はゼロから作ることには使わず、御社の LINE公式アカウントと相談の流れに合わせることに使います。
 
@@ -88,7 +88,7 @@ AI が台帳を書き換えたり、お客様に LINE を送ったりするの�
 - **置き場所**：PHP が動き HTTPS で公開できるサーバー（ホームページのレンタルサーバーで動きます）。データベースサーバーは要らず、ファイル1つ（SQLite）に保存します。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第10弾のページ](https://kappstore.exbridge.jp/ai-2days-line#ref=vibeblog-2days-line)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第10弾のページ](https://kappstore.exbridge.jp/ai-2days-line#ref=vibeblog-2days-line)に書いています。
 
 ## よくある質問
 

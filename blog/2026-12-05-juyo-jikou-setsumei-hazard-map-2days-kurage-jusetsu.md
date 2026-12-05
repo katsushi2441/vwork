@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-juyo-jikou-setsumei-hazard-map-2days-kurage-jusetsu.
 
 **調べていない項目を「該当なし」と書く怖さ。** 国や県のデータに無い区域を、空欄や「該当なし」で流してしまうと、重要事項説明の誤りに直結する。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 重説 災害項目チェック](https://kappstore.exbridge.jp/app.php?id=01d71e3bd7f717a8#ref=vibeblog-2days-jusetsu) です。洪水・内水・高潮の判定（kflood）に、土砂災害（khazard）・津波（ktsunami）・盛土規制区域（kmorido）・災害危険区域（kriskarea）の判定エンジンを束ねた一式です。2日間はゼロから作ることには使わず、御社のサーバーに置いて営業エリアのデータを取り込むことと、紙のレイアウトや物件一覧の一括判定を御社の重説の流れに合わせることに使います。
 
@@ -94,7 +94,7 @@ AI ができるのは読むことだけで、判定の結果を変える口は�
 - **置き場所**：Linux のサーバー（Docker で PostGIS を動かします）と、営業エリアのデータを入れるディスク。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第42弾のページ](https://kappstore.exbridge.jp/ai-2days-jusetsu#ref=vibeblog-2days-jusetsu)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第42弾のページ](https://kappstore.exbridge.jp/ai-2days-jusetsu#ref=vibeblog-2days-jusetsu)に書いています。
 
 ## よくある質問
 

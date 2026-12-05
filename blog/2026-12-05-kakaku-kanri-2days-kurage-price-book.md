@@ -36,7 +36,7 @@ permalink: /blog/2026-12-05-kakaku-kanri-2days-kurage-price-book.html
 
 **赤字の値段や、廃番の品を売り続けていた。** 仕入れ値が上がったのに売価を直し忘れた品や、価格表から消えた品が、そのまま通販サイトに載っている。気づくのは注文が入ってから。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Price Book](https://kappstore.exbridge.jp/app.php?id=c0afc3190603bc2e#ref=vibeblog-2days-pricebook) です。当社の通販サイトの値付けにも毎日使っている、すでに動いている製品なので、2日間はゼロから作ることには使わず、御社の価格表と値付けの決まりに合わせることに使います。
 
@@ -88,7 +88,7 @@ AI ができるのは、案を出すところまでです。AI は売価を変�
 - **置き場所**：PHP 8.3 が動くホームページのレンタルサーバー、いまお使いのサーバー、新しく用意する Linux のマシンのどれか。データベースは MySQL か、ファイル1つ（SQLite）で動きます。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第11弾のページ](https://kappstore.exbridge.jp/ai-2days-pricebook#ref=vibeblog-2days-pricebook)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第11弾のページ](https://kappstore.exbridge.jp/ai-2days-pricebook#ref=vibeblog-2days-pricebook)に書いています。
 
 ## よくある質問
 

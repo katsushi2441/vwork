@@ -36,7 +36,7 @@ permalink: /blog/2026-12-03-mitsumori-kanri-system-2days-kurage-order-desk.html
 
 **Excel の管理表が、更新されなくなる。** 見積の管理表を作っても、忙しいと更新が後回しになり、表と実際がずれていく。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Order Desk](https://kappstore.exbridge.jp/app.php?id=ab68ca1cf490658b#ref=vibeblog-2days-orderdesk) です。すでに動いている製品なので、2日間はゼロから作ることには使わず、御社のデータと業務に合わせることに使います。
 
@@ -84,7 +84,7 @@ permalink: /blog/2026-12-03-mitsumori-kanri-system-2days-kurage-order-desk.html
 - **置き場所**：ホームページのレンタルサーバー（PHP 8.3）、いまお使いのサーバー、新しく用意する Linux のマシンのどれか。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第4弾のページ](https://kappstore.exbridge.jp/ai-2days-orderdesk#ref=vibeblog-2days-orderdesk)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第4弾のページ](https://kappstore.exbridge.jp/ai-2days-orderdesk#ref=vibeblog-2days-orderdesk)に書いています。
 
 ## よくある質問
 

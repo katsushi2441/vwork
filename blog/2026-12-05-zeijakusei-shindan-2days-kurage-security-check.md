@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-zeijakusei-shindan-2days-kurage-security-check.html
 
 **お客様のサイトの点検を、説明しにくい。** サイトを作って納めたお客様に、どこが弱いのか、何を直すべきかを、根拠つきで説明する資料が無い。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Security Check](https://kappstore.exbridge.jp/app.php?id=a96e95e176b48800#ref=vibeblog-2days-seccheck) です。当社の公開デモで、どなたでも URL を入れて診断できる形で動いている製品です（公開デモは点数と件数だけの軽い版です）。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、画面の言葉・診断書・公開のしかたを御社に合わせることに使います。
 
@@ -94,7 +94,7 @@ AI の窓口は読むだけで、新しく診断する・消すことはでき�
 - **置き場所**：PHP 8 が動くホームページのレンタルサーバー。データベースは要りません。生成 AI も外部の API も使いません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第29弾のページ](https://kappstore.exbridge.jp/ai-2days-seccheck#ref=vibeblog-2days-seccheck)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第29弾のページ](https://kappstore.exbridge.jp/ai-2days-seccheck#ref=vibeblog-2days-seccheck)に書いています。
 
 ## よくある質問
 

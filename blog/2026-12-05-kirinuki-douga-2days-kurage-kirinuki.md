@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-kirinuki-douga-2days-kurage-kirinuki.html
 
 **社内の動画を、外のサービスに上げたくない。** 社員の顔や社内の話が映った動画を、海外のクラウドの編集サービスに上げるのはためらう。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 切り抜き](https://kappstore.exbridge.jp/app.php?id=9d437d749cb493a9#ref=vibeblog-2days-kirinuki) です。当社の公開デモで、当社の実演動画を見本に、どなたでも切り抜きを作れる形で動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社の動画・固有名詞・テロップの好みに合わせることに使います。
 
@@ -94,7 +94,7 @@ AI の窓口は読むだけで、動画を受け付ける・作り直す・消�
 - **置き場所**：Python と ffmpeg が動く社内のサーバーかパソコン（Linux または Mac）。NVIDIA の GPU があれば文字起こしが速くなります。AI は社内に置く LLM（gemma4 など）か、OpenAI 互換の API を使います。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第26弾のページ](https://kappstore.exbridge.jp/ai-2days-kirinuki#ref=vibeblog-2days-kirinuki)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第26弾のページ](https://kappstore.exbridge.jp/ai-2days-kirinuki#ref=vibeblog-2days-kirinuki)に書いています。
 
 ## よくある質問
 

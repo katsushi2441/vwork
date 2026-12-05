@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-yoken-teigisho-2days-kurage-architect.html
 
 **決まっていないことに、作り始めてから気づく。** 分納はあるのか、誰が承認するのか。作り始めてから決まっていないことが次々に出て、手戻りになる。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage Architect](https://kappstore.exbridge.jp/app.php?id=cfb7c4a69621600f#ref=vibeblog-2days-architect) です。当社でもサービスとして公開している製品です。2日間はゼロから作ることには使わず、御社のサーバーと AI に置くことと、AI の聞き方と要件定義書の章立てを御社に合わせることに使います。
 
@@ -90,7 +90,7 @@ AI ができるのは読むことだけで、要件の書き換えや設計書�
 - **置き場所**：Python 3.10 以上が動く社内のマシンか VPS（PHP のレンタルサーバーでは動きません）。会話に使う AI は、社内に置く Ollama（GPU のあるマシンが快適です）か、Ollama 互換の API を持つサーバー。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第22弾のページ](https://kappstore.exbridge.jp/ai-2days-architect#ref=vibeblog-2days-architect)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第22弾のページ](https://kappstore.exbridge.jp/ai-2days-architect#ref=vibeblog-2days-architect)に書いています。
 
 ## よくある質問
 

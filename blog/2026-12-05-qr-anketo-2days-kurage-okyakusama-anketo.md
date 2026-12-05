@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-qr-anketo-2days-kurage-okyakusama-anketo.html
 
 **外国のお客様の声が聞けない。** 外国のお客様が増えたが、日本語のアンケートでは答えてもらえない。何に困っているのかが分からない。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage お客様アンケート](https://kappstore.exbridge.jp/app.php?id=0ef9191df8969b56#ref=vibeblog-2days-survey) です。当社の公開デモで、架空のお店「カフェ くらげ」を使って、お客様の画面も管理画面も触れる形で動いている製品です。2日間はゼロから作ることには使わず、御社のお店の設問・席・メールに合わせて、QR コードを置くところまでに使います。
 
@@ -94,7 +94,7 @@ AI の窓口は読むだけで、回答の削除・設定の変更・メール�
 - **置き場所**：PHP 8 と SQLite が動くホームページのレンタルサーバー。ひと言の AI まとめと口コミへの返信の下書きには、OpenAI 互換の API か、社内に置く AI を使います。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第25弾のページ](https://kappstore.exbridge.jp/ai-2days-survey#ref=vibeblog-2days-survey)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第25弾のページ](https://kappstore.exbridge.jp/ai-2days-survey#ref=vibeblog-2days-survey)に書いています。
 
 ## よくある質問
 

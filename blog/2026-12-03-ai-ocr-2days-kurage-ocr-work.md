@@ -36,7 +36,7 @@ permalink: /blog/2026-12-03-ai-ocr-2days-kurage-ocr-work.html
 
 **取引先の書類を、外のサービスに送りたくない。** 注文書には取引先の名前・住所・金額が書いてある。クラウドに上げずに、社内で読ませたい。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage OCR Work](https://kappstore.exbridge.jp/app.php?id=ef52a62e1c6bbe7a#ref=vibeblog-2days-ocr) です。すでに動いている製品なので、2日間はゼロから作ることには使わず、御社のデータと業務に合わせることに使います。
 
@@ -84,7 +84,7 @@ AI-OCR は、読み方の選び方で結果が大きく変わります。見本�
 - **置き場所**：Python が動く Linux のマシン（社内のPCかサーバー）。レンタルサーバーでは動きません。手書きを生成AIに読ませるなら、GPU のあるマシンか、生成AIの API。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第3弾のページ](https://kappstore.exbridge.jp/ai-2days-ocr#ref=vibeblog-2days-ocr)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第3弾のページ](https://kappstore.exbridge.jp/ai-2days-ocr#ref=vibeblog-2days-ocr)に書いています。
 
 ## よくある質問
 

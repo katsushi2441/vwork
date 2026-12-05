@@ -36,7 +36,7 @@ permalink: /blog/2026-12-04-ai-task-kanri-mail-2days-kurage-ai-mail.html
 
 **タスク管理のツールに、メールを書き写すのが手間。** タスク管理のツールを入れても、メールの中身を毎回打ち込むのが続かない。結局、受信箱がタスクの一覧になっている。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage AI Mail](https://kappstore.exbridge.jp/app.php?id=aab2d76b795ae2f3#ref=vibeblog-2days-mail) です。当社の通販の受発注のメールを、実際にこの看板で回しています。すでに動いている製品なので、2日間はゼロから作ることには使わず、御社のメールと決まりに合わせることに使います。
 
@@ -86,7 +86,7 @@ permalink: /blog/2026-12-04-ai-task-kanri-mail-2days-kurage-ai-mail.html
 - **置き場所**：Roundcube（ウェブメール）を置ける PHP のサーバー（ホームページのレンタルサーバーか、いまお使いのサーバー）と、カスタムキーワードを保存できる IMAP のメールサーバー（Dovecot や多くのレンタルサーバーのメール）。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第9弾のページ](https://kappstore.exbridge.jp/ai-2days-mail#ref=vibeblog-2days-mail)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第9弾のページ](https://kappstore.exbridge.jp/ai-2days-mail#ref=vibeblog-2days-mail)に書いています。
 
 ## よくある質問
 

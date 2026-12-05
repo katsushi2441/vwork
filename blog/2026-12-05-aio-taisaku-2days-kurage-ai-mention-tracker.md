@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-aio-taisaku-2days-kurage-ai-mention-tracker.html
 
 **業者の報告が、毎回ぶれる。** AI に聞くたびに答えが変わり、生成AIに判定させた報告では、前の月と比べられない。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage AI言及トラッカー](https://kappstore.exbridge.jp/app.php?id=6e3c38c7a92a5da8#ref=vibeblog-2days-mention) です。当社自身のホームページで毎週動かしている製品です。2日間はゼロから作ることには使わず、御社の質問・名前の言い方・ホームページに合わせて、毎週の記録が回るところまでに使います。
 
@@ -90,7 +90,7 @@ AI の窓口は読むだけで、質問を投げる・ページを作る・公�
 - **置き場所**：Python 3 が動く社内のマシンか VPS（毎週決まった時刻に動かします）。AI に聞くために ChatGPT の有料プラン（Codex CLI でログイン）。キーワードの洗い出しには社内に置く AI（Ollama）を使います。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第23弾のページ](https://kappstore.exbridge.jp/ai-2days-mention#ref=vibeblog-2days-mention)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第23弾のページ](https://kappstore.exbridge.jp/ai-2days-mention#ref=vibeblog-2days-mention)に書いています。
 
 ## よくある質問
 

@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-koukoku-hyougen-check-2days-kurage-hyogen.html
 
 **顧客のサイトを毎回人の目で見ている。** 制作会社や代理店として、顧客のホームページの表現を毎回人の目で点検していて、担当者によって見落としや基準のばらつきが出る。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 広告表現チェック](https://kappstore.exbridge.jp/app.php?id=cb0b3c587a75fc8a#ref=vibeblog-2days-adcheck) です。全業種共通の決まりに加えて、生活関連サービス（水道修理・害虫駆除・鍵・リフォーム・不用品回収）と人材派遣・職業紹介の決まりが入っている製品です。2日間はゼロから作ることには使わず、御社や顧客のサイトで点検を通すことと、御社の業種で確かめたい表現を決まりに足すことに使います。
 
@@ -94,7 +94,7 @@ AI の窓口（MCP）も入れました。Claude などの AI から画面と同
 - **置き場所**：PHP 8.0 以上（curl）が動くサーバー（レンタルサーバーでも可）。データベース・Composer・npm・cron は要りません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第39弾のページ](https://kappstore.exbridge.jp/ai-2days-adcheck#ref=vibeblog-2days-adcheck)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第39弾のページ](https://kappstore.exbridge.jp/ai-2days-adcheck#ref=vibeblog-2days-adcheck)に書いています。
 
 ## よくある質問
 

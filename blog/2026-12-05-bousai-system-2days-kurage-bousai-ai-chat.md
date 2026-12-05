@@ -32,7 +32,7 @@ permalink: /blog/2026-12-05-bousai-system-2days-kurage-bousai-ai-chat.html
 
 **施設の場所の想定を覚えていない。** 施設の場所が洪水・高潮・土砂災害・津波でどこまで浸かる想定なのかを、いざというときに思い出せない。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 防災AIチャット](https://kappstore.exbridge.jp/app.php?id=cf817fdce13ee120#ref=vibeblog-2days-bousai) です。防災AIチャット（kbousai）と、判定を受け持つ4つのエンジン（洪水・内水・高潮／土砂災害／津波／指定緊急避難場所）の一式が土台です。2日間はゼロから作ることには使わず、御社のサーバーに置いて施設の地域のデータを取り込むことと、施設の名前・拠点・避難先・質問のボタンを避難計画に合わせることに使います。
 
@@ -88,7 +88,7 @@ AI の窓口（MCP）は製品に最初から入っています。Claude など�
 - **置き場所**：Linux のサーバー（Python と、ハザードの判定に使う PostGIS を Docker で動かします）。AI の言い換えに Ollama を使う場合は GPU のあるマシン（無くても規則の答えは出ます）。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第44弾のページ](https://kappstore.exbridge.jp/ai-2days-bousai#ref=vibeblog-2days-bousai)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第44弾のページ](https://kappstore.exbridge.jp/ai-2days-bousai#ref=vibeblog-2days-bousai)に書いています。
 
 ## よくある質問
 

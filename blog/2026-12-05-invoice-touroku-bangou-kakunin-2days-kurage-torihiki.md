@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-invoice-touroku-bangou-kakunin-2days-kurage-torihiki
 
 **合併・清算した取引先が残っている。** 取引先マスタに、合併で解散した会社や清算を終えた会社が残ったまま。商号や所在地が変わったことも、請求書が届くまで分からない。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 取引先チェック](https://kappstore.exbridge.jp/app.php?id=3925790d5cdbe66e#ref=vibeblog-2days-torihiki) です。愛知県に本店のある法人 約28万8千社のデータで公開している製品です。2日間はゼロから作ることには使わず、御社のサーバーにデータを組むことと、御社の取引先マスタの形に合わせることに使います。
 
@@ -94,7 +94,7 @@ AI の窓口でできるのは照合とデータの時点を見ることだけ�
 - **置き場所**：PHP 8.1 以上と SQLite が使えるサーバー（レンタルサーバーでも可）。データを組むのは Python 3.10 以上（標準ライブラリだけ）が動くサーバー1台。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第31弾のページ](https://kappstore.exbridge.jp/ai-2days-torihiki#ref=vibeblog-2days-torihiki)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第31弾のページ](https://kappstore.exbridge.jp/ai-2days-torihiki#ref=vibeblog-2days-torihiki)に書いています。
 
 ## よくある質問
 

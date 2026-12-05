@@ -40,7 +40,7 @@ permalink: /blog/2026-12-05-yoyaku-system-2days-kurage-reserve.html
 
 **電話口で空きを探すのに手間取る。** 電話で「明日の午後は空いてますか」と聞かれてから、台帳をめくって探す。お客様を待たせてしまう。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 予約・受付](https://kappstore.exbridge.jp/app.php?id=362c94ab4e1384f2#ref=vibeblog-2days-reserve) です。当社の公開デモで、どなたでも予約ページと管理画面を触れる形で動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社のメニュー・営業時間・受付のルールに合わせることに使います。
 
@@ -92,7 +92,7 @@ Kurage 予約・受付には、AI の窓口（MCP）を入れました。Claude 
 - **置き場所**：PHP が動くホームページのレンタルサーバー、いまお使いのサーバー、新しく用意する Linux のマシンのどれか（PHP 5.6 以上）。データベースは要らず、ファイルに保存します。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第18弾のページ](https://kappstore.exbridge.jp/ai-2days-reserve#ref=vibeblog-2days-reserve)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第18弾のページ](https://kappstore.exbridge.jp/ai-2days-reserve#ref=vibeblog-2days-reserve)に書いています。
 
 ## よくある質問
 

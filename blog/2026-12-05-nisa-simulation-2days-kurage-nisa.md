@@ -32,7 +32,7 @@ permalink: /blog/2026-12-05-nisa-simulation-2days-kurage-nisa.html
 
 **試算が「予想」に見えてしまう。** 積立の試算を出すと、その数字が約束のように受け取られてしまう。前提と幅を一緒に見せたい。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage NISA 枠計算・試算](https://kappstore.exbridge.jp/app.php?id=cb13df4a7769e84f#ref=vibeblog-2days-nisa) です。枠のルール（金融庁「NISAを知る」「よくある質問」で確認）と、積立の幅、つみたて投資枠の対象商品の一覧を、PHP と JavaScript だけで動くようにした Kurage NISA 枠計算・試算が土台です。2日間はゼロから作ることには使わず、御社のサイトに置いていつもの相談で試すことと、御社の名前・相談への導線を合わせることに使います。
 
@@ -88,7 +88,7 @@ AI の窓口（MCP）は製品に最初から入っています。Claude など�
 - **置き場所**：PHP 8 が動くサーバー（レンタルサーバーでも可）。データベースは使いません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第47弾のページ](https://kappstore.exbridge.jp/ai-2days-nisa#ref=vibeblog-2days-nisa)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第47弾のページ](https://kappstore.exbridge.jp/ai-2days-nisa#ref=vibeblog-2days-nisa)に書いています。
 
 ## よくある質問
 

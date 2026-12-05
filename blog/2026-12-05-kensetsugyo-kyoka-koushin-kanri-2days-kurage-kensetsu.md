@@ -38,7 +38,7 @@ permalink: /blog/2026-12-05-kensetsugyo-kyoka-koushin-kanri-2days-kurage-kensets
 
 **案内の順番が決められない。** 今月・来月にどの顧客の期限が来るのかが一覧で見えないので、電話や書類の回収の段取りを毎回組み直している。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage 建設業許可 期限管理](https://kappstore.exbridge.jp/app.php?id=c8a24775df796de6#ref=vibeblog-2days-kensetsu) です。期限の計算画面（だれでも使える）と、事務所の管理画面のデモを公開している製品です。2日間はゼロから作ることには使わず、御社のサーバーに置いて顧客の一覧を取り込むことと、通知とカレンダーを御社のやり方に合わせることに使います。
 
@@ -94,7 +94,7 @@ AI ができるのは読むことだけで、登録・変更・提出済みの�
 - **置き場所**：PHP 8.1 以上と SQLite が使えるサーバー（レンタルサーバーでも可）。期限の通知は、サーバーの cron から1日1回呼びます。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第37弾のページ](https://kappstore.exbridge.jp/ai-2days-kensetsu#ref=vibeblog-2days-kensetsu)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第37弾のページ](https://kappstore.exbridge.jp/ai-2days-kensetsu#ref=vibeblog-2days-kensetsu)に書いています。
 
 ## よくある質問
 

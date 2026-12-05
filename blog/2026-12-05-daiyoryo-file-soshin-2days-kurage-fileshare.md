@@ -40,7 +40,7 @@ permalink: /blog/2026-12-05-daiyoryo-file-soshin-2days-kurage-fileshare.html
 
 **取引先からファイルを送ってもらう手段がない。** 相手から大きなファイルを受け取るとき、相手の使うサービスに合わせるしかない。送られてきたファイルが、社員の個人のメールに散らばる。
 
-## 2日で持ち帰るもの
+## 2日で手に入るもの
 
 土台にするのは、当社の [Kurage ファイル共有](https://kappstore.exbridge.jp/app.php?id=4003999985c45854#ref=vibeblog-2days-fileshare) です。当社の公開デモで、架空の会社のデータを使って、どなたでも触れる形で動いている製品です。2日間はゼロから作ることには使わず、御社のサーバーに置くことと、御社の取引先・知らせ方・保存期限に合わせることに使います。
 
@@ -92,7 +92,7 @@ Kurage ファイル共有には、AI の窓口（MCP）を入れました。Clau
 - **置き場所**：PHP が動くホームページのレンタルサーバー、いまお使いのサーバー、新しく用意する Linux のマシンのどれか（PHP 7.4 以上・SQLite）。データベースの用意は要りません。
 - **AI のアカウント**：Claude など、MCP に対応した AI の有料プラン。御社のアカウントでつなぐので、使い方が社内に残ります。
 
-対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で持ち帰るものの細かい中身は、[第17弾のページ](https://kappstore.exbridge.jp/ai-2days-fileshare#ref=vibeblog-2days-fileshare)に書いています。
+対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第17弾のページ](https://kappstore.exbridge.jp/ai-2days-fileshare#ref=vibeblog-2days-fileshare)に書いています。
 
 ## よくある質問
 
