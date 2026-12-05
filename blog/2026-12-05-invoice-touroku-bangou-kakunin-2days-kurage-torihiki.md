@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-invoice-touroku-bangou-kakunin-2days-kurage-torihiki
 - [インボイス登録番号の一括確認を2日でつくる（第31弾のページ）](https://kappstore.exbridge.jp/ai-2days-torihiki#ref=vibeblog-2days-torihiki)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-torihiki)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-torihiki-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-torihiki-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第31弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **1社ずつ公表サイトで調べている。** 取引先の登録番号を、国税庁の公表サイトに1件ずつ入れて確かめている。百社あると半日がかりで、毎月はとても続かない。
