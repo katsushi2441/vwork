@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-youto-chiiki-shirabekata-2days-kurage-toshikeikaku.h
 - [用途地域を住所で調べる仕組みを2日でつくる（第43弾のページ）](https://kappstore.exbridge.jp/ai-2days-toshi#ref=vibeblog-2days-toshi)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-toshi)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-toshi-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-toshi-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第43弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **問い合わせのたびに都市計画図を開いている。** 土地の相談が来るたびに、市区町村の都市計画図のサイトを開き、地図を拡大して用途地域と建ぺい率・容積率を読み取っている。
