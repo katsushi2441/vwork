@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 16:49:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 23:14:16 +0000</lastBuildDate>
     <item>
       <title>OpenSSHの鍵タイプ変更とMEXCへの規制延期など、最新のセキュリティ・金融ニュース 12-06</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news.html</guid>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenSSHのデフォルト鍵タイプがECDSA NISTP384に変更される最新動向や、FinCENによるMEXCへの送金禁止措置延期のニュースを解説します。BISの論文に基づくステーブルコインと米国債利回りの関係も紹介します。</description>
+    </item>
+    <item>
+      <title>AnthropicとOpenAIが共同声明を発表：暗号技術の進歩とAI安全性の課題 12-06</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news-2.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AnthropicとOpenAIが暗号技術の進歩とAI安全性の課題に関する共同声明を発表しました。また、YouTubeによるAI生成楽曲への支払い制限や、FinCENによるMEXCへの送金禁止措置延期の最新動向を解説します。</description>
     </item>
     <item>
       <title>Google Playの制限とNVIDIAの内部統治問題：AI・半導体業界の動向まとめ 12-05</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news-3.html</guid>
       <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
       <description>PocketBaseのGitHub脱退とBugStageへの移行に伴う技術的影響や、Bybitで発生した14億ドル規模のハッキング事案の報告書について解説します。またコード駆動型AIイラストレーションの有用性についても紹介します。</description>
-    </item>
-    <item>
-      <title>WebRTCの脆弱性を突いたクレジットカード盗難とLTX-2.5による動画生成の最前線 11-28</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news-2.html</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-      <description>WebRTCの脆弱性を悪用したクレジットカード情報の窃取スクリプトがショッピングサイトで発見された事例を解説します。また、AmazonのTrainium3とLTX-2.5を組み合わせた最新のAI動画生成技術についても紹介します。</description>
     </item>
   </channel>
 </rss>
