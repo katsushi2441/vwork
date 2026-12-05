@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Google Playの制限とNVIDIAの内部統治問題：AI・半導体業界の動向まとめ 12-05](2026-12-05-ai-news-4.html)
 - [OpenAIの評価制限とTSMCによる1,000億ドルの投資：AIインフラを巡る動向 12-05](2026-12-05-ai-news-3.html)
 - [OpenAIの評価制限とNVIDIAの経営課題：AIインフラを巡る経済的・政治的障壁 12-05](2026-12-05-ai-news-2.html)
 - [Ashの登場とEthereumの量子耐性強化：AIインフラとWeb3の最新動向 12-05](2026-12-05-ai-news.html)

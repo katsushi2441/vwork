@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:23:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:45:37 +0000</lastBuildDate>
+    <item>
+      <title>Google Playの制限とNVIDIAの内部統治問題：AI・半導体業界の動向まとめ 12-05</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news-4.html</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Google Play Integrityによる代替OS制限への懸念や、OpenAIのプロアクティブなAIエージェント、エッジ向け物理AIモデル「Ash」の登場を解説します。またNVIDIAの内部統治問題やTSMCの投資動向もまとめます。</description>
+    </item>
     <item>
       <title>OpenAIの評価制限とNVIDIAの経営課題：AIインフラを巡る経済的・政治的障壁 12-05</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news-3.html</guid>
       <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
       <description>Simon Willison氏によるdatasette-charts 0.4a0がリリースされました。カスタムチャート構築を容易にするプラグインフックシステムの改善や、ドキュメント・デモを網羅した専用サイトの公開など、開発者の利便性が向上しています。</description>
-    </item>
-    <item>
-      <title>Amazon Trainium3とLTX-2.5が拓く次世代の動画生成技術 11-28</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news.html</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-      <description>HuggingFaceが最新動画生成モデル「LTX-2.5」を公開しました。Amazon Trainium3を活用することで高速なビデオ生成が可能となり、クリエイティブなワークフローにおけるAI活用が加速します。</description>
     </item>
   </channel>
 </rss>
