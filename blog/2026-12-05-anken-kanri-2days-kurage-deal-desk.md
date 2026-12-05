@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-anken-kanri-2days-kurage-deal-desk.html
 - [案件管理・商談をAIに相談を2日でつくる（第20弾のページ）](https://kappstore.exbridge.jp/ai-2days-dealdesk#ref=vibeblog-2days-dealdesk)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-dealdesk)
 
+<div style="width:100%;max-width:960px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-dealdesk-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-dealdesk-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第20弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **商談の状況が、担当の頭とメールの中にある。** 誰がどの会社とどこまで話したかが、担当のメールの受信箱と記憶の中にしかない。担当が休むと分からなくなる。
