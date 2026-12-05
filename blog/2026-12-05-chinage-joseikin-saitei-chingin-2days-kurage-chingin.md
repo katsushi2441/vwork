@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-chinage-joseikin-saitei-chingin-2days-kurage-chingin
 - [最低賃金・賃上げ助成金を2日でつくる（第33弾のページ）](https://kappstore.exbridge.jp/ai-2days-chingin#ref=vibeblog-2days-chingin)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-chingin)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-chingin-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-chingin-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第33弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **毎年、Excel で計算し直している。** 最低賃金が上がるたびに、時給の一覧と新しい額を見比べて、誰がいくら足りないか、人件費が年にいくら増えるかを手で計算している。
