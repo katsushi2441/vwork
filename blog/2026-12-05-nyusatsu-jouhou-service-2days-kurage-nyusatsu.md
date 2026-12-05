@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-nyusatsu-jouhou-service-2days-kurage-nyusatsu.html
 - [入札情報サービスを2日でつくる（第36弾のページ）](https://kappstore.exbridge.jp/ai-2days-nyusatsu#ref=vibeblog-2days-nyusatsu)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-nyusatsu)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-nyusatsu-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-nyusatsu-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第36弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **毎朝、発注機関のサイトを回っている。** 国・県・市・独立行政法人の入札公告が、それぞれのサイトにばらばらに出る。見落とさないように、毎朝いくつものサイトを見て回っている。
