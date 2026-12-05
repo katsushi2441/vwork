@@ -24,6 +24,12 @@ ISO 27001（ISMS）・プライバシーマーク・HACCP などの審査では�
 - [法令チェックシートを2日でつくる（第38弾のページ）](https://kappstore.exbridge.jp/ai-2days-hourei#ref=vibeblog-2days-hourei)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-hourei)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-hourei-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-hourei-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第38弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **どの法令が当てはまるか分からない。** 審査で「守るべき法令の一覧」を求められるが、業務や設備によって当てはまる法令が違い、担当者には何を調べればよいかが分からない。
