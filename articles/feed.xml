@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:45:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:49:15 +0000</lastBuildDate>
+    <item>
+      <title>OpenSSHの鍵タイプ変更とMEXCへの規制延期など、最新のセキュリティ・金融ニュース 12-06</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenSSHのデフォルト鍵タイプがECDSA NISTP384に変更される最新動向や、FinCENによるMEXCへの送金禁止措置延期のニュースを解説します。BISの論文に基づくステーブルコインと米国債利回りの関係も紹介します。</description>
+    </item>
     <item>
       <title>Google Playの制限とNVIDIAの内部統治問題：AI・半導体業界の動向まとめ 12-05</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news-4.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news-2.html</guid>
       <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
       <description>WebRTCの脆弱性を悪用したクレジットカード情報の窃取スクリプトがショッピングサイトで発見された事例を解説します。また、AmazonのTrainium3とLTX-2.5を組み合わせた最新のAI動画生成技術についても紹介します。</description>
-    </item>
-    <item>
-      <title>Simon Willisonのdatasette-chartsが新リリース：データ可視化のカスタマイズ性が向上 11-28</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news-3.html</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-      <description>Simon Willison氏によるdatasette-charts 0.4a0がリリースされました。カスタムチャート構築を容易にするプラグインフックシステムの改善や、ドキュメント・デモを網羅した専用サイトの公開など、開発者の利便性が向上しています。</description>
     </item>
   </channel>
 </rss>
