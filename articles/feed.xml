@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 21:47:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:23:24 +0000</lastBuildDate>
     <item>
       <title>OpenAIの評価制限とNVIDIAの経営課題：AIインフラを巡る経済的・政治的障壁 12-05</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <description>エッジデバイス向け物理AIモデル「Ash」の登場や、Ethereumが量子耐性を優先し2027年のアップグレード計画を変更した動向を解説します。また、Google Cloudでの高額請求トラブルなど最新の技術ニュースを網羅しています。</description>
+    </item>
+    <item>
+      <title>OpenAIの評価制限とTSMCによる1,000億ドルの投資：AIインフラを巡る動向 12-05</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news-3.html</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenAIが独立した評価者を制限している可能性や、TSMCによるアリゾナ工場への1,000億ドルの追加投資など、最新のAIインフラ動向を解説します。また、AIによる暗号攻撃の再発見やWebAssemblyでのDatasette動作についても紹介します。</description>
     </item>
     <item>
       <title>Qwen 4の登場とNVIDIA CEOジェンセン・ファン氏を巡る米上院での論争 12-04</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news.html</guid>
       <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
       <description>HuggingFaceが最新動画生成モデル「LTX-2.5」を公開しました。Amazon Trainium3を活用することで高速なビデオ生成が可能となり、クリエイティブなワークフローにおけるAI活用が加速します。</description>
-    </item>
-    <item>
-      <title>UnkernelによるWebAssemblyへのLinuxカーネル移植とGoogleのDeepCrossAttention技術革新 11-28</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-28-ai-news-4.html</guid>
-      <pubDate>Sat, 28 Nov 2026 09:00:00 +0000</pubDate>
-      <description>WebAssembly上で動作するLinuxカーネル「Unkernel」の登場や、Googleが発表したTransformerを最大3倍高速化するDeepCrossAttention技術について解説します。最新のデータ可視化ツールdatasette-chartsの更新情報も紹介します。</description>
     </item>
   </channel>
 </rss>
