@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-denwa-ai-bunseki-2days-kurage-tsuwa-ai-bunseki.html
 - [電話のAI分析・失注の理由を2日でつくる（第27弾のページ）](https://kappstore.exbridge.jp/ai-2days-callai#ref=vibeblog-2days-callai)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-callai)
 
+<div style="width:100%;max-width:960px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-callai-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-callai-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第27弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **断られた理由が、担当の頭の中にしかない。** 「高い」と言われたのか、「来るのが遅い」と言われたのか。失注の理由は受けた担当しか知らず、数えた人もいない。
