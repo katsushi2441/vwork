@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-houkaisei-calendar-2days-kurage-seidocal.html
 - [法改正カレンダーを2日でつくる（第34弾のページ）](https://kappstore.exbridge.jp/ai-2days-seido#ref=vibeblog-2days-seido)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-seido)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-seido-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-seido-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第34弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **どの法改正が自社に関係するか分からない。** ニュースで「義務化」「撤廃」と聞いても、従業員数やパートの有無で関係するかが変わる。自社に当てはまるかを確かめるのに、毎回調べ直している。
