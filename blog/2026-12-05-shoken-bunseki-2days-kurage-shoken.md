@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-shoken-bunseki-2days-kurage-shoken.html
 - [商圏分析・徒歩10分圏の人口を2日でつくる（第15弾のページ）](https://kappstore.exbridge.jp/ai-2days-shoken#ref=vibeblog-2days-shoken)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-shoken)
 
+<div style="width:100%;max-width:960px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-shoken-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-shoken-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第15弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **候補地のたびに、地図と統計の表を手で突き合わせている。** 地図に円を描き、国勢調査の表から町ごとの人口を拾って足す。候補地が3つあれば、それだけで1日がかりになる。
