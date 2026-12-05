@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-qr-anketo-2days-kurage-okyakusama-anketo.html
 - [来店アンケート・QRコードを2日でつくる（第25弾のページ）](https://kappstore.exbridge.jp/ai-2days-survey#ref=vibeblog-2days-survey)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-survey)
 
+<div style="width:100%;max-width:960px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-survey-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-survey-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第25弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **紙のアンケートは、書いてもらえず集計もしない。** レジ横の紙のアンケートは、書いてくれる人が少なく、たまった紙を誰も集計しない。何がよくて何が悪いのかが分からないまま。
