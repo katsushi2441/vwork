@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-aio-taisaku-2days-kurage-ai-mention-tracker.html
 - [AIO対策・LLMOを2日でつくる（第23弾のページ）](https://kappstore.exbridge.jp/ai-2days-mention#ref=vibeblog-2days-mention)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-mention)
 
+<div style="width:100%;max-width:960px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-mention-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-mention-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第23弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **AI に自社が勧められているか、分からない。** お客様が ChatGPT に「名古屋で◯◯を頼める会社は？」と聞いたとき、自社が挙がっているのか、どこが代わりに勧められているのかを、誰も見ていない。
