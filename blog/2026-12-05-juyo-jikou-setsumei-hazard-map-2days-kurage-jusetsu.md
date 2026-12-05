@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-juyo-jikou-setsumei-hazard-map-2days-kurage-jusetsu.
 - [重説の災害項目チェックを2日でつくる（第42弾のページ）](https://kappstore.exbridge.jp/ai-2days-jusetsu#ref=vibeblog-2days-jusetsu)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-jusetsu)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-jusetsu-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-jusetsu-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第42弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **物件ごとに自治体のサイトを回っている。** 洪水・土砂災害・津波・造成宅地のそれぞれについて、県と市のハザードマップや指定区域のページを物件ごとに開いて確かめている。
