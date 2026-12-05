@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-hoikushi-haichi-kijun-2days-kurage-kintai-hoiku.html
 - [保育士の配置基準チェックを2日でつくる（第41弾のページ）](https://kappstore.exbridge.jp/ai-2days-hoikuen#ref=vibeblog-2days-hoikuen)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-hoikuen)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-hoikuen-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-hoikuen-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第41弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **配置基準を紙と頭で数えている。** クラスごとの児童数と保育士の数を、毎日紙や Excel で数えている。休憩や早番・遅番の入れ替わりで、どの時間帯に足りなくなるかが分からない。
