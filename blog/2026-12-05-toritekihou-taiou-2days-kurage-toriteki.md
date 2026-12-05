@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-toritekihou-taiou-2days-kurage-toriteki.html
 - [取適法の対応を2日でつくる（第32弾のページ）](https://kappstore.exbridge.jp/ai-2days-toriteki#ref=vibeblog-2days-toriteki)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-toriteki)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-toriteki-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-toriteki-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第32弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **どの外注先が対象か分からない。** 改正で、資本金だけでなく常時使用する従業員の数でも対象になった。外注先が多いと、どこが当たるのかを1社ずつ調べきれない。
