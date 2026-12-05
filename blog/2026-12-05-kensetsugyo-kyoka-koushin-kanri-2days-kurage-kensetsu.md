@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-kensetsugyo-kyoka-koushin-kanri-2days-kurage-kensets
 - [建設業許可の更新管理を2日でつくる（第37弾のページ）](https://kappstore.exbridge.jp/ai-2days-kensetsu#ref=vibeblog-2days-kensetsu)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-kensetsu)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-kensetsu-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-kensetsu-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第37弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **期限の管理が Excel と記憶だのみ。** 顧客ごとの許可日と決算月を Excel に並べ、満了日は手で数えている。休日のずれや、決算変更届の期限まで追いきれない。
