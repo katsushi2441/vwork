@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-shinseisho-jidou-kinyu-2days-kurage-fillout.html
 - [申請書の自動記入を2日でつくる（第40弾のページ）](https://kappstore.exbridge.jp/ai-2days-shinsei#ref=vibeblog-2days-shinsei)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-shinsei)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-shinsei-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-shinsei-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第40弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **毎回、会社名と住所を書き写している。** 様式ごとに欄の場所は違うのに、書く中身の半分は会社名・所在地・代表者・電話番号・日付。同じことを毎回手で書き写している。
