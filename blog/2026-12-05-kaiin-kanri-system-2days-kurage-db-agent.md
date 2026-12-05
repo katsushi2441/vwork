@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-kaiin-kanri-system-2days-kurage-db-agent.html
 - [会員管理・AIも使える台帳を2日でつくる（第14弾のページ）](https://kappstore.exbridge.jp/ai-2days-dbagent#ref=vibeblog-2days-dbagent)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-dbagent)
 
+<div style="width:100%;max-width:960px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-dbagent-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-dbagent-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第14弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **台帳が共有フォルダの Excel で、最新がどれか分からない。** 誰かが開いていると書き込めず、コピーが増えていく。間違えて行を消したり、列をずらしたりしても気づけない。
