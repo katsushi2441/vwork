@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-docmost-nihongo-customize-2days.html
 - [Docmost（社内Wiki）のカスタマイズを2日でつくる（第55弾のページ）](https://kappstore.exbridge.jp/ai-2days-docmost#ref=vibeblog-2days-docmost)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-docmost)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-docmost-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-docmost-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第55弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **Wiki の月額が人数で増える。** 手順書・議事録・顧客メモを Notion や Confluence に置いていて、使う人が増えるたびに月額が上がっていく。
