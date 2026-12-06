@@ -24,6 +24,14 @@ pickup: [AIシステム基盤・AI導入, バイブコーディング]
 
 Copilot が悪いわけではありません。Copilot を契約したところでAIの導入が済んだと考えて、そこで止まってしまうことが問題です。この記事では、なぜ業務が変わらないのかと、次に何を入れればいいかを書きます。
 
+## 1分で見る：Kurage のショート動画
+
+この記事の内容を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の解説ショート動画「Copilot 使えない」。書類の山の横でノートパソコンに向かって考え込む社員たちの背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/42f360f455a74548.jpg)](https://kurage.exbridge.jp/kuragev.php?id=42f360f455a74548#ref=vibeblog-copilot-tsugi)
+
+- [Kurage の解説ショート「Copilotが使えないと感じたら」（1分）](https://kurage.exbridge.jp/kuragev.php?id=42f360f455a74548#ref=vibeblog-copilot-tsugi)
+
 ## Copilot にできること
 
 Copilot は、Word、Excel、Outlook、Teams の中で手伝ってくれるAIです。
