@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-krayin-nihongo-customize-2days.html
 - [Krayin CRM（営業の案件管理）のカスタマイズを2日でつくる（第56弾のページ）](https://kappstore.exbridge.jp/ai-2days-krayin#ref=vibeblog-2days-krayin)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-krayin)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-krayin-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-krayin-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第56弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **案件の進み具合が見えない。** 営業の案件が Excel の一覧や担当者の頭の中にあって、どれがどこまで進んでいるのかを、会議のたびに集計し直している。
