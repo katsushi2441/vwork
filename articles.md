@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Datasetteで読む：TencentがLLMとLeanを活用し、数学者のための信頼できる研究アシスタントを開発 12-07](2026-12-07-ai-news-2.html)
 - [OpenAIとAnthropicが警告する暗号技術の脆弱性と、ローカルLLMの実用性の到達点 12-07](2026-12-07-ai-news.html)
 - [Speech Recognitionで読む：AnthropicとOpenAIが共同声明を発表：暗号技術の進化と最新AI・Web3動向 12-06](2026-12-06-ai-news-4.html)
 - [Datasetteで読む：AnthropicとOpenAIが提唱する暗号技術の進歩と、AIエージェントにおける「記憶」の課題 12-06](2026-12-06-ai-news-3.html)
