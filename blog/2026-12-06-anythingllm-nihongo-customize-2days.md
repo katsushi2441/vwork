@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-anythingllm-nihongo-customize-2days.html
 - [AnythingLLM（社内文書AI）のカスタマイズを2日でつくる（第63弾のページ）](https://kappstore.exbridge.jp/ai-2days-anythingllm#ref=vibeblog-2days-anythingllm)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-anythingllm)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-anythingllm-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-anythingllm-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第63弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **同じ質問が何度も来る。** 就業規則・経費の規程・製品のマニュアルについての同じ質問が、総務や詳しい人に何度も来て、そのたびに文書を探して答えている。
