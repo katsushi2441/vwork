@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-penpot-nihongo-customize-2days.html
 - [Penpot（デザインの共有）のカスタマイズを2日でつくる（第67弾のページ）](https://kappstore.exbridge.jp/ai-2days-penpot#ref=vibeblog-2days-penpot)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-penpot)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-penpot-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-penpot-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第67弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **デザインのデータが社外にある。** 取引先の案件の画面案やバナーを、社外のクラウドのデザインツールに置いたまま共有していて、置き場所を社内に移したい。
