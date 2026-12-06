@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-theyworkforyou-nihongo-customize-2days.html
 - [TheyWorkForYou（国会会議録の検索）のカスタマイズを2日でつくる（第74弾のページ）](https://kappstore.exbridge.jp/ai-2days-theyworkforyou#ref=vibeblog-2days-theyworkforyou)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-theyworkforyou)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-theyworkforyou-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-theyworkforyou-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第74弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **発言を追うのに手間がかかる。** 議員の発言を調べるたびに会議録の検索でキーワードを打ち直し、選挙区や会派は別の名簿で確かめていて、まとめるのに時間がかかる。
