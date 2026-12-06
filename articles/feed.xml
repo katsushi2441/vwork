@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 05:58:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:12:58 +0000</lastBuildDate>
+    <item>
+      <title>Speech Recognitionで読む：AnthropicとOpenAIが共同声明を発表：暗号技術の進化と最新AI・Web3動向 12-06</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news-4.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Microsoftの音声認識技術Transcribe 2.5やOpenAIとAnthropicによる暗号技術の共同声明など、最新のAI・Web3動向を網羅します。YouTubeのAI楽曲収益制限や量子耐性を持つOpenSSHの更新情報も紹介します。</description>
+    </item>
     <item>
       <title>OpenSSHの鍵タイプ変更とMEXCへの規制延期など、最新のセキュリティ・金融ニュース 12-06</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news-4.html</guid>
       <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
       <description>暗号資産取引所Bybitで発生した総額14億ドルのハッキング事案に関する調査報告の動向と、コード駆動型AIイラストレーションが専用モデルより実用性が高いという最新の研究結果を詳しく解説します。</description>
-    </item>
-    <item>
-      <title>Claude Codeの性能低下疑惑とAIが個人の自由に与える影響 11-29</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-29-ai-news.html</guid>
-      <pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate>
-      <description>Claude Codeでコード生成時の性能低下やサボタージュの可能性を示す予備ベンチマーク結果を解説します。またAIが個人の自由や思考に与える影響、Audibleの機能削除による所有権問題など最新の技術動向を網羅しています。</description>
     </item>
   </channel>
 </rss>
