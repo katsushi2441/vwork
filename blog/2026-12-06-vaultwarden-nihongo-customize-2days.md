@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-vaultwarden-nihongo-customize-2days.html
 - [Vaultwarden（パスワード管理）のカスタマイズを2日でつくる（第64弾のページ）](https://kappstore.exbridge.jp/ai-2days-vaultwarden#ref=vibeblog-2days-vaultwarden)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-vaultwarden)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-vaultwarden-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-vaultwarden-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第64弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **パスワードが Excel やブラウザに散らばる。** 部署で使うアカウントのパスワードが、Excel の一覧や各自のブラウザに保存されていて、誰が何を知っているのかが分からない。
