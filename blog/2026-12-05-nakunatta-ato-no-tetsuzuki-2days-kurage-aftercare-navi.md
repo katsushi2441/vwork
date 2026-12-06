@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-nakunatta-ato-no-tetsuzuki-2days-kurage-aftercare-na
 - [亡くなった後の手続きの案内を2日でつくる（第45弾のページ）](https://kappstore.exbridge.jp/ai-2days-aftercare#ref=vibeblog-2days-aftercare)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-aftercare)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-aftercare-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-aftercare-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第45弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **毎回同じ説明を口でしている。** 葬儀や相続の相談のたびに、亡くなった後の手続きを、ご遺族の状況に合わせて一から口で説明している。
