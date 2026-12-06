@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-pdfmathtranslate-nihongo-customize-2days.html
 - [PDFMathTranslate（英語PDFの日本語化）のカスタマイズを2日でつくる（第69弾のページ）](https://kappstore.exbridge.jp/ai-2days-pdfmathtranslate#ref=vibeblog-2days-pdfmathtranslate)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-pdfmathtranslate)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-pdfmathtranslate-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-pdfmathtranslate-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第69弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **英語の資料を読むのに時間がかかる。** 仕様書や論文の文章を1段落ずつ翻訳サイトに貼って読んでいて、数式や表、図との対応がばらばらになってしまう。
