@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-vikunja-nihongo-customize-2days.html
 - [Vikunja（タスク管理）のカスタマイズを2日でつくる（第53弾のページ）](https://kappstore.exbridge.jp/ai-2days-vikunja#ref=vibeblog-2days-vikunja)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-vikunja)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-vikunja-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-vikunja-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第53弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **タスクが人ごとに散らばる。** 部署のタスクが Todoist・Trello・紙のメモに分かれていて、誰が何を抱えているのか、期限が近いのはどれかが見えない。
