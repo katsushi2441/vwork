@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-excalidraw-nihongo-customize-2days.html
 - [Excalidraw（ホワイトボード）のカスタマイズを2日でつくる（第68弾のページ）](https://kappstore.exbridge.jp/ai-2days-excalidraw#ref=vibeblog-2days-excalidraw)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-excalidraw)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-excalidraw-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-excalidraw-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第68弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **図が社外のサーバーへ行く。** 公式のイメージのままだと、共同編集は Excalidraw 社の中継と Firebase、共有リンクは excalidraw.com に向かい、社内の構成図や取引先の情報が入った図を出せない。
