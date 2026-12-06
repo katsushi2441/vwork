@@ -23,6 +23,14 @@ permalink: /blog/2026-12-06-ai-dake-ga-shigoto-suru-kaisha.html
 
 この記事では、そうなるまでに作ってきた仕組みと、毎日の仕事が実際にどうなっているかを書きます。
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この記事の紹介を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「AIだけが働く会社」。夜の誰もいないオフィスで、モニターの注文一覧やグラフ、プリンターがひとりでに動く背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/fd0fe5db199cebf5.jpg)](https://kurage.exbridge.jp/kuragev.php?id=fd0fe5db199cebf5#ref=vibeblog-ai-dake-kaisha)
+
+- [Kurage の紹介ショート「AIだけが仕事する会社」（1分）](https://kurage.exbridge.jp/kuragev.php?id=fd0fe5db199cebf5#ref=vibeblog-ai-dake-kaisha)
+
 ## どの業務も、チャットで頼むだけになった
 
 業務ごとに、AIが何をしているかを並べます。
