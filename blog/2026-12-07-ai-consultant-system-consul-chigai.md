@@ -22,6 +22,14 @@ AIを仕事に取り入れたいとき、相談する相手はいくつかあり
 
 この記事では、それぞれにできることと、その先に要るものを整理します。そのうえで、エクスブリッジが「経営コンサルAIエンジニア」として何をしているかを書きます。
 
+## 1分で見る：Kurage のショート動画
+
+この記事の内容を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の解説ショート動画「AIコンサルタント」。片手にグラフの紙、もう片方の手でノートパソコンを打つ背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/7610939b715dff0b.jpg)](https://kurage.exbridge.jp/kuragev.php?id=7610939b715dff0b#ref=vibeblog-ai-consultant)
+
+- [Kurage の解説ショート「AIコンサルタントとシステムコンサルの違い」（1分）](https://kurage.exbridge.jp/kuragev.php?id=7610939b715dff0b#ref=vibeblog-ai-consultant)
+
 ## AIで、だれでもシステムを1個は作れるようになった
 
 AIを使えば、開発の経験がない人でも、動く画面や集計のシステムを作れるようになりました。作ること自体は、もう差になりません。
