@@ -21,6 +21,14 @@ og_stat_note: "株式会社エクスブリッジ"
 
 みんなが株を持つ。聞こえはとてもいい話です。ただ私は、みんなが株主になっても、みんなが豊かになることはない、と考えています。その理由を、資本主義の仕組みと数字から書きます。
 
+## 1分で見る：Kurage のショート動画
+
+この記事の内容を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の考察ショート動画「国民総株主」。テーブルの上に積まれた金貨と、広く薄く並んだ硬貨に手が伸びる背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/3f5c5905dfb83c19.jpg)](https://kurage.exbridge.jp/kuragev.php?id=3f5c5905dfb83c19#ref=vibeblog-kokumin-sokabunushi)
+
+- [Kurage の考察ショート「国民総株主で、みんなが豊かになるのか」（1分）](https://kurage.exbridge.jp/kuragev.php?id=3f5c5905dfb83c19#ref=vibeblog-kokumin-sokabunushi)
+
 ## 国民総株主とは
 
 国民総株主は、国民のだれもが企業の株を持ち、株主として会社の成長の分け前を受け取る社会を目指す、という考え方です。
