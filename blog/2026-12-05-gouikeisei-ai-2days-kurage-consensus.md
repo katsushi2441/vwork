@@ -24,6 +24,12 @@ permalink: /blog/2026-12-05-gouikeisei-ai-2days-kurage-consensus.html
 - [合意形成AI（合意点マップ）を2日でつくる（第50弾のページ）](https://kappstore.exbridge.jp/ai-2days-goui#ref=vibeblog-2days-goui)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-goui)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-goui-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-goui-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第50弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **自由記述を読みきれない。** 意見募集やアンケートの自由記述が何百件も集まり、読んで分類するだけで何日もかかる。
