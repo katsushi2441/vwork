@@ -82,6 +82,8 @@ permalink: /blog/2026-12-03-ai-chatbot-2days-kurage-light-chatbot.html
 
 対象は愛知県内の会社さまです（名古屋市外は Zoom を中心に対応）。料金と、2日で手に入るものの細かい中身は、[第6弾のページ](https://kappstore.exbridge.jp/ai-2days-chatbot#ref=vibeblog-2days-chatbot)に書いています。
 
+国の相談チャットボット Govbot（2年あまりで5億4,000万円）を当社で試した結果は、「[Govbot（ガボット）とは｜5.4億円の行政チャットボットを試した結果](2026-11-12-govbot-gyosei-chatbot-kokkai.html)」に書きました。よくある質問の候補を並べる作りと、資料から答えを作る作りの違いが分かります。
+
 ## よくある質問
 
 ### 資料に無いことを聞かれたら、どうなりますか？

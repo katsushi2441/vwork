@@ -171,6 +171,8 @@ AIを使った開発では、数人の会社でも、以前なら大きな体制
 
 国会での議論は、当社の「[Kurage 国会トラッカー](https://xb4g.com/giin/tracker/#ref=vibeblog-it-tajuu)」で、テーマごとに追えます。下請けの取引については「[取適法（下請法改正）と価格転嫁](https://xb4g.com/giin/tracker/torishikiho-kakaku-tenka#ref=vibeblog-it-tajuu)」にまとめています。
 
+2026年12月には、国の相談チャットボット Govbot に2年あまりで5億4,000万円がかかっていることが、安野貴博氏の1時間あまりの試作をきっかけに話題になりました。Govbot を実際に試した結果と国会の議論は、「[Govbot（ガボット）とは｜5.4億円の行政チャットボットを試した結果](2026-11-12-govbot-gyosei-chatbot-kokkai.html)」にまとめています。
+
 ## 調べ方
 
 - 国立国会図書館の国会会議録検索システムを使いました
