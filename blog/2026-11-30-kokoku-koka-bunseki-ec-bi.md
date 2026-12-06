@@ -13,6 +13,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-11-30
 layout: default
 permalink: /blog/2026-11-30-kokoku-koka-bunseki-ec-bi.html
+pickup: [業務システムの事例]
 ---
 
 名古屋でシステム開発をしている小嶋です。

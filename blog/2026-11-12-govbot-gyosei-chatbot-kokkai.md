@@ -14,6 +14,7 @@ head_keyword: "Govbot"
 og_stat: "Govbot"
 og_stat_label: "5.4億円の行政チャットボットを試した"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
+pickup: [システム開発の費用]
 ---
 
 名古屋でAIシステムの開発をしている小嶋です。

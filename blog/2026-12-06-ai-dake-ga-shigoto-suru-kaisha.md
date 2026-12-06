@@ -13,6 +13,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-12-06
 layout: default
 permalink: /blog/2026-12-06-ai-dake-ga-shigoto-suru-kaisha.html
+pickup: [AI経営, AIシステム基盤・AI導入]
 ---
 
 名古屋でシステム開発をしている小嶋です。

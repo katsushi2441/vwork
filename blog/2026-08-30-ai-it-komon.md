@@ -9,6 +9,7 @@ layout: default
 permalink: /blog/2026-08-30-ai-it-komon.html
 seo_title: "エンジニアを雇えない企業のIT相談とAI活用術"
 head_keyword: "IT顧問"
+pickup: [AI-IT顧問]
 ---
 
 名古屋でAIシステム開発の会社をやっています。**[AI-IT顧問契約](https://exbridge.jp/ai-it-komon.html)** という月次のサービスを作りました。月16時間・税別16万円で、ITでできることをひととおり引き受けるものです。

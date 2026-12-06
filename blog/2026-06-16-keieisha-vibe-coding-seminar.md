@@ -6,6 +6,7 @@ layout: default
 permalink: /blog/2026-06-16-keieisha-vibe-coding-seminar.html
 seo_title: "バイブコーディングとは？経営者が知るべきAI駆動経営"
 head_keyword: "バイブコーディング"
+pickup: [AI経営, バイブコーディング]
 ---
 
 「AIで業務を自動化したい。でも、うちにはエンジニアがいない」

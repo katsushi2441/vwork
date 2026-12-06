@@ -5,6 +5,7 @@ date: 2026-06-02
 status: published
 seo_title: "システム開発費を安く抑える方法とは？"
 head_keyword: "システム開発費用 削減"
+pickup: [システム開発の費用]
 ---
 
 <figure style="margin:8px auto 24px;max-width:420px;">

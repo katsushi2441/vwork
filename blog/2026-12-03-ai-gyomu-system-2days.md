@@ -13,6 +13,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-12-03
 layout: default
 permalink: /blog/2026-12-03-ai-gyomu-system-2days.html
+pickup: [AI-IT顧問]
 ---
 
 名古屋でシステム開発をしている小嶋です。

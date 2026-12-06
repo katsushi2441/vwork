@@ -13,6 +13,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-12-01
 layout: default
 permalink: /blog/2026-12-01-gyomu-system-ai-teian.html
+pickup: [AIシステム基盤・AI導入]
 ---
 
 名古屋でシステム開発をしている小嶋です。当社では、業務システムも、このブログも、通販サイトの X-Direct も、私が AI を使って作っています。

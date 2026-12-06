@@ -13,6 +13,7 @@ og_stat_note: "Kurage App Store（株式会社エクスブリッジ）"
 date: 2026-11-27
 layout: default
 permalink: /blog/2026-11-27-zokujinka-kaisho-shokumu-bunsho-hikitsugi.html
+pickup: [AI-IT顧問]
 ---
 
 名古屋でシステム開発をしている、株式会社エクスブリッジの小嶋です。

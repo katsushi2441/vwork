@@ -6,6 +6,7 @@ layout: default
 permalink: /blog/2026-06-17-oss-vibe-coding-naisei.html
 seo_title: "システム内製化のコストを抑えるOSS活用術"
 head_keyword: "システム内製化"
+pickup: [システム開発の費用]
 ---
 
 「AIで業務を効率化したい」「自社に合ったシステムが欲しい」。

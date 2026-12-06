@@ -6,6 +6,7 @@ layout: default
 permalink: /blog/2026-08-22-nagoya-ai-otameshi-donyu.html
 seo_title: "AIエージェント導入の費用と中小企業向け試験設計"
 head_keyword: "AIエージェント 導入"
+pickup: [AIシステム基盤・AI導入]
 ---
 
 「AIを入れたいが、自社のどの業務から手を付ければいいか分からない」

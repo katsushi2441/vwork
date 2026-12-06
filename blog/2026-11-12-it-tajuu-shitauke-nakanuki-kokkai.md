@@ -13,6 +13,7 @@ head_keyword: "IT 多重下請け"
 og_stat: "ITの多重下請けと中抜き"
 og_stat_label: "国会ではだれが取り上げたか"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
+pickup: [システム開発の費用]
 ---
 
 名古屋でAIシステムの開発をしている小嶋です。

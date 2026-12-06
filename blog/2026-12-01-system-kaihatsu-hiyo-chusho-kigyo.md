@@ -13,6 +13,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-12-01
 layout: default
 permalink: /blog/2026-12-01-system-kaihatsu-hiyo-chusho-kigyo.html
+pickup: [システム開発の費用]
 ---
 
 名古屋でシステム開発をしている小嶋です。当社では、業務システムもこのブログも通販サイトも、私が AI を使って作っています。

@@ -13,6 +13,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-11-28
 layout: default
 permalink: /blog/2026-11-28-ai-system-kiban-gyomu-jidoka.html
+pickup: [AIシステム基盤・AI導入]
 ---
 
 名古屋でシステム開発をしている小嶋です。
