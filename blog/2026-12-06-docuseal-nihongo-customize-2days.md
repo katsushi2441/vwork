@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-docuseal-nihongo-customize-2days.html
 - [DocuSeal（電子契約）のカスタマイズを2日でつくる（第57弾のページ）](https://kappstore.exbridge.jp/ai-2days-docuseal#ref=vibeblog-2days-docuseal)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-docuseal)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-docuseal-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-docuseal-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第57弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **郵送と押印に日数がかかる。** 契約書を印刷して郵送し、押印して返してもらうまでに何日もかかり、どこまで戻ってきたのかも追いにくい。
