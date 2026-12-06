@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Datasetteで読む：AnthropicとOpenAIが提唱する暗号技術の進歩と、AIエージェントにおける「記憶」の課題 12-06](2026-12-06-ai-news-3.html)
 - [AnthropicとOpenAIが共同声明を発表：暗号技術の進歩とAI安全性の課題 12-06](2026-12-06-ai-news-2.html)
 - [OpenSSHの鍵タイプ変更とMEXCへの規制延期など、最新のセキュリティ・金融ニュース 12-06](2026-12-06-ai-news.html)
 - [Google Playの制限とNVIDIAの内部統治問題：AI・半導体業界の動向まとめ 12-05](2026-12-05-ai-news-4.html)
