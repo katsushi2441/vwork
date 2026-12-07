@@ -7,7 +7,7 @@ tags: [AI駆動メール, AI駆動, メール AI, メール タスク管理, AI 
 description: "AI駆動メールとは、メール・タスク管理・AI をひとつにして、メールで来た仕事を、会社の手順書どおりに AI が進める考え方です。メールが届くと仕事の1件になり、AI が手順書を引いて進め、止まるところで人が決め、やったことが1行ずつ残ります。当社の Kurage AI Mail（略して KAI MAIL・貝メール）で、自社の受発注のメールを毎日この形で回しています。"
 seo_title: "AI駆動メールとは｜メール・タスク管理・AI をひとつにした Kurage AI Mail"
 head_keyword: "AI駆動メール"
-og_figure: "assets/2026-12-08-kai-mail/scene.jpg"
+og_image: "assets/2026-12-08-kai-mail/ogp.png"
 date: 2026-12-08
 layout: default
 permalink: /blog/2026-12-08-ai-kudo-mail-kurage-ai-mail.html
