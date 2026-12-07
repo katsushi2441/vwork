@@ -24,6 +24,14 @@ AI が操作する Web メーラー **Kurage AI Mail** に、「手順書」と�
 
 Kurage AI Mail そのものは、[AIが操作する、タスク管理できるWebメーラー](2026-12-07-mcp-server-claude-skills-ai-mail-kurage-ai-mail.html)の記事で紹介しています。
 
+## 1分で見る：Kurage のショート動画
+
+この記事の内容を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage のショート動画「AIへの指示は手順書に」。机でノートパソコンに向かう人に、半透明のクラゲが光るチェックリストを手渡す背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/eba909bd872417eb.jpg)](https://kurage.exbridge.jp/kuragev.php?id=eba909bd872417eb#ref=vibeblog-kaimail-playbook)
+
+- [Kurage のショート動画「AIへの指示を手順書に」（1分）](https://kurage.exbridge.jp/kuragev.php?id=eba909bd872417eb#ref=vibeblog-kaimail-playbook)
+
 ## AI に、毎回同じ説明をしていた
 
 当社は通販の受発注のメールを、AI と一緒に処理しています。続けているうちに、同じ説明を何度もしていることに気づきました。
