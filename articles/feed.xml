@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:53:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:36:20 +0000</lastBuildDate>
+    <item>
+      <title>TeamViewerの深刻な脆弱性とCohereによる音声認識モデルの拡張 12-08</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news.html</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+      <description>TeamViewerでCVSS 10.0の深刻なRCE脆弱性が発見されたため即時更新が必要です。またCohereが音声認識モデルのnano版を公開したほか、LoRa技術を用いたセンサー構築やCoinbaseの欧州拠点統合のニュースを解説します。</description>
+    </item>
     <item>
       <title>Leanによる特異点解消の証明とXRP Ledgerの量子耐性など、最先端技術の動向 12-07</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news-3.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news-3.html</guid>
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
       <description>Simon Willison氏が語るAIによるコーディング自動化とエンジニアの役割変化や、Claudeを用いた準惑星候補の発見など、AIがソフトウェア開発や科学的探査にもたらす最新動向を解説します。カオスエンジニアリングの重要性も紹介します。</description>
-    </item>
-    <item>
-      <title>TopとWhyで読む：AIによる暗号技術の突破と、堅牢なシステム構築に向けたインフラ戦略 11-30</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news-2.html</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-      <description>AIによる暗号技術の突破に対する権威たちの警戒と、堅牢なシステム構築に向けたインフラ戦略を解説します。信頼性の高いフェイルオーバーを実現するための頻繁な実行や、メールサービスの運営における高度な技術的課題についても分析します。</description>
     </item>
   </channel>
 </rss>
