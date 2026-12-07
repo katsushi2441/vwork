@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:19:22 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 05:39:55 +0000</lastBuildDate>
+    <item>
+      <title>Leanによる特異点解消の証明とXRP Ledgerの量子耐性など、最先端技術の動向 12-07</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news-3.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Leanを用いた代数幾何学の特異点解消の証明や、XRP Ledgerの量子耐性テスト成功など、最先端技術の動向を解説します。LLM UIの設計指針やVibe-coding企業の閉鎖事例など、AIとWeb3の最新ニュースを網羅しています。</description>
+    </item>
     <item>
       <title>Datasetteで読む：TencentがLLMとLeanを活用し、数学者のための信頼できる研究アシスタントを開発 12-07</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news.html</guid>
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
       <description>Google Geminiを利用する際のクォータ消費とアカウント停止リスクについて解説します。Hacker Newsで議論されたカスタムエージェントにおけるトークン4倍消費の問題や、利用規約への適合性などシステム設計の注意点をまとめました。</description>
-    </item>
-    <item>
-      <title>耐量子計算機暗号（PQC）の導入とClaudeによる小惑星発見：最新技術動向 11-30</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news-4.html</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-      <description>耐量子計算機暗号（PQC）への移行の必要性と現状を分析し、Claudeを活用して小惑星候補を発見した事例を紹介します。また、Simon Willison氏によるAIとコーディングの未来に関する考察もまとめています。</description>
     </item>
   </channel>
 </rss>
