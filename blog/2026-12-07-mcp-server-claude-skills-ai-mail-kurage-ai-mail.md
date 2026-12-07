@@ -24,6 +24,14 @@ permalink: /blog/2026-12-07-mcp-server-claude-skills-ai-mail-kurage-ai-mail.html
 - [Kurage AI Mail のデモ（架空の会社の受信箱で、看板を動かせます）](https://proto.exbridge.jp/kaimail/#ref=vibeblog-kaimail-mcp)
 - [Kurage AI Mail の販売ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=aab2d76b795ae2f3#ref=vibeblog-kaimail-mcp)
 
+## 1分で見る：Kurage のショート動画
+
+この記事の内容を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage のショート動画「AIが操作する Webメーラー」。机でノートパソコンに向かう人の横に、光の封筒を持った半透明のクラゲが浮かぶ背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/5b0d5e2dd736df39.jpg)](https://kurage.exbridge.jp/kuragev.php?id=5b0d5e2dd736df39#ref=vibeblog-kaimail-mcp)
+
+- [Kurage のショート動画「AIが操作する、タスク管理できるWebメーラー」（1分）](https://kurage.exbridge.jp/kuragev.php?id=5b0d5e2dd736df39#ref=vibeblog-kaimail-mcp)
+
 ## メールが、そのままタスクの看板になる
 
 仕事のやりとりの多くは、いまもメールです。受信箱には、こちらが返事をする番のメールと、相手の返事を待っているメールと、もう済んだメールが混ざって並びます。Kurage AI Mail は、それを3つの列に分けて見せます。
