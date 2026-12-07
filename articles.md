@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [mid-2028で読む：数学者のための信頼できるオープンソースモデルと、英国のトークン化証券規制への動き 12-07](2026-12-07-ai-news-4.html)
 - [Leanによる特異点解消の証明とXRP Ledgerの量子耐性など、最先端技術の動向 12-07](2026-12-07-ai-news-3.html)
 - [Datasetteで読む：TencentがLLMとLeanを活用し、数学者のための信頼できる研究アシスタントを開発 12-07](2026-12-07-ai-news-2.html)
 - [OpenAIとAnthropicが警告する暗号技術の脆弱性と、ローカルLLMの実用性の到達点 12-07](2026-12-07-ai-news.html)

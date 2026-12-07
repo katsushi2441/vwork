@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:39:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 11:53:32 +0000</lastBuildDate>
     <item>
       <title>Leanによる特異点解消の証明とXRP Ledgerの量子耐性など、最先端技術の動向 12-07</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news-3.html</link>
@@ -27,6 +27,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news.html</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenAIとAnthropicが共同で発表したインターネット暗号技術の脆弱性と耐量子計算機暗号への移行の必要性を解説します。また、ローカルLLMの実用性が到達点に達しているかという議論についても詳しく紹介します。</description>
+    </item>
+    <item>
+      <title>mid-2028で読む：数学者のための信頼できるオープンソースモデルと、英国のトークン化証券規制への動き 12-07</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news-4.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+      <description>数学分野での信頼性の高いオープンソースモデル活用術やLLM UI設計の指針を紹介します。また、Datasetteによるアプリ構築法やAnything社の閉鎖、英国が2028年中盤までにトークン化証券の規則策定を目指す動きを解説します。</description>
     </item>
     <item>
       <title>Speech Recognitionで読む：AnthropicとOpenAIが共同声明を発表：暗号技術の進化と最新AI・Web3動向 12-06</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news-2.html</guid>
       <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
       <description>AIによる暗号技術の突破に対する権威たちの警戒と、堅牢なシステム構築に向けたインフラ戦略を解説します。信頼性の高いフェイルオーバーを実現するための頻繁な実行や、メールサービスの運営における高度な技術的課題についても分析します。</description>
-    </item>
-    <item>
-      <title>Google Geminiの利用におけるクォータ消費とアカウント停止リスクへの注意点 11-30</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-11-30-ai-news.html</guid>
-      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
-      <description>Google Geminiを利用する際のクォータ消費とアカウント停止リスクについて解説します。Hacker Newsで議論されたカスタムエージェントにおけるトークン4倍消費の問題や、利用規約への適合性などシステム設計の注意点をまとめました。</description>
     </item>
   </channel>
 </rss>
