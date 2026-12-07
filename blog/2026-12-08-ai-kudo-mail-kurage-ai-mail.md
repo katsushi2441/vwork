@@ -24,6 +24,14 @@ permalink: /blog/2026-12-08-ai-kudo-mail-kurage-ai-mail.html
 - [Kurage AI Mail のデモ（架空の会社の受信箱で、AI が手順書を引いて進むところを試せます）](https://proto.exbridge.jp/kaimail/#ref=vibeblog-ai-kudo-mail)
 - [Kurage AI Mail の販売ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=aab2d76b795ae2f3#ref=vibeblog-ai-kudo-mail)
 
+## 1分で見る：Kurage のショート動画
+
+この記事の内容を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage のショート動画「AI駆動メールとは」。机でノートパソコンのメールの看板を見ながら、紙の手順書にチェックを付ける人の背景に、大きな見出し「AI駆動メール」と、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/ad10ec58d00b3201.jpg)](https://kurage.exbridge.jp/kuragev.php?id=ad10ec58d00b3201#ref=vibeblog-ai-kudo-mail)
+
+- [Kurage のショート動画「AI駆動メールとは｜メール・タスク管理・AIをひとつに」（1分）](https://kurage.exbridge.jp/kuragev.php?id=ad10ec58d00b3201#ref=vibeblog-ai-kudo-mail)
+
 ## AI駆動メールとは
 
 AI駆動メールは、**メール・タスク管理・AI をひとつにして、メールで来た仕事を、会社の手順書どおりに AI が進める**考え方です。
