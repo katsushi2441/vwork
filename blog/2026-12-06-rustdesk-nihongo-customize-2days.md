@@ -24,6 +24,12 @@ permalink: /blog/2026-12-06-rustdesk-nihongo-customize-2days.html
 - [RustDesk（リモートデスクトップ）のカスタマイズを2日でつくる（第65弾のページ）](https://kappstore.exbridge.jp/ai-2days-rustdesk#ref=vibeblog-2days-rustdesk)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-rustdesk)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-rustdesk-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-rustdesk-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第65弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **接続が社外のサービス任せ。** TeamViewer や AnyDesk でつないでいて、通信の経路も記録も自社で持てていない。
