@@ -24,6 +24,14 @@ AI が操作する Web メーラー **Kurage AI Mail** に、「AI に頼む」�
 
 Kurage AI Mail そのものは [AIが操作する、タスク管理できるWebメーラー](2026-12-07-mcp-server-claude-skills-ai-mail-kurage-ai-mail.html)、AI への指示を書いておく手順書は [AIへの指示を手順書にする](2026-12-07-ai-tejunsho-mail-kurage-ai-mail.html) の記事で紹介しています。
 
+## 1分で見る：Kurage のショート動画
+
+この記事の内容を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage のショート動画「スマホから声で AI に頼む」。倉庫で箱を持った人が、机に立てたスマホに話しかけ、その横に半透明のクラゲが浮かぶ背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/68c2afcaf73e7f2c.jpg)](https://kurage.exbridge.jp/kuragev.php?id=68c2afcaf73e7f2c#ref=vibeblog-kaimail-chat)
+
+- [Kurage のショート動画「Claude Code をスマホから音声入力で」（1分）](https://kurage.exbridge.jp/kuragev.php?id=68c2afcaf73e7f2c#ref=vibeblog-kaimail-chat)
+
 ## パソコンの前にいないと、AI に頼めなかった
 
 当社は通販の受発注のメールを、Claude Code と一緒に処理しています。メールの URL を渡して「出荷連絡して」と頼むと、AI が手順書を引いて、下書きを作って見せてくれます。
