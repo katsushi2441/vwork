@@ -26,6 +26,14 @@ permalink: /blog/2026-12-08-mail-kyoyu-system-hikaku-dragapp-kurage-ai-mail.html
 - [Kurage AI Mail のデモ（架空の会社の受信箱で、AI が手順書を引いて進むところを試せます）](https://proto.exbridge.jp/kaimail/#ref=vibeblog-dragapp-hikaku)
 - [Kurage AI Mail の販売ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=aab2d76b795ae2f3#ref=vibeblog-dragapp-hikaku)
 
+## 1分で見る：Kurage のショート動画
+
+この記事の内容を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage のショート動画「メール共有システム比較｜DragApp にない手順書」。机でノートパソコンのメールの看板を見る人の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/dc035226b1fb4f42.jpg)](https://kurage.exbridge.jp/kuragev.php?id=dc035226b1fb4f42#ref=vibeblog-dragapp-hikaku)
+
+- [Kurage のショート動画「メール共有システム比較｜DragApp にない手順書」（1分）](https://kurage.exbridge.jp/kuragev.php?id=dc035226b1fb4f42#ref=vibeblog-dragapp-hikaku)
+
 ## 先に結論
 
 | 比べる点 | 違い |
