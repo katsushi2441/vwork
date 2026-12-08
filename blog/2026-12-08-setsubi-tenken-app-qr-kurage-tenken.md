@@ -22,6 +22,12 @@ permalink: /blog/2026-12-08-setsubi-tenken-app-qr-kurage-tenken.html
 - [Kurage 点検のデモ（見本の設備が11台入っています）](https://proto.exbridge.jp/ktenken/#ref=vibeblog-ktenken)
 - [Kurage 点検の販売ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=5fa4d3eefd3be9c8#ref=vibeblog-ktenken)
 
+40秒ほどの紹介動画です（音声が出ます）。
+
+<div style="width:100%;max-width:960px;margin:16px auto;border-radius:10px;overflow:hidden;background:#000">
+  <video src="https://kurage.exbridge.jp/pv/ktenken-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ktenken-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
 ## 紙の点検表は、回収するまで何も分からない
 
 工場や倉庫、事務所には、月に1回、半年に1回、あるいは毎朝、誰かが見て回る設備があります。消火器の圧力計の針、AED のパッドの期限、フォークリフトのブレーキ、社用車のタイヤ。多くの現場では、設備のそばに紙の点検表を吊るして、日付と丸を書き込んでいます。
