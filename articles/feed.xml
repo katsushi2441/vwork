@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:02:58 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 04:22:22 +0000</lastBuildDate>
     <item>
       <title>TeamViewerの深刻な脆弱性とCohereによる音声認識モデルの拡張 12-08</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news-2.html</guid>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
       <description>Nvidiaと中国規制当局の秘密合意がDeepSeekのLLM開発に影響を与えた可能性を報じます。またHugging Faceの新機能やCohereの音声モデルTransap 2、Sunoのラベル新設など最新AI動向を解説します。</description>
+    </item>
+    <item>
+      <title>Nvidiaの中国戦略とLinuxカーネルの脆弱性、そしてDoorDashによるAI配送の最前線 12-08</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news-3.html</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+      <description>LinuxカーネルのTCPポートハイジャック脆弱性やNvidiaと中国のAI規制に関する動向を解説します。またDoorDashによるAI配送システムやSunoの新ラベル導入など、最新のAI技術ニュースを網羅的に紹介します。</description>
     </item>
     <item>
       <title>Leanによる特異点解消の証明とXRP Ledgerの量子耐性など、最先端技術の動向 12-07</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-01-ai-news.html</guid>
       <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
       <description>Gemini 4が初期ウェイトの97%をコードとして記述する新技術や、IBMのGranite Docling V2、AppleのSiri AI戦略など最新のAI動向を紹介します。衛星技術を用いたインフラ監視など多岐にわたるニュースを網羅しています。</description>
-    </item>
-    <item>
-      <title>Anthropicの暗号解読とLocalhostによるBitcoinの量子耐性強化など、AI・Web3の最前線ニュース 12-01</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-01-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-01-ai-news-2.html</guid>
-      <pubDate>Tue, 01 Dec 2026 09:00:00 +0000</pubDate>
-      <description>GoogleとMolecule.oneによるAIを用いた化学反応の発見や、LocalhostによるBitcoinの量子耐性署名の実装など、最新の技術動向を網羅します。NvdriverやOlmicroなどの新技術も紹介します。</description>
     </item>
   </channel>
 </rss>

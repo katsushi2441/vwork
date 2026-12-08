@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Nvidiaの中国戦略とLinuxカーネルの脆弱性、そしてDoorDashによるAI配送の最前線 12-08](2026-12-08-ai-news-3.html)
 - [Nvidiaと中国規制当局の裏取引、DeepSeekの躍進に影を落とすか 12-08](2026-12-08-ai-news-2.html)
 - [TeamViewerの深刻な脆弱性とCohereによる音声認識モデルの拡張 12-08](2026-12-08-ai-news.html)
 - [mid-2028で読む：数学者のための信頼できるオープンソースモデルと、英国のトークン化証券規制への動き 12-07](2026-12-07-ai-news-4.html)
