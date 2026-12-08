@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Inferenceで読む：SpaceXAIへの訴訟とHashiCorpのセキュリティ侵害に見る技術インフラの課題 12-09](2026-12-09-ai-news.html)
 - [Nvidiaと中国のAI競争、そしてSunoやAptosが挑む次世代技術の最前線 12-08](2026-12-08-ai-news-4.html)
 - [Nvidiaの中国戦略とLinuxカーネルの脆弱性、そしてDoorDashによるAI配送の最前線 12-08](2026-12-08-ai-news-3.html)
 - [Nvidiaと中国規制当局の裏取引、DeepSeekの躍進に影を落とすか 12-08](2026-12-08-ai-news-2.html)
