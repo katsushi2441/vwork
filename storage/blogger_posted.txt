@@ -652,3 +652,9 @@ kfreqai-entry-threshold-explained
 2026-12-06-ai-news-3
 2026-12-06-ai-news-4
 2026-12-07-ai-news
+2026-12-07-ai-news-2
+2026-12-07-ai-news-3
+2026-12-07-ai-news-4
+2026-12-08-ai-news
+2026-12-08-ai-news-2
+2026-12-08-setsubi-tenken-app-qr-kurage-tenken
