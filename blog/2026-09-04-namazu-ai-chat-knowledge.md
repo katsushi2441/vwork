@@ -74,7 +74,7 @@ AIチャット部分は、当社が kappstore で販売している買い切り�
 - 過去の**見積・提案書・報告書**が担当者ごとに散らばっていて、類似案件のたびに探している
 - ベクトルDBやGPUのために新しいサーバー基盤を増やしたくない
 
-土台になる製品は kappstore で買い切りで提供しています。Namazu との接続や自社資料への合わせ込みは、名古屋市内なら [AI導入お試し実験（初日3時間は無料）](https://exbridge.jp/nagoya-system-development.html?ref=vwork-namazu) で、実際の資料を使って動くところまで試せます。
+土台になる製品は kappstore で買い切りで提供しています。Namazu との接続や自社資料への合わせ込みは、名古屋市内なら [AI導入お試し実験（初日2時間は無料）](https://exbridge.jp/nagoya-system-development.html?ref=vwork-namazu) で、実際の資料を使って動くところまで試せます。
 
 - 製品ページ: [AIチャットボットを買い切りで（Kurage Light ChatBot）](https://kappstore.exbridge.jp/app.php?id=224e141f77bd07a8&ref=vwork-namazu)
 - 製品の紹介: [AIチャットボットを買い切りで持つ](https://kurage.exbridge.jp/ai-chatbot-kaikiri.php?ref=vwork-namazu)

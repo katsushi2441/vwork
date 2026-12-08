@@ -89,7 +89,7 @@ pickup: [システム開発の費用]
 
 相談の入口は3つあります。
 
-- [AI導入お試し実験](https://exbridge.jp/nagoya-system-development.html) ——名古屋市内限定。1日3時間×5日間の計15時間・税別15万円で、現場で使えるシステムを1つ以上作ります。**初日3時間のヒアリングと提案は無料**
+- [AI導入お試し実験](https://exbridge.jp/nagoya-system-development.html) ——名古屋市内限定。1日4時間×4日間の計16時間・税別16万円で、現場で使えるシステムを1つ以上作ります。**初日2時間のヒアリングと提案は無料**
 - [OSSのバイブコーディング・カスタマイズ](https://kurage.exbridge.jp/vibe-oss.html) ——土台にするOSSが決まっている場合。標準デモを触り、Zoomで要件を決めてから注文。合計10時間以内・税込110,000円から
 - [バイブプロトタイプ制作](https://kurage.exbridge.jp/vibe-prototype.html) ——作るものが決まっている場合。動くデモを先に確認してから発注を判断できます
 

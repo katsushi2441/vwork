@@ -107,6 +107,6 @@ pickup: [AI-IT顧問]
 
 ## 関連
 
-- [名古屋のシステム開発・AI導入お試し（初日無料・計15時間15万円）](https://exbridge.jp/nagoya-system-development.html)
+- [名古屋のシステム開発・AI導入お試し（初日の提案無料・計16時間16万円）](https://exbridge.jp/nagoya-system-development.html)
 - [買い切りの業務システム（Kurage App Store）](https://kappstore.exbridge.jp/)
 - [触れるデモ一覧（ログイン情報つき）](https://proto.exbridge.jp/)

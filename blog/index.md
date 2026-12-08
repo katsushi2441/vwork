@@ -159,7 +159,7 @@ head_keyword: "オープンデータ 活用"
 - [ログイン情報ごと公開しました——業務システムとOSSのデモ17件を、問い合わせなしで触れる場所を作った話](2026-08-24-demo-site-open.html)
 - [その月額、いつまで払いますか——SaaSとパッケージのライセンス費を、OSS × AI開発でゼロにする話](2026-08-24-saas-oss-replacement.html)
 - [OSSカタログを1,120件作っても、経営者には届かなかった——「AIで何ができるか」から引けるページを1,216枚、別ドメインに作った話](2026-08-23-ai-dekirukoto-2000pages.html)
-- [AIエージェントを中小企業に入れる試験導入を、15時間15万円で設計した理由——初日無料、開発は顧客のPCで](2026-08-22-nagoya-ai-otameshi-donyu.html)
+- [AIエージェントを中小企業に入れる試験導入を、16時間16万円で設計した理由——初日の提案は無料、開発は顧客のPCで](2026-08-22-nagoya-ai-otameshi-donyu.html)
 - [OSSをバイブコーディングでカスタマイズする。GitHub資産を企業の業務システムへ変えるVibe OSS](2026-08-22-oss-vibe-coding-customization-business.html)
 - [Backlog代替にPlaneを選び、日本向け導入キットと480円の構築手順書を作った。AEO・GEOの失敗も公開します](2026-08-21-plane-jp-aeo-geo.html)
 - [frappe-helpdeskを日本語で使えるようにした話——ヘルプデスクOSSの問合せ管理が「日本語で検索して0件」だった原因と、レビューで見つかった2つ目のバグ](2026-08-21-frappe-helpdesk-japanese.html)

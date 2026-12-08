@@ -89,4 +89,4 @@ head_keyword: "CRM デモ"
 
 デモはこちらです：[proto.exbridge.jp](https://proto.exbridge.jp/?ref=vwork-blog)
 
-「自社の業務に近いのはどれか」が分からないときは、[Kurage.AIに相談](https://kurage.exbridge.jp/chat.php?ref=vwork-blog-demo)から聞いてください。AIが答えます。それでも決まらなければ、名古屋市内であれば伺います。初日3時間のヒアリングと提案は無料です。
+「自社の業務に近いのはどれか」が分からないときは、[Kurage.AIに相談](https://kurage.exbridge.jp/chat.php?ref=vwork-blog-demo)から聞いてください。AIが答えます。それでも決まらなければ、名古屋市内であれば伺います。初日2時間のヒアリングと提案は無料です。

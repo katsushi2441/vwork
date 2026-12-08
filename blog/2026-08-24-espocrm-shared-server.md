@@ -116,4 +116,4 @@ EspoCRMは **AGPL-3.0** です。自社の業務で使う分に制約はあり�
 - 公式の日本語は Lead が「鉛」。直せる
 - デモはログイン情報ごと公開しています
 
-構築ごと任せたい場合は、カスタマイズしてから御社のサーバーへ導入するところまで承ります（[Vibe OSS](https://kurage.exbridge.jp/vibe-oss.html?ref=vwork-espo)・110,000円税込〜）。どれを土台にするか決まっていない段階なら、[Kurage.AIに相談](https://kurage.exbridge.jp/chat.php?ref=vwork-espo)から聞いてください。名古屋市内であれば伺います。初日3時間のヒアリングと提案は無料です。
+構築ごと任せたい場合は、カスタマイズしてから御社のサーバーへ導入するところまで承ります（[Vibe OSS](https://kurage.exbridge.jp/vibe-oss.html?ref=vwork-espo)・110,000円税込〜）。どれを土台にするか決まっていない段階なら、[Kurage.AIに相談](https://kurage.exbridge.jp/chat.php?ref=vwork-espo)から聞いてください。名古屋市内であれば伺います。初日2時間のヒアリングと提案は無料です。
