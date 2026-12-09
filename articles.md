@@ -20,6 +20,8 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Claude Code hooks の設定と実例｜Stop フックで AI の返事を機械に確かめさせ、決まりを忘れても止まるようにした記録](2026-12-09-claude-code-hooks-stop-hook-jitsurei.html)
+- [Claude Code subagent（サブエージェント）の使い方と実例｜技術記事7本を7つに分けて書かせ、返ってきた報告を親が確かめ直した記録](2026-12-09-claude-code-subagent-kurage-ocr-work.html)
 - [Claude Code skills の書き方と実例｜Agent Skills の SKILL.md でメール送信の作法を AI に守らせた Kurage AI Mail](2026-12-09-claude-code-skills-kurage-ai-mail.html)
 - [MCPサーバーの作り方｜PHP 1ファイル・依存ライブラリなしで自作した stdio ブリッジと、認証つきの窓口（設備点検アプリ Kurage 点検の実装）](2026-12-09-mcp-server-tsukurikata-php-kurage-tenken.html)
 - [Gemma 4 を Ollama API で使う実装｜think: false を付けないと応答が空になる穴と、AIチャットボット Kurage Light ChatBot での指定](2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html)

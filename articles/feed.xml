@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:16:20 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:48:47 +0000</lastBuildDate>
     <item>
       <title>Gemma 4 を Ollama API で使う実装｜think: false を付けないと応答が空になる穴と、AIチャットボット Kurage Light ChatBot での指定</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</link>
@@ -22,6 +22,13 @@
       <description>Whisper の文字起こしを、自社のサーバーの中だけで動かした実装の記録です。whisper.cpp をビルドし、large-v3-turbo のモデルを置き、ffmpeg で 16kHz モノラルに直して whisper-cli を呼びます。沈黙の区間に実在しない発言が出る穴を VAD でふさいだ話と、文字起こしのあと議事録の下書きを作る部分を、AI議事録システム「Kurage AI MOM」のコード付きで書きました。</description>
     </item>
     <item>
+      <title>Claude Code subagent（サブエージェント）の使い方と実例｜技術記事7本を7つに分けて書かせ、返ってきた報告を親が確かめ直した記録</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-subagent-kurage-ocr-work.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-subagent-kurage-ocr-work.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Claude Code のサブエージェント（subagent）に仕事を分けた実例の記録です。当社は自作の定義ファイルを置かず、組み込みの汎用のサブエージェントに依頼文で役目を渡しています。技術記事7本の下書きを7つに分けたときの依頼文の型、返ってきた下書きを親のセッションが読んで直した箇所、サブエージェントが見つけた AI-OCR の製品「Kurage OCR Work」のコードの直しまでを書きました。</description>
+    </item>
+    <item>
       <title>QRコード読み取りをブラウザで実装｜getUserMedia と ZXing で iPhone・Android 両対応にした設備点検アプリ Kurage 点検</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-qr-yomitori-browser-getusermedia-zxing.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-qr-yomitori-browser-getusermedia-zxing.html</guid>
@@ -34,6 +41,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-hyperframes-html-douga-pv-jidou-seisei.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <description>HyperFrames で HTML から動画をレンダリングする実装の記録です。場面・テロップ・ナレーションを書いた JSON 1枚から、Python で HTML と GSAP のタイムラインを組み立て、npx hyperframes render で mp4 にします。当社の PV 生成システム kpvgen のコードと、アニメが動かない・音が二重になる・メモリ不足で Chrome が止まる、といった踏んだ穴を書きました。</description>
+    </item>
+    <item>
+      <title>Claude Code hooks の設定と実例｜Stop フックで AI の返事を機械に確かめさせ、決まりを忘れても止まるようにした記録</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-hooks-stop-hook-jitsurei.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-hooks-stop-hook-jitsurei.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Claude Code の hooks（フック）を、当社が実際に設定して使っている1本を例に書いた記録です。返事が終わるたびに動く Stop フックの設定、呼ばれる Python のスクリプト、止めた回数の記録、使ってみて分かった判定の限界を載せました。同じ考え方で製品の側に入れた、AI駆動メール「Kurage AI Mail」の確認の合言葉にもつなげています。</description>
     </item>
     <item>
       <title>Playwright MCP を入れずに、Claude Code に Playwright のスクリプトで画面を確かめさせる｜スマホ幅・偽カメラ・横はみ出しを Kurage 点検で確認</title>
@@ -54,7 +68,7 @@
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>PaddleOCR で日本語の注文書を読む実装の記録です。PDF は pypdfium2 で画像にし、PaddleOCR 3.7 を CPU で動かし、読んだ文字を行にまとめ直して項目を拾います。Tesseract・OCRmyPDF・Docling との使い分け、oneDNN を切った理由、lang の指定が効いていなかった話まで、AI-OCR の製品「Kurage OCR Work」のコードと実測で書きました。</description>
+      <description>PaddleOCR で日本語の注文書を読む実装の記録です。PDF は pypdfium2 で画像にし、PaddleOCR 3.7 を CPU で動かし、読んだ文字を行にまとめ直して項目を拾います。Tesseract・OCRmyPDF・Docling との使い分け、oneDNN を切った理由、lang の指定がモデル名の指定で無視される話まで、AI-OCR の製品「Kurage OCR Work」のコードと実測で書きました。</description>
     </item>
     <item>
       <title>Inferenceで読む：SpaceXAIへの訴訟とHashiCorpのセキュリティ侵害に見る技術インフラの課題 12-09</title>
@@ -272,20 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>Google DeepMindが創薬向けAI「CellGemma」を発表したほか、AWSによるAnthropic Claudeのオンプレミス対応やOra社の資金調達など、最新のAIインフラと技術動向を網羅的に解説します。</description>
-    </item>
-    <item>
-      <title>ローコード開発ツール Appsmith を自社サーバーで｜社内の管理画面を既存のデータベースにつないで作る。画面は英語のまま、日本語の業務データと起動しない時の復旧を実測</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-appsmith-lowcode-kaihatsu-nihongo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-appsmith-lowcode-kaihatsu-nihongo-dounyu-kit.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>ローコード開発のオープンソース Appsmith（Apache-2.0）を公式 docker イメージで自社サーバーに立て、日本の会社の社内の管理画面として使えるかを実測しました。Appsmith には翻訳の仕組みが無く、画面の文言1,397件がプログラムに直書き・言語ファイル0本なので、作る側の画面は英語のままです。日本語の業務データ・日本語のテーブル名と列名・日本語入力は問題なく、CSV の書き出しだけは BOM が付かず Excel で化けます。公式イメージは初回起動の最初の20秒を中断すると、画面は200なのに API が全部502、コンテナは永久に unhealthy という状態になり、同梱 MongoDB の rs.initiate() を手で実行すればデータを消さずに直ることを確かめました。読み替え表・CSV の書き出しコード・復旧を自動で判定するスクリプトと一緒に導入キットにしています。</description>
-    </item>
-    <item>
-      <title>NSAの耐量子暗号移行勧告とNVIDIAジェンセン・ファンCEOの証言から見る技術安全保障 12-03</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-2.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>NSAによる耐量子暗号（PQC）への移行勧告や、NVIDIAジェンセン・ファンCEOの証言から見える地政学的リスクを解説します。さらにInstagramのAI規制やPerplexityでのAIハッカー検知など最新技術動向を網羅します。</description>
     </item>
   </channel>
 </rss>
