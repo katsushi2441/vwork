@@ -22,6 +22,12 @@ permalink: /blog/2026-12-10-keihi-seisan-system-on-premise-kurage-keihi-seisan.h
 - [Kurage 経費精算のデモ（架空の会社のデータで、申請・承認・経理の3つの立場を触れます）](https://proto.exbridge.jp/kexpense/#ref=vibeblog-kexpense)
 - [Kurage 経費精算の販売ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=451bb918b086a41f#ref=vibeblog-kexpense)
 
+40秒ほどの紹介動画です（音声が出ます）。
+
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#000">
+  <video src="https://kurage.exbridge.jp/pv/kexpense-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/kexpense-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
 ## 同じ数字を、3回入れている
 
 月末になると、領収書を台紙に貼り、Excel の精算書に日付と金額を打ち直し、上司の机に置きます。承認された精算書を、経理がもう一度会計ソフトに打ち込みます。領収書に印刷されている数字を、申請する人が1回、経理が1回、合わせて人の手で2回打ち直し、そのたびに見比べています。
@@ -34,7 +40,7 @@ permalink: /blog/2026-12-10-keihi-seisan-system-on-premise-kurage-keihi-seisan.h
 
 申請する人は、スマホで領収書を撮って明細に付けます。10秒ほどで、使った日・金額・支払先・登録番号が欄に入ります。
 
-![スマホの申請の画面。タクシーの領収書の写真を付けると、使った日・金額・支払先・登録番号が読み取られて欄に入っている](assets/2026-12-10-kexpense/ocr.png)
+![スマホの申請の画面。タクシーの領収書の写真を付けると、読み取った値の知らせと領収書の画像が出て、使った日・金額・支払先・登録番号が欄に入っている](assets/2026-12-10-kexpense/ocr.png)
 
 文字を読んでいるのは、オープンソースの OCR の PaddleOCR です。生成AIには読ませていません。領収書の画像を社外の AI サービスに送らずに済み、読むたびに料金がかかることもありません。読んだ文字から、日付（和暦も）、「合計」の行の金額、いちばん上にある店の名前、T で始まる登録番号を、決まった規則で拾っています。
 
