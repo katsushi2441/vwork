@@ -824,3 +824,7 @@ note-n29b87dbd59bd
 2026-12-09-claude-code-subagent-kurage-ocr-work
 2026-12-09-markitdown-nihongo-excel-pdf-jissoku
 2026-12-09-qwen-vs-gemma4-japanese-judgment
+2026-12-09-ai-news-3
+2026-12-09-chrome-devtools-mcp-nashi-cdp-python
+2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg
+2026-12-09-pdf-markdown-henkan-hikaku-jissoku
