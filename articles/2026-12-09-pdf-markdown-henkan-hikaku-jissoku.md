@@ -147,6 +147,8 @@ def page_to_md(page):
 ## 1.1 見つかった不具合
 ```
 
+Docling の設定と、中で OCR がどう呼ばれるかは、[Docling の使い方と実測の記事](https://exbridge.jp/vibeblog/2026-12-09-docling-nihongo-pdf-hyo-jissoku.html#ref=vibeblog-pdf-markdown)に書いています。
+
 ほかの3つは、見出しをふつうの行として返しました。pdfplumber は字の大きさが取れるので、いちばん多い大きさの1.2倍より大きい行を見出しとみなす処理を試すと、5つの見出しが拾えて、14ポイントが `##`、13ポイントが `###` と段も分かれました。1.2倍は、この見本に合わせた数字です。
 
 ### 表
@@ -268,6 +270,7 @@ OCRmyPDF は、OS に入っている Tesseract と Ghostscript をコマンド�
 Kurage OCR Work は、スキャンした PDF や FAX の画像を読む AI-OCR の製品です。注文番号・発注者・納期・明細を取り出し、人が画面で確かめてから受注に登録します。この記事で使った PaddleOCR・OCRmyPDF・Docling を画面で切り替えて、同じ書類を読み比べられます。個別の話は、それぞれの記事に書いています。
 
 - [MarkItDown で日本語の Excel・Word・PowerPoint・PDF を Markdown にした実測](https://exbridge.jp/vibeblog/2026-12-09-markitdown-nihongo-excel-pdf-jissoku.html#ref=vibeblog-pdf-markdown)
+- [Docling の使い方と実測（日本語の注文書 PDF を表ごと Markdown に）](https://exbridge.jp/vibeblog/2026-12-09-docling-nihongo-pdf-hyo-jissoku.html#ref=vibeblog-pdf-markdown)
 - [PaddleOCR で日本語の注文書を読む実装（pypdfium2・Tesseract・Docling との使い分け）](https://exbridge.jp/vibeblog/2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work.html#ref=vibeblog-pdf-markdown)
 - [Kurage OCR Work のデモ（見本の注文書を読み比べられます）](https://proto.exbridge.jp/kocrwork.php/#ref=vibeblog-pdf-markdown)
 - [Kurage OCR Work の販売ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=ef52a62e1c6bbe7a#ref=vibeblog-pdf-markdown)

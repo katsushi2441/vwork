@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:07:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:11:25 +0000</lastBuildDate>
     <item>
       <title>Gemma 4 を Ollama API で使う実装｜think: false を付けないと応答が空になる穴と、AIチャットボット Kurage Light ChatBot での指定</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</link>
@@ -69,6 +69,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-playwright-claude-code-gamen-kakunin-kurage-tenken.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <description>Claude Code に作らせた画面を、実際のブラウザで確かめさせている方法の記録です。当社は Playwright MCP を入れていません。Playwright（Python）と Chrome のスクリプトを AI に書かせて走らせ、スマホ幅での横はみ出し、PHP のエラー、カメラを使う画面の通し操作を見ています。設備点検アプリ「Kurage 点検」で実際に使っているコードを載せました。</description>
+    </item>
+    <item>
+      <title>Docling の使い方と実測｜日本語の注文書 PDF を表ごと Markdown にする実装と、スキャン PDF で OCR に回ったときの結果</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-docling-nihongo-pdf-hyo-jissoku.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-docling-nihongo-pdf-hyo-jissoku.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Docling（PDF や Office の書類を、表ごと構造化して Markdown などにする Python のライブラリ）を、AI-OCR の製品「Kurage OCR Work」の中でどう呼んでいるかの記録です。変換の設定、Tesseract を OCR に指定する書き方、Markdown の表から明細を拾う規則、文字の入った PDF とスキャンした PDF での動きの違い、初回と2回目以降の秒数、force_full_page_ocr が古い書き方になっていた話までを、コードと実測で書きました。</description>
     </item>
     <item>
       <title>MCPサーバーの作り方｜PHP 1ファイル・依存ライブラリなしで自作した stdio ブリッジと、認証つきの窓口（設備点検アプリ Kurage 点検の実装）</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-excalidraw-nihongo-dounyu-kit.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>手書き風のホワイトボードのオープンソース Excalidraw を自社のサーバーに立てて確かめた記録です。公式のイメージのままだと共有リンクは excalidraw.com に、共同編集は Firebase に向かい、開くだけで書体の配信と解析にも通信すること、宛先を自社に差し替えて一通り操作した通信193件のうち社外に届いたのが0件だったこと、日本語の訳が78.8%で言語の一覧に出ないのを100%にしたことを、実測でまとめました。</description>
-    </item>
-    <item>
-      <title>Cryptographyで読む：NSAの量子耐性暗号移行勧告とNvidia CEOジェンセン・ファン氏の証言から見る技術動向 12-03</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-3.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>NSAが量子耐性暗号（PQC）への移行を勧告した背景や、Nvidia CEOジェンセン・ファン氏の証言から見る技術動向を解説します。WireGuardの対応やAIハッカーによるトークン窃盗など、最新のセキュリティ課題を網羅しています。</description>
     </item>
   </channel>
 </rss>

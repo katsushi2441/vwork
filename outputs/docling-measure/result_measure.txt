@@ -1,0 +1,141 @@
+torch.cuda.is_available = False
+import kocrwork 0.14s / import docling 4.41s
+
+===== 1. 同じプロセスで続けて読む（pipeline.run・--llm none と同じ） =====
+round1 order_digital.pdf    ocr= 12.70s 一致=1.0 明細=24/24 tesseract={'list-langs': (1, 0.11), 'osd(rc=0)': (1, 0.81), 'ocr': (1, 0.79)} err=''
+     例: tesseract -l jpn+eng <png> stdout tsv rc= 0
+     例: tesseract --psm 0 -l osd <png> stdout rc= 0
+round1 order_scan.pdf       ocr= 23.01s 一致=0.056 明細=0/24 tesseract={'osd(rc=1)': (1, 0.13), 'ocr': (4, 3.07), 'osd(rc=0)': (3, 1.58)} err=''
+     例: tesseract -l jpn+eng <png> stdout tsv rc= 0
+     例: tesseract --psm 0 -l osd <png> stdout rc= 1
+     例: tesseract --psm 0 -l osd <png> stdout rc= 0
+round1 order_print.png      ocr= 19.31s 一致=0.0 明細=0/24 tesseract={'osd(rc=1)': (4, 0.75), 'ocr': (8, 5.64), 'osd(rc=0)': (4, 2.71)} err=''
+     例: tesseract -l jpn+eng <png> stdout tsv rc= 0
+     例: tesseract --psm 0 -l osd <png> stdout rc= 1
+     例: tesseract --psm 0 -l osd <png> stdout rc= 0
+round1 order_fax_hand.png   ocr= 21.74s 一致=0.0 明細=0/18 tesseract={'osd(rc=0)': (4, 2.92), 'ocr': (6, 4.38), 'osd(rc=1)': (2, 0.29)} err=''
+     例: tesseract -l jpn+eng <png> stdout tsv rc= 0
+     例: tesseract --psm 0 -l osd <png> stdout rc= 0
+     例: tesseract --psm 0 -l osd <png> stdout rc= 1
+round2 order_digital.pdf    ocr= 11.05s 一致=1.0 明細=24/24 tesseract={'osd(rc=0)': (1, 0.87), 'ocr': (1, 0.92)} err=''
+round2 order_scan.pdf       ocr= 19.55s 一致=0.056 明細=0/24 tesseract={'osd(rc=1)': (1, 0.12), 'ocr': (4, 2.16), 'osd(rc=0)': (3, 2.02)} err=''
+round2 order_print.png      ocr= 18.83s 一致=0.0 明細=0/24 tesseract={'osd(rc=1)': (4, 0.85), 'ocr': (8, 5.18), 'osd(rc=0)': (4, 2.54)} err=''
+round2 order_fax_hand.png   ocr= 15.86s 一致=0.0 明細=0/18 tesseract={'osd(rc=0)': (4, 3.46), 'ocr': (6, 4.14), 'osd(rc=1)': (2, 0.29)} err=''
+round3 order_digital.pdf    ocr= 12.51s 一致=1.0 明細=24/24 tesseract={'osd(rc=0)': (1, 0.8), 'ocr': (1, 0.93)} err=''
+round3 order_scan.pdf       ocr= 17.54s 一致=0.056 明細=0/24 tesseract={'osd(rc=1)': (1, 0.15), 'ocr': (4, 3.34), 'osd(rc=0)': (3, 1.94)} err=''
+round3 order_print.png      ocr= 18.46s 一致=0.0 明細=0/24 tesseract={'osd(rc=1)': (4, 0.84), 'ocr': (8, 5.75), 'osd(rc=0)': (4, 2.96)} err=''
+round3 order_fax_hand.png   ocr=  9.89s 一致=0.0 明細=0/18 tesseract={'osd(rc=0)': (4, 1.79), 'ocr': (6, 2.25), 'osd(rc=1)': (2, 0.15)} err=''
+
+===== 2. Docling の結果の中身（製品と同じ変換器 Docling._conv をそのまま使う） =====
+ocr_options: TesseractCliOcrOptions lang= ['jpn', 'eng'] mode= OcrMode.DEFAULT psm= None scale= 3.0
+do_ocr= True do_table_structure= True table mode= TableFormerMode.ACCURATE do_cell_matching= True
+accelerator: cpu 4
+layout model: layout_heron
+  InputFormat.IMAGE pipeline= StandardPdfPipeline backend= ImageDocumentBackend
+  InputFormat.PDF pipeline= StandardPdfPipeline backend= ThreadedDoclingParseDocumentBackend
+--- [product] order_digital.pdf: 4.33s status=success tesseract={'osd(rc=0)': (1, 0.48), 'ocr': (1, 0.52)}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=595.0 height=842.0
+    要素: {'text': 3, 'table': 2, 'section_header': 2}
+    表0: 6行×2列 page=1 bbox=[39, 607, 556, 716]
+    表1: 8行×6列 page=1 bbox=[39, 443, 555, 588]
+    文字の例: '株式会社クラゲ食材（架空） 御中' text [40, 745, 216, 755]
+    文字の例: '注文番号 PO-2026-1017 注文日 2026/10/' text [380, 728, 500, 754]
+    文字の例: '備考' section_header [40, 408, 60, 417]
+    「佐藤 花子」（空白あり）が Docling の Markdown にあるか: True ／「佐藤花子」: False
+    明細の表を pandas に: (8, 6) [0, 1, 2, 3, 4, 5]
+       0           1   2   3        4       5
+0     品番          品名  数量  単位       単価      金額
+1  A-101   有機しょうゆ 1L  24   本      680  16,320
+2  A-205    米みそ 750g  12   個      540   6,480
+3  B-310  本みりん 500ml  18   本      420   7,560
+4  C-012   昆布だし 10袋入  30   箱      380  11,400
+5                                  小計  41,760
+6                             消費税（8%）   3,340
+7                                  合計  45,100
+--- [product] order_scan.pdf: 6.83s status=success tesseract={'osd(rc=1)': (1, 0.08), 'ocr': (4, 1.39), 'osd(rc=0)': (3, 0.79)}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=595.44 height=842.04
+    要素: {'section_header': 2, 'text': 8, 'table': 2}
+    表0: 6行×2列 page=1 bbox=[39, 549, 550, 695]
+    表1: 5行×2列 page=1 bbox=[42, 279, 554, 538]
+    文字の例: '注 文 書' section_header [242, 779, 349, 802]
+    文字の例: 'a > zo 株 式 会 社 ク ラ ゲ 食 材 (架空 )' section_header [39, 733, 257, 755]
+    文字の例: '下記 の と お り 注 文 い た し ます 。' text [39, 707, 164, 722]
+--- [product] order_print.png: 10.71s status=success tesseract={'osd(rc=1)': (4, 0.47), 'ocr': (8, 3.04), 'osd(rc=0)': (4, 1.55)}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=1654.0 height=2339.0
+    要素: {'section_header': 1, 'text': 7, 'table': 2}
+    表0: 4行×2列 page=1 bbox=[119, 1535, 1535, 1921]
+    表1: 4行×3列 page=1 bbox=[120, 765, 1536, 1486]
+    文字の例: '株 式 会 社 ク ラ ゲ 食 材 ( 楽 空 ) 令 中' section_header [121, 2046, 724, 2095]
+    文字の例: '下記 の と お り 注 文 い た し ます 。' text [121, 1976, 464, 2011]
+    文字の例: '寺前 中 の 納品 を 希望 し ます 。' text [152, 606, 567, 650]
+--- [product] order_fax_hand.png: 9.94s status=success tesseract={'osd(rc=0)': (4, 1.84), 'ocr': (6, 2.38), 'osd(rc=1)': (2, 0.17)}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=1654.0 height=2339.0
+    要素: {'section_header': 2, 'text': 12, 'table': 2}
+    表0: 0行×0列 page=1 bbox=[127, 1520, 1552, 1937]
+    表1: 3行×2列 page=1 bbox=[118, 748, 1542, 1506]
+    文字の例: '2026/10/02 08:41 FROM: さく ら 食 ' page_header [137, 2259, 845, 2314]
+    文字の例: '* é, vi' section_header [690, 2161, 1016, 2211]
+    文字の例: 'EE 株 式 SHI ST RM - 御' section_header [140, 2050, 813, 2127]
+
+===== 3. 参考（製品の設定ではない）: OCR の範囲をページ全体にする・OCR を切る =====
+--- [noocr] order_digital.pdf: 4.07s status=success tesseract={}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=595.0 height=842.0
+    要素: {'text': 3, 'table': 2, 'section_header': 2}
+    表0: 6行×2列 page=1 bbox=[39, 607, 556, 716]
+    表1: 8行×6列 page=1 bbox=[39, 443, 555, 588]
+    文字の例: '株式会社クラゲ食材（架空） 御中' text [40, 745, 216, 755]
+    文字の例: '注文番号 PO-2026-1017 注文日 2026/10/' text [380, 728, 500, 754]
+    文字の例: '備考' section_header [40, 408, 60, 417]
+    [noocr] order_digital.pdf: 一致=(1.0, 24, 24) 文字数=1072
+--- [noocr] order_scan.pdf: 3.67s status=success tesseract={}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=595.44 height=842.04
+    要素: {'table': 2}
+    表0: 0行×0列 page=1 bbox=[39, 549, 550, 695]
+    表1: 0行×0列 page=1 bbox=[42, 279, 554, 538]
+    [noocr] order_scan.pdf: 一致=(0.0, 0, 24) 文字数=0
+--- [fullpage] order_scan.pdf: 6.10s status=success tesseract={'list-langs': (1, 0.07), 'osd(rc=0)': (1, 0.68), 'ocr': (1, 0.85)}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=595.44 height=842.04
+    要素: {'section_header': 2, 'text': 9, 'table': 2}
+    表0: 6行×2列 page=1 bbox=[39, 549, 550, 695]
+    表1: 7行×3列 page=1 bbox=[42, 279, 554, 538]
+    文字の例: '注 文 書' section_header [248, 779, 349, 802]
+    文字の例: 'RSIS TRH (RR) tah' section_header [48, 737, 257, 753]
+    文字の例: '下記 の と お り 注 文 い た し ます 。' text [39, 707, 164, 722]
+    [fullpage] order_scan.pdf: 一致=(0.056, 0, 24) 文字数=1123
+--- [fullpage] order_print.png: 9.58s status=success tesseract={'osd(rc=0)': (1, 2.2), 'ocr': (1, 2.36)}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=1654.0 height=2339.0
+    要素: {'section_header': 3, 'text': 7, 'table': 2}
+    表0: 4行×2列 page=1 bbox=[119, 1535, 1535, 1921]
+    表1: 5行×1列 page=1 bbox=[120, 765, 1536, 1486]
+    文字の例: '注 文 書' section_header [703, 2164, 984, 2226]
+    文字の例: '株 式 会 社 ク ラ ゲ 食 材 ( 楽 空 ) 御中' section_header [121, 2045, 724, 2095]
+    文字の例: '下記 の と お り 注 文 い た し ます 。' text [121, 1976, 464, 2011]
+    [fullpage] order_print.png: 一致=(0.0, 0, 24) 文字数=507
+--- [fullpage] order_fax_hand.png: 9.72s status=success tesseract={'osd(rc=0)': (1, 2.33), 'ocr': (1, 2.04)}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=1654.0 height=2339.0
+    要素: {'text': 11, 'section_header': 2, 'table': 2}
+    表0: 0行×0列 page=1 bbox=[127, 1520, 1552, 1937]
+    表1: 0行×0列 page=1 bbox=[118, 748, 1542, 1506]
+    文字の例: '2026/10/0 08:41 FROM: さく San 0' page_header [129, 2247, 845, 2328]
+    文字の例: '2' text [87, 1992, 108, 2019]
+    文字の例: '|' text [121, 2289, 122, 2290]
+    [fullpage] order_fax_hand.png: 一致=(0.0, 0, 18) 文字数=87
+--- [fullpage_psm4] order_scan.pdf: 5.77s status=success tesseract={'list-langs': (1, 0.07), 'osd(rc=0)': (1, 0.65), 'ocr': (1, 0.7)}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=595.44 height=842.04
+    要素: {'section_header': 2, 'text': 10, 'table': 2}
+    表0: 3行×2列 page=1 bbox=[39, 549, 550, 695]
+    表1: 5行×2列 page=1 bbox=[42, 279, 554, 538]
+    文字の例: '注 文 書' section_header [236, 779, 349, 802]
+    文字の例: '株 式 会 社 クラ ゲ 食 材 (架空 ) 御中' section_header [33, 729, 271, 755]
+    文字の例: '下記 の と お り 注 文 い た し ます 。' text [39, 707, 164, 722]
+    [fullpage_psm4] order_scan.pdf: 一致=(0.028, 0, 24) 文字数=654
+2026-12-09 13:16:09,077 MatchingPostProcessor WARNING  5 of 15 pdf cells matched neither a row nor a column band of the 12x6 grid and were dropped from the table
+--- [fullpage_psm4] order_print.png: 10.09s status=success tesseract={'osd(rc=0)': (1, 2.19), 'ocr': (1, 2.55)}
+    page1: 文字のセル 0 個（うち OCR 由来 0）size=width=1654.0 height=2339.0
+    要素: {'section_header': 3, 'text': 7, 'table': 2}
+    表0: 3行×1列 page=1 bbox=[119, 1535, 1535, 1921]
+    表1: 4行×3列 page=1 bbox=[120, 765, 1536, 1486]
+    文字の例: '注 文 書' section_header [703, 2164, 984, 2226]
+    文字の例: '株 式 会 社 ク ラ ゲ 食 材 ( 楽 空 ) 御中' section_header [121, 2045, 724, 2095]
+    文字の例: '下記 の と お り 注 文 い た し ます 。' text [121, 1976, 464, 2011]
+    [fullpage_psm4] order_print.png: 一致=(0.0, 0, 24) 文字数=535
