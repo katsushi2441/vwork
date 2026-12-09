@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [QRコード読み取りをブラウザで実装｜getUserMedia と ZXing で iPhone・Android 両対応にした設備点検アプリ Kurage 点検](2026-12-09-qr-yomitori-browser-getusermedia-zxing.html)
 - [Cryptoで読む：MicrosoftとAnthropicの警告から見るAIによる暗号解読のリスクと規制動向 12-09](2026-12-09-ai-news-2.html)
 - [Inferenceで読む：SpaceXAIへの訴訟とHashiCorpのセキュリティ侵害に見る技術インフラの課題 12-09](2026-12-09-ai-news.html)
 - [Nvidiaと中国のAI競争、そしてSunoやAptosが挑む次世代技術の最前線 12-08](2026-12-08-ai-news-4.html)
