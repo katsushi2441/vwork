@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 04:01:53 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:07:24 +0000</lastBuildDate>
     <item>
       <title>Gemma 4 を Ollama API で使う実装｜think: false を付けないと応答が空になる穴と、AIチャットボット Kurage Light ChatBot での指定</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</link>
@@ -78,11 +78,25 @@
       <description>MCPサーバーを PHP 1ファイル・依存ライブラリなしで自作した記録です。手元のパソコンに置く stdio のブリッジと、製品側に開ける HTTP の窓口（?api=mcp）の2つに分け、合言葉での認証、間違いが続いた接続元を止める仕組み、読むだけに絞った道具の決め方を、設備点検アプリ「Kurage 点検」の実際のコードで書きました。同じ型で MCP の窓口を入れた当社の製品の一覧も載せています。</description>
     </item>
     <item>
+      <title>Puppeteer で Web アプリの操作を録画して mp4 にする｜page.screencast() が動かず、CDP の Page.startScreencast と ffmpeg で束ねた実装</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Puppeteer（puppeteer-core）でブラウザのゲームを自動で操作し、その画面を録画して mp4 にする実装の記録です。組み込みの page.screencast() が当社の環境で動かなかったので、CDP の Page.startScreencast で JPEG のコマを受け取り、コマの時刻から ffmpeg の concat の一覧を作って束ねています。今日走らせ直した実測（4本・約117秒ぶん・2分20秒）と、コマが間引かれていた件も書きました。</description>
+    </item>
+    <item>
       <title>MarkItDown の使い方と実測｜日本語の Excel・Word・PowerPoint・PDF を Markdown に変換して、スキャン PDF は空で返ると確かめた記録</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-markitdown-nihongo-excel-pdf-jissoku.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-markitdown-nihongo-excel-pdf-jissoku.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <description>MarkItDown（Microsoft の、PDF や Office の書類を Markdown にする Python のライブラリ）を、日本語の見積書・報告書・提案資料・注文書で動かして測った記録です。Excel の結合セルと複数シート、Word の見出しと表、PowerPoint の箇条書き、文字の入った PDF の表がどう出るか、スキャンした PDF と画像で何が返るか、かかった秒数、ライセンスまでを、実際に出た Markdown と一緒に書きました。</description>
+    </item>
+    <item>
+      <title>PDF to Markdown｜PDF を Markdown に変換する方法を日本語の PDF で比べた（pypdfium2・pdfplumber・MarkItDown・Docling・OCR の使い分け）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-pdf-markdown-henkan-hikaku-jissoku.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-pdf-markdown-henkan-hikaku-jissoku.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>PDF を Markdown に変換する方法を、同じ日本語の PDF に当てて比べた記録です。文字の入った注文書、4ページの報告書、スキャンした注文書を、pypdfium2・pdfplumber・MarkItDown・Docling・OCRmyPDF・PaddleOCR で読み、見出し・表・空白・正解の値の数・秒数を測りました。PDF に文字の層があるかをコードで見分けて、どの PDF にどの方法を当てるかを決めるところまで書いています。</description>
     </item>
     <item>
       <title>PaddleOCR で日本語の注文書を読む実装｜pypdfium2・Tesseract・Docling と使い分けた AI-OCR の Kurage OCR Work</title>
@@ -97,6 +111,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-ai-news.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <description>HashiCorpでのセキュリティ侵害やSpaceXAIへの著作権訴訟から、技術インフラの課題を分析します。また、Bitesの600万ドル調達やInco AIによる推論速度向上など、最新のAI・Web3動向も網羅しています。</description>
+    </item>
+    <item>
+      <title>Chrome DevTools MCP を入れずに、CDP に websocket で直接つなぐ Python を Claude Code に書かせる｜スマホ幅は window-size では出ない（実測）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-chrome-devtools-mcp-nashi-cdp-python.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-chrome-devtools-mcp-nashi-cdp-python.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>当社は Chrome DevTools MCP を入れていません。Chrome DevTools Protocol（CDP）に websocket で直接つなぐ短い Python のスクリプトを Claude Code に書かせ、走らせて結果を読ませています。Chrome の起動、つなぎ方、命令を送る関数、スマホ幅の出し方、ページ全体の撮り方を、設備点検アプリ「Kurage 点検」の通し試験のコードと今日の実測で書きました。</description>
     </item>
     <item>
       <title>Claude Code skills の書き方と実例｜Agent Skills の SKILL.md でメール送信の作法を AI に守らせた Kurage AI Mail</title>
@@ -265,27 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-3.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>NSAが量子耐性暗号（PQC）への移行を勧告した背景や、Nvidia CEOジェンセン・ファン氏の証言から見る技術動向を解説します。WireGuardの対応やAIハッカーによるトークン窃盗など、最新のセキュリティ課題を網羅しています。</description>
-    </item>
-    <item>
-      <title>RustDesk の使い方を自社サーバーで｜中継サーバー hbbs/hbbr を立てて、社員と取引先のPCをつなぐまでに確かめたこと</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-rustdesk-jisha-server-nihongo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-rustdesk-jisha-server-nihongo-dounyu-kit.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>リモートデスクトップのオープンソース RustDesk の中継サーバー（hbbs/hbbr 1.1.16）を自社のサーバーに立て、クライアント 1.5.3 を2台つないで確かめた記録です。hbbr は -k _ を付けないと鍵を確かめないこと、操作される側の鍵だけが違うと直結ではつながり中継のときだけ「接続中...」で止まること、設定ファイルを複製して配ると ID と固定パスワードが使えなくなること、鍵を退避してあればサーバーを作り直しても配ったPCに触らずに済むことを、実測でまとめました。</description>
-    </item>
-    <item>
-      <title>Vaultwarden を Docker で自社に立てる｜部署ごとのパスワード共有・退職者・2段階認証の必須化・移行で確かめたこと</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-vaultwarden-nihongo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-vaultwarden-nihongo-dounyu-kit.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>パスワード管理のオープンソース Vaultwarden（1.37.5）を Docker と Caddy の HTTPS で自社のサーバーに立て、架空の会社のデータで確かめた記録です。経理と営業でお互いの共有が見えないこと、閲覧のみの権限でもパスワードは取り出せること、2段階認証を組織で必須にすると未設定の社員が即時に外れて自動では戻らないこと、Shift_JIS の CSV が文字化けしたまま入ることなど、移行と運用の落とし穴を実測でまとめました。</description>
-    </item>
-    <item>
-      <title>Apache Guacamole を自社に立てる｜ブラウザだけで社内のPC・サーバーに SSH・RDP・VNC でつなぐまでに確かめたこと</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-apache-guacamole-nihongo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-apache-guacamole-nihongo-dounyu-kit.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>ブラウザから社内のPC・サーバーに SSH・RDP・VNC でつなぐゲートウェイ Apache Guacamole（1.6.0）を、PostgreSQL・2段階認証・総当たり対策・録画つきで自社のサーバーに立てて確かめた記録です。画面の日本語は本体の文言の64.1%、SSH はフォント名を指定しないと日本語が崩れること、中継の IP を書かないと偽の X-Forwarded-For で総当たり対策をすり抜けられること、バックアップから戻すと2段階認証の鍵まで戻ることを、実測でまとめました。</description>
     </item>
   </channel>
 </rss>

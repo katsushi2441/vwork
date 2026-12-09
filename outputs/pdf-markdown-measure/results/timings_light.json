@@ -1,0 +1,126 @@
+{
+ "versions": {
+  "pypdfium2": "5.15.2",
+  "pdfplumber": "0.11.10",
+  "pdfminer.six": "20260107",
+  "markitdown": "0.1.10"
+ },
+ "python": "3.10.12",
+ "files": {
+  "order_digital": {
+   "pypdfium2": {
+    "first_sec": 0.0432,
+    "median_sec": 0.0116,
+    "error": null,
+    "chars": 419,
+    "chars_stripped": 330
+   },
+   "pdfplumber": {
+    "first_sec": 0.0749,
+    "median_sec": 0.0402,
+    "error": null,
+    "chars": 600,
+    "chars_stripped": 428
+   },
+   "markitdown": {
+    "first_sec": 0.0937,
+    "median_sec": 0.0392,
+    "error": null,
+    "chars": 993,
+    "chars_stripped": 503
+   }
+  },
+  "hokoku": {
+   "pypdfium2": {
+    "first_sec": 0.0084,
+    "median_sec": 0.0053,
+    "error": null,
+    "chars": 1633,
+    "chars_stripped": 1269
+   },
+   "pdfplumber": {
+    "first_sec": 0.2381,
+    "median_sec": 0.155,
+    "error": null,
+    "chars": 2121,
+    "chars_stripped": 1575
+   },
+   "markitdown": {
+    "first_sec": 0.1501,
+    "median_sec": 0.1567,
+    "error": null,
+    "chars": 2777,
+    "chars_stripped": 1935
+   }
+  },
+  "order_scan": {
+   "pypdfium2": {
+    "first_sec": 0.0007,
+    "median_sec": 0.0003,
+    "error": null,
+    "chars": 0,
+    "chars_stripped": 0
+   },
+   "pdfplumber": {
+    "first_sec": 0.0021,
+    "median_sec": 0.0018,
+    "error": null,
+    "chars": 0,
+    "chars_stripped": 0
+   },
+   "markitdown": {
+    "first_sec": 0.0112,
+    "median_sec": 0.0133,
+    "error": null,
+    "chars": 0,
+    "chars_stripped": 0
+   }
+  },
+  "mixed": {
+   "pypdfium2": {
+    "first_sec": 0.0036,
+    "median_sec": 0.0082,
+    "error": null,
+    "chars": 315,
+    "chars_stripped": 263
+   },
+   "pdfplumber": {
+    "first_sec": 0.0355,
+    "median_sec": 0.0443,
+    "error": null,
+    "chars": 293,
+    "chars_stripped": 263
+   },
+   "markitdown": {
+    "first_sec": 0.105,
+    "median_sec": 0.0773,
+    "error": null,
+    "chars": 314,
+    "chars_stripped": 263
+   }
+  },
+  "order_scan_ocr": {
+   "pypdfium2": {
+    "first_sec": 0.0491,
+    "median_sec": 0.0019,
+    "error": null,
+    "chars": 461,
+    "chars_stripped": 348
+   },
+   "pdfplumber": {
+    "first_sec": 0.2108,
+    "median_sec": 0.1961,
+    "error": null,
+    "chars": 436,
+    "chars_stripped": 348
+   },
+   "markitdown": {
+    "first_sec": 0.1949,
+    "median_sec": 0.2206,
+    "error": null,
+    "chars": 1763,
+    "chars_stripped": 718
+   }
+  }
+ }
+}

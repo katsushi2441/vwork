@@ -1,0 +1,16 @@
+{
+ "docling": "2.132.0",
+ "import_sec": 6.91,
+ "files": {
+  "order_digital": {
+   "first_sec": 18.16,
+   "second_sec": 13.59,
+   "chars": 1072
+  },
+  "hokoku": {
+   "first_sec": 25.98,
+   "second_sec": 31.12,
+   "chars": 3052
+  }
+ }
+}

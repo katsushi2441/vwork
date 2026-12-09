@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-09 13:06:14 JST",
+ "chrome": "Google Chrome 137.0.7151.119",
+ "websocket_client": "1.8.0",
+ "url": "https://proto.exbridge.jp/ktenken/",
+ "runs": {
+  "a_cli_new": {
+   "args": "--headless=new --window-size=390,844 --screenshot",
+   "exit": 0,
+   "png": [
+    390,
+    844
+   ]
+  },
+  "a_cli_plain": {
+   "args": "--headless --window-size=390,844 --screenshot",
+   "exit": 0,
+   "png": [
+    390,
+    844
+   ]
+  },
+  "a_cdp_read_only_new": {
+   "args": "--headless=new --window-size=390,844 + CDP",
+   "override": null,
+   "page": {
+    "innerWidth": 500,
+    "innerHeight": 705,
+    "outerWidth": 500,
+    "clientWidth": 500,
+    "scrollWidth": 500,
+    "scrollHeight": 4826,
+    "dpr": 1,
+    "screenWidth": 800,
+    "mq600": true,
+    "mq390": false,
+    "bodyWidth": 500
+   },
+   "png_view": [
+    500,
+    705
+   ],
+   "png_full": [
+    500,
+    4826
+   ]
+  },
+  "b_cdp_override_new": {
+   "args": "--headless=new --window-size=390,844 + CDP",
+   "override": {
+    "width": 390,
+    "height": 844,
+    "deviceScaleFactor": 2,
+    "mobile": true
+   },
+   "page": {
+    "innerWidth": 390,
+    "innerHeight": 844,
+    "outerWidth": 390,
+    "clientWidth": 390,
+    "scrollWidth": 390,
+    "scrollHeight": 5248,
+    "dpr": 2,
+    "screenWidth": 390,
+    "mq600": true,
+    "mq390": true,
+    "bodyWidth": 390
+   },
+   "png_view": [
+    780,
+    1688
+   ],
+   "png_full": [
+    780,
+    10496
+   ]
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "pypdfium2": "5.12.1",
+ "min_chars": 10,
+ "files": {
+  "samples/hokoku.pdf": {
+   "kind": "text",
+   "chars": [
+    263,
+    469,
+    493,
+    44
+   ],
+   "scan_pages": []
+  },
+  "samples/mixed.pdf": {
+   "kind": "mixed",
+   "chars": [
+    263,
+    0
+   ],
+   "scan_pages": [
+    2
+   ]
+  },
+  "samples/order_digital.pdf": {
+   "kind": "text",
+   "chars": [
+    330
+   ],
+   "scan_pages": []
+  },
+  "samples/order_scan.pdf": {
+   "kind": "scan",
+   "chars": [
+    0
+   ],
+   "scan_pages": [
+    1
+   ]
+  },
+  "samples/order_scan_ocr.pdf": {
+   "kind": "text",
+   "chars": [
+    348
+   ],
+   "scan_pages": []
+  }
+ }
+}

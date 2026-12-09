@@ -1,0 +1,5 @@
+hokoku.pdf text [263, 469, 493, 44] OCR に回すページ: なし
+mixed.pdf mixed [263, 0] OCR に回すページ: [2]
+order_digital.pdf text [330] OCR に回すページ: なし
+order_scan.pdf scan [0] OCR に回すページ: [1]
+order_scan_ocr.pdf text [348] OCR に回すページ: なし

@@ -20,6 +20,9 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Chrome DevTools MCP を入れずに、CDP に websocket で直接つなぐ Python を Claude Code に書かせる｜スマホ幅は window-size では出ない（実測）](2026-12-09-chrome-devtools-mcp-nashi-cdp-python.html)
+- [Puppeteer で Web アプリの操作を録画して mp4 にする｜page.screencast() が動かず、CDP の Page.startScreencast と ffmpeg で束ねた実装](2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg.html)
+- [PDF to Markdown｜PDF を Markdown に変換する方法を日本語の PDF で比べた（pypdfium2・pdfplumber・MarkItDown・Docling・OCR の使い分け）](2026-12-09-pdf-markdown-henkan-hikaku-jissoku.html)
 - [Blockchainで読む：MicrosoftのAIエージェントが独自言語を生成、Google Geminiの新モデル「Nano Ba… 12-09](2026-12-09-ai-news-3.html)
 - [MarkItDown の使い方と実測｜日本語の Excel・Word・PowerPoint・PDF を Markdown に変換して、スキャン PDF は空で返ると確かめた記録](2026-12-09-markitdown-nihongo-excel-pdf-jissoku.html)
 - [Qwen と Gemma 4 を日本語の判定で比べた記録｜短い即断は Qwen3.5-4B、長文の賛否の読み取りは Ollama の Gemma 4 にした理由](2026-12-09-qwen-vs-gemma4-japanese-judgment.html)

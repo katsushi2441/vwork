@@ -1,0 +1,27 @@
+# markitdown-measure/.venv
+Name: pypdfium2 Version: 5.15.2 License: BSD-3-Clause, Apache-2.0, dependency licenses | License-Expression: None | classifiers: []
+Name: pdfplumber Version: 0.11.10 License:  | License-Expression: None | classifiers: ['License :: OSI Approved :: MIT License']
+Name: pdfminer.six Version: 20260107 License-Expression: MIT | License-Expression: MIT | classifiers: []
+Name: markitdown Version: 0.1.10 License-Expression: MIT | License-Expression: MIT | classifiers: []
+# kocrwork/.venv
+Name: pypdfium2 Version: 5.12.1 License: BSD-3-Clause, Apache-2.0, dependency licenses | License-Expression: None | classifiers: []
+Name: docling Version: 2.132.0 | License-Expression: MIT | classifiers: []
+Name: docling-parse Version: 7.22.1 | License-Expression: MIT | classifiers: []
+Name: docling-ibm-models Version: 4.0.3 | License-Expression: MIT | classifiers: []
+Name: paddleocr Version: 3.7.0 License: Apache License 2.0 | License-Expression: None | classifiers: []
+Name: paddlepaddle Version: 3.3.1 License: Apache Software License | License-Expression: None | classifiers: ['License :: OSI Approved :: Apache Software License']
+Name: paddlex Version: 3.7.2 License: Apache-2.0 | License-Expression: None | classifiers: []
+Name: ocrmypdf Version: 16.13.0 | License-Expression: MPL-2.0 | classifiers: []
+Name: pikepdf Version: 10.13.0.post1 | License-Expression: MPL-2.0 | classifiers: []
+Name: pdfminer.six Version: 20260107 | License-Expression: MIT | classifiers: []
+Name: reportlab Version: 3.6.8 License: BSD license (see license.txt for details), Copyright (c) 2000-2018, ReportLab Inc. | License-Expression: None | classifiers: ['License :: OSI Approved :: BSD License']
+# system
+tesseract 4.1.1
+9.55.0
+License: Apache-2.0
+License: Apache-2.0
+License: Apache-2.0
+License-Grant:
+License-Grant:
+License: AGPL-3+
+LibreOffice 7.3.7.2 30(Build:2)

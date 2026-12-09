@@ -1,0 +1,68 @@
+{
+ "engine": "ocrmypdf",
+ "llm": "none",
+ "profile": "order",
+ "ocr": {
+  "engine": "ocrmypdf",
+  "text": "株式会社クラゲ食材 (架空) 御中\n\n \n\n下記のとおり注文いたします。\n\n注文番号 PO-2026-1017\n注文日         2026/10/01\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n発注者               株式会社みなと食品\n\nご担当              佐藤花子\n\n=                  052-000-1234\n\nFAX                 052-000-1235\n\n納品先      愛知県名古屋市港区港町1-.2-3 みなと食品第二倉庫\n\n希望納期           2026/10/10\n\n品番                              品名                                量 | 単位         単価           金額\n\nA-101         有機しとょうゆ1L                                        24 | 本              680 | 16,320\n\nA-205         米みそ750g                                              12 | 個              540        6,480\n\nB-310         本みりん 500ml                                           18 | 本               420         7,560\n\nC-012         昆布だし 10袋入                                        30| 箱              380 | 11,400\n小計                         41,760\n消費税 (8%)                 3,340\n合計                         45,100\n\n備考\n午前中の納品を希望します。\n\n \n\n \n\nこの注文書は Kurage OCR Work のデモ用の見本です (会社名・品目は架空) 。",
+  "lines": [],
+  "markdown": "",
+  "seconds": 5.76,
+  "files": {
+   "searchable_pdf": "/home/kojima/work/kocrwork/outputs/work/kocr-ocrmypdf-27cpjkuc/searchable.pdf"
+  },
+  "error": ""
+ },
+ "fields": {
+  "order_no": "PO-2026-1017",
+  "order_date": "2026-10-01",
+  "buyer_company": "株式会社みなと食品",
+  "buyer_person": "佐藤花子",
+  "buyer_tel": null,
+  "buyer_fax": "052-000-1235",
+  "ship_to": "愛知県名古屋市港区港町1-.2-3 みなと食品第二倉庫",
+  "due_date": "2026-10-10",
+  "subtotal": 41760,
+  "tax": 3340,
+  "total": 45100,
+  "note": "午前中の納品を希望します。",
+  "items": [
+   {
+    "code": "A-101",
+    "name": "有機しとょうゆ1L",
+    "qty": null,
+    "unit": "本",
+    "price": 680,
+    "amount": 16320
+   },
+   {
+    "code": "A-205",
+    "name": "米みそ750g",
+    "qty": null,
+    "unit": "個",
+    "price": 540,
+    "amount": 6480
+   },
+   {
+    "code": "B-310",
+    "name": "本みりん 500ml",
+    "qty": null,
+    "unit": "本",
+    "price": 420,
+    "amount": 7560
+   },
+   {
+    "code": "C-012",
+    "name": "昆布だし 10袋入",
+    "qty": null,
+    "unit": "箱",
+    "price": 380,
+    "amount": 11400
+   }
+  ]
+ },
+ "score": null,
+ "llm_seconds": null,
+ "error": "",
+ "seconds": 6.07
+}

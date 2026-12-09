@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-09 13:09:30 JST",
+ "port_file_wait_sec": 0.21,
+ "port_file_lines": 2,
+ "port_file_line1_is_number": true,
+ "port_file_line2_head": "/devtools/browser/",
+ "json_types": [
+  "background_page",
+  "page"
+ ],
+ "json_keys": [
+  "description",
+  "devtoolsFrontendUrl",
+  "id",
+  "title",
+  "type",
+  "url",
+  "webSocketDebuggerUrl"
+ ],
+ "ws_url_shape": "ws://127.0.0.1:<port>/devtools/page/<id>",
+ "without_suppress_origin": "WebSocketBadStatusException: Handshake status 403 Forbidden -+-+- {'content-length': '241', 'content-type': 'text/html'} -+-+- b'Rejected an incoming WebSocket connection from the http://127.0.0.1:<port> origin. Use the command li",
+ "unknown_method_reply": {
+  "id": 1,
+  "error": {
+   "code": -32601,
+   "message": "'Page.noSuchMethod' wasn't found"
+  }
+ },
+ "page_enable_reply": {
+  "id": 2,
+  "result": {}
+ },
+ "navigate_reply_keys": [
+  "frameId",
+  "loaderId"
+ ],
+ "load_wait_sec": 0.33,
+ "events_skipped_during_load": {
+  "Page.frameStartedNavigating": 1,
+  "Page.frameStartedLoading": 1,
+  "Page.frameNavigated": 1,
+  "Page.domContentEventFired": 1,
+  "Page.loadEventFired": 1,
+  "Page.frameStoppedLoading": 1
+ },
+ "eval_array_returnByValue": {
+  "type": "object",
+  "value": [
+   "株式会社エクスブリッジ",
+   "販売代理店募集"
+  ]
+ },
+ "eval_array_plain_keys": [
+  "className",
+  "description",
+  "objectId",
+  "subtype",
+  "type"
+ ],
+ "eval_array_plain_has_value": false,
+ "eval_promise_awaitPromise": {
+  "type": "string",
+  "value": "設備点検アプリ｜QRコードを撮って点検表を記録（Kurage 点検）"
+ },
+ "eval_promise_plain": {
+  "type": "object",
+  "subtype": null,
+  "className": null,
+  "value": {}
+ },
+ "eval_throw_reply_keys": [
+  "exceptionDetails",
+  "result"
+ ]
+}

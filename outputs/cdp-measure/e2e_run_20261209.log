@@ -1,0 +1,24 @@
+0_lp: はみ出し=False PHPエラー=False 題名=設備点検アプリ｜QRコードを撮って点検表を記録（Kurage 点検）
+  LP の robots: index,follow,max-image-preview:large / 共有ボタン: True
+1_home: はみ出し=False PHPエラー=False 題名=Kurage 点検｜くらげ製作所（デモ）
+  数（不良/期限切れ/まもなく/良好）: 1/3/4/3
+2_scan: はみ出し=False PHPエラー=False 題名=QRを撮る｜Kurage 点検
+3_check: はみ出し=False PHPエラー=False 題名=消火器 1階 倉庫東｜Kurage 点検
+  開いた設備: 消火器 1階 倉庫東
+  未入力で保存: すべての項目を選んでください。
+  不良でメモなし: 不良の項目があるときは、状況をメモに書いてください。
+  選んだ内容が残っている: True
+  保存の結果: 不良あり 消火器 1階 倉庫東 の点検を記録しました
+4_saved: はみ出し=False PHPエラー=False 題名=保存しました｜Kurage 点検
+  数（保存のあと）: 2/3/3/3 （前: 1/3/4/3 ）
+5_home_after: はみ出し=False PHPエラー=False 題名=Kurage 点検｜くらげ製作所（デモ）
+  記録の先頭行: 12-09 13:08 消火器 1階 倉庫東 本社 1階 不良あり 本体：変形・腐食・さびがない 本体の底にさびがある。交換を手配する。 試験 太郎
+6_records: はみ出し=False PHPエラー=False 題名=点検の記録 2026-12｜Kurage 点検
+  設備の登録: 登録しました: コンプレッサー 工場 北側。QRラベルを印刷して、設備に貼ってください。
+7_manage: はみ出し=False PHPエラー=False 題名=設備・QR｜Kurage 点検
+  QRラベルの数: 12 / 1枚目のURL: https://proto.exbridge.jp/ktenken/ktenken.php?e=aBP7JTsmJb&d=17f042315d52d83e
+8_labels: はみ出し=False PHPエラー=False 題名=QRラベル｜Kurage 点検
+9_equip: はみ出し=False PHPエラー=False 題名=消火器 1階 倉庫東｜Kurage 点検
+pc_home: はみ出し=False PHPエラー=False 題名=Kurage 点検｜くらげ製作所（デモ）
+pc_lp: はみ出し=False PHPエラー=False 題名=設備点検アプリ｜QRコードを撮って点検表を記録（Kurage 点検）
+問題のあった画面: なし
