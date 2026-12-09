@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Blockchainで読む：MicrosoftのAIエージェントが独自言語を生成、Google Geminiの新モデル「Nano Ba… 12-09](2026-12-09-ai-news-3.html)
 - [MarkItDown の使い方と実測｜日本語の Excel・Word・PowerPoint・PDF を Markdown に変換して、スキャン PDF は空で返ると確かめた記録](2026-12-09-markitdown-nihongo-excel-pdf-jissoku.html)
 - [Qwen と Gemma 4 を日本語の判定で比べた記録｜短い即断は Qwen3.5-4B、長文の賛否の読み取りは Ollama の Gemma 4 にした理由](2026-12-09-qwen-vs-gemma4-japanese-judgment.html)
 - [Claude Code hooks の設定と実例｜Stop フックで AI の返事を機械に確かめさせ、決まりを忘れても止まるようにした記録](2026-12-09-claude-code-hooks-stop-hook-jitsurei.html)
