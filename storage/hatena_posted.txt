@@ -808,3 +808,8 @@ note-n29b87dbd59bd
 2026-12-08-ai-news
 2026-12-08-ai-news-2
 2026-12-08-setsubi-tenken-app-qr-kurage-tenken
+2026-12-08-ai-news-3
+2026-12-08-ai-news-4
+2026-12-09-ai-news
+2026-12-09-ai-news-2
+2026-12-09-qr-yomitori-browser-getusermedia-zxing
