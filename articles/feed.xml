@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:48:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:54:31 +0000</lastBuildDate>
     <item>
       <title>Gemma 4 を Ollama API で使う実装｜think: false を付けないと応答が空になる穴と、AIチャットボット Kurage Light ChatBot での指定</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <description>Gemma 4 を Ollama の API から業務システムで呼ぶときの実装の記録です。Gemma 4 は思考型のモデルなので、think: false を付けないと response が空で done_reason が length になります。当社のサーバーで測った結果と、/api/generate と OpenAI 互換 API のそれぞれでの直し方を、AIチャットボット「Kurage Light ChatBot」と動画生成システムのコード付きで書きました。</description>
+    </item>
+    <item>
+      <title>Qwen と Gemma 4 を日本語の判定で比べた記録｜短い即断は Qwen3.5-4B、長文の賛否の読み取りは Ollama の Gemma 4 にした理由</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-qwen-vs-gemma4-japanese-judgment.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-qwen-vs-gemma4-japanese-judgment.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Qwen3.5-4B と Gemma 4 を、当社のサーバーで日本語の判定の仕事に使って比べた記録です。8択の表情えらびは Qwen3.5-4B が約110ミリ秒で10問中10問、長いコメントの賛否の読み取りは 45〜50% にとどまり、Ollama の Gemma 4 が 75〜85% でした。Qwen の思考を切る指定で踏んだ穴と、選択肢の順番を変えて2回測るやり方を、コード付きで書きました。</description>
     </item>
     <item>
       <title>Whisper の文字起こしを自社サーバーで実装｜whisper.cpp と large-v3-turbo で作った AI議事録システム Kurage AI MOM</title>
@@ -62,6 +69,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-mcp-server-tsukurikata-php-kurage-tenken.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <description>MCPサーバーを PHP 1ファイル・依存ライブラリなしで自作した記録です。手元のパソコンに置く stdio のブリッジと、製品側に開ける HTTP の窓口（?api=mcp）の2つに分け、合言葉での認証、間違いが続いた接続元を止める仕組み、読むだけに絞った道具の決め方を、設備点検アプリ「Kurage 点検」の実際のコードで書きました。同じ型で MCP の窓口を入れた当社の製品の一覧も載せています。</description>
+    </item>
+    <item>
+      <title>MarkItDown の使い方と実測｜日本語の Excel・Word・PowerPoint・PDF を Markdown に変換して、スキャン PDF は空で返ると確かめた記録</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-markitdown-nihongo-excel-pdf-jissoku.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-markitdown-nihongo-excel-pdf-jissoku.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>MarkItDown（Microsoft の、PDF や Office の書類を Markdown にする Python のライブラリ）を、日本語の見積書・報告書・提案資料・注文書で動かして測った記録です。Excel の結合セルと複数シート、Word の見出しと表、PowerPoint の箇条書き、文字の入った PDF の表がどう出るか、スキャンした PDF と画像で何が返るか、かかった秒数、ライセンスまでを、実際に出た Markdown と一緒に書きました。</description>
     </item>
     <item>
       <title>PaddleOCR で日本語の注文書を読む実装｜pypdfium2・Tesseract・Docling と使い分けた AI-OCR の Kurage OCR Work</title>
@@ -272,20 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-paperless-ngx-bunsho-kanri-nihongo-dounyu-kit.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>文書管理のオープンソース paperless-ngx（GPL-3.0）を公式イメージ＋PostgreSQL 18＋Tika＋Gotenberg で立て、日本語の請求書・契約書で実測しました。日本語の全文検索は追加設定なしで効き、複合語の一部でも引けます。一方で日本語OCRは3か所の設定が要り、縦書きの指定ミスと jpn+eng はエラーを出さずに読めなくなります。罫線のある請求書の本文の正答率はページ分割 6 で60.0%、3 で91.7%。自動分類は一致方法を正規表現にしないと日本語で当たりません。書類の種類・取引先・タグ・保存パスの決め方、複合機・メールからの取り込み、権限、バックアップの組み方と、日本の書類12種類の分類定義を導入キットにしました。</description>
-    </item>
-    <item>
-      <title>Penpot の使い方を自社サーバーで｜日本語の書き出しが豆腐になる・社外に出さない設定・取引先の招待まで確かめたこと</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-penpot-nihongo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-penpot-nihongo-dounyu-kit.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>ブラウザで使うオープンソースのデザイン・試作のシステム Penpot（2.19.5）を自社のサーバーに立てて確かめた記録です。画面の日本語は97.2%でもメール17種類は英語のままなこと、既定の書体のままだと PNG・PDF に書き出したときに「𠮷」が豆腐になること、社外に出さない設定でブラウザの要求164件がすべて自社宛てになったこと、取引先を閲覧者で招待したときにできること・できないことを、実測でまとめました。</description>
-    </item>
-    <item>
-      <title>Modelで読む：CellGemmaの登場とAWSによるAnthropic Claudeのオンプレミス対応など、進化するAIインフラと… 12-03</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Google DeepMindが創薬向けAI「CellGemma」を発表したほか、AWSによるAnthropic Claudeのオンプレミス対応やOra社の資金調達など、最新のAIインフラと技術動向を網羅的に解説します。</description>
     </item>
   </channel>
 </rss>

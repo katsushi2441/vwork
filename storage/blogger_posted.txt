@@ -663,3 +663,12 @@ kfreqai-entry-threshold-explained
 2026-12-09-ai-news
 2026-12-09-ai-news-2
 2026-12-09-qr-yomitori-browser-getusermedia-zxing
+2026-12-09-claude-code-skills-kurage-ai-mail
+2026-12-09-mcp-server-tsukurikata-php-kurage-tenken
+2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot
+2026-12-09-whisper-mojiokoshi-whisper-cpp-kurage-ai-mom
+2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work
+2026-12-09-hyperframes-html-douga-pv-jidou-seisei
+2026-12-09-playwright-claude-code-gamen-kakunin-kurage-tenken
+2026-12-09-claude-code-hooks-stop-hook-jitsurei
+2026-12-09-claude-code-subagent-kurage-ocr-work
