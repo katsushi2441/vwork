@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [HashiCorpのセキュリティ侵害とIBM Researchによる自律型AIエージェント「CUGA」の動向 12-10](2026-12-10-ai-news-2.html)
 - [Agentsで読む：Hugging Faceの評価フレームワークやGoogleによる量子コンピュータ攻撃のシミュレーションなど、最新A… 12-10](2026-12-10-ai-news.html)
 - [Microsoftが警告するAIエージェントの制御不能なリスクと、最新モデルNano Banana 3の進化 12-09](2026-12-09-ai-news-4.html)
 - [Docling の使い方と実測｜日本語の注文書 PDF を表ごと Markdown にする実装と、スキャン PDF で OCR に回ったときの結果](2026-12-09-docling-nihongo-pdf-hyo-jissoku.html)
