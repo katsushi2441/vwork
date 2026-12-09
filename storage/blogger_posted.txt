@@ -672,3 +672,5 @@ kfreqai-entry-threshold-explained
 2026-12-09-playwright-claude-code-gamen-kakunin-kurage-tenken
 2026-12-09-claude-code-hooks-stop-hook-jitsurei
 2026-12-09-claude-code-subagent-kurage-ocr-work
+2026-12-09-markitdown-nihongo-excel-pdf-jissoku
+2026-12-09-qwen-vs-gemma4-japanese-judgment
