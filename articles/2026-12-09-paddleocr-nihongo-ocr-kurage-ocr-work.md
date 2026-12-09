@@ -3,7 +3,7 @@ title: "PaddleOCR で日本語の注文書を読む実装｜pypdfium2・Tesserac
 emoji: "🧾"
 type: "tech"
 topics: ["paddleocr", "ocr", "python", "pypdfium2", "docling"]
-description: "PaddleOCR で日本語の注文書を読む実装の記録です。PDF は pypdfium2 で画像にし、PaddleOCR 3.7 を CPU で動かし、読んだ文字を行にまとめ直して項目を拾います。Tesseract・OCRmyPDF・Docling との使い分け、oneDNN を切った理由、lang の指定が効いていなかった話まで、AI-OCR の製品「Kurage OCR Work」のコードと実測で書きました。"
+description: "PaddleOCR で日本語の注文書を読む実装の記録です。PDF は pypdfium2 で画像にし、PaddleOCR 3.7 を CPU で動かし、読んだ文字を行にまとめ直して項目を拾います。Tesseract・OCRmyPDF・Docling との使い分け、oneDNN を切った理由、lang の指定がモデル名の指定で無視される話まで、AI-OCR の製品「Kurage OCR Work」のコードと実測で書きました。"
 seo_title: "PaddleOCRで日本語の注文書を読む実装と設定"
 head_keyword: "PaddleOCR 日本語"
 og_stat: "PaddleOCR"
@@ -66,8 +66,9 @@ PaddleOCR を作るところは、これだけです。
 from paddleocr import PaddleOCR
 
 ocr = PaddleOCR(
-    lang='japan', device='cpu', enable_mkldnn=False,
+    device='cpu', enable_mkldnn=False,
     text_detection_model_name='PP-OCRv5_mobile_det',
+    text_recognition_model_name='PP-OCRv6_medium_rec',
     cpu_threads=12,
     use_doc_orientation_classify=False,
     use_doc_unwarping=False,
@@ -81,28 +82,28 @@ ocr = PaddleOCR(
 
 **`enable_mkldnn=False`。** PaddlePaddle 3.3 では、oneDNN を有効にしたままだと落ちました。切ると動きます。
 
-**文字の場所を探すモデルを軽いものにする。** 既定の検出モデルでは、A4・200dpi の1ページに約40秒かかりました（CPU 16コア・2026年10月3日の計測）。`PP-OCRv5_mobile_det` に替えて12スレッドにすると、約17秒になりました。文字そのものを読むモデルは替えていません。
+**文字の場所を探すモデルを軽いものにする。** 既定の検出モデルでは、A4・200dpi の1ページに約40秒かかりました（CPU 16コア・2026年10月3日の計測）。`PP-OCRv5_mobile_det` に替えて12スレッドにすると、約17秒になりました。文字そのものを読むモデルは、既定で選ばれるものと同じ `PP-OCRv6_medium_rec` です。
 
 **向きの判定と歪みの補正を切る。** 書類の向きの判定、紙の歪みの補正、行の向きの判定の3つは、どれも切っています。見本の注文書は、正しい向きか、少し傾いた程度の A4 です。
 
 モデルは一度作ったらプロセスの中で使い回し、読み取りは鍵（`threading.Lock`）で1件ずつにしています。初回だけ、モデルの読み込みで時間がかかります。
 
-## lang='japan' は効いていなかった
+## lang='japan' は、モデルを名前で指定すると無視される
 
-この記事を書くために動かし直して、気付いたことがあります。起動のときに、PaddleOCR がこう警告していました。
+はじめは `lang='japan'` と検出モデルの名前の両方を書いていました。この記事を書くために動かし直して、気付いたことがあります。起動のときに、PaddleOCR がこう警告していました。
 
 ```
 UserWarning: `lang` and `ocr_version` will be ignored when model names or model directories are not `None`.
 ```
 
-検出モデルを名前で指定すると、`lang` の指定は無視される、という意味です。実際に読み込まれたモデルは、ログではこの2つでした。
+モデルを名前で指定すると、`lang` の指定は無視される、という意味です。実際に読み込まれたモデルは、ログではこの2つでした。
 
 ```
 Creating model: ('PP-OCRv5_mobile_det', None, None)
 Creating model: ('PP-OCRv6_medium_rec', None, None)
 ```
 
-つまり、コードには `lang='japan'` と書いてありますが、日本語用のモデルを選んでいたわけではありません。文字を読むのは、既定で選ばれた `PP-OCRv6_medium_rec` です。このモデルで、下に書くとおり見本の日本語は読めています。日本語用のモデルを使いたいときは、`lang` に頼らず、読み取りのモデルも名前で指定する必要があります。
+PaddleOCR 3.7 のコードを読むと、`lang='japan'` だけを書いたときに選ばれる読み取りのモデルも、同じ `PP-OCRv6_medium_rec` でした。日本語・中国語・英語などをまとめて読むモデルです。読む結果は変わりませんが、効いていない指定を残すと、あとで読む人が「日本語用のモデルを選んでいる」と思い込みます。そこで `lang` を外し、読み取りのモデルも名前で書く形に直しました。直したあと、警告は出なくなり、見本の一致率は前と同じでした。モデルを替えたいときは、`lang` ではなく名前で指定します。
 
 ## 読んだ文字を行にまとめ直す
 
@@ -191,7 +192,7 @@ Kurage OCR Work は、ここで生成AIを足せるようにしてあります�
 
 - 見本の4つの書類を、上の表の組み合わせで今日動かし、一致率と秒数を取りました。
 - スキャンした PDF は、pypdfium2 で画像にしてから PaddleOCR に渡す経路で、全部の項目が合いました。
-- 起動のログで、読み込まれたモデルの名前と、`lang` が無視される警告を見ました。
+- 起動のログで、読み込まれたモデルの名前と、`lang` が無視される警告を見ました。`lang` を外して読み取りのモデルを名前で指定したあと、警告が出ないこと、印刷・スキャン・手書き風の見本の一致率が変わらないことを確かめました。
 - 販売ページ、デモ、2日シリーズのページが開くことを確かめました。
 
 ## 確かめていないこと
@@ -199,7 +200,7 @@ Kurage OCR Work は、ここで生成AIを足せるようにしてあります�
 - 見本の手書きは、手書き風のフォントで作ったものです。本物の手書きでは測っていません。会社名と品目は架空です。
 - 見本は書類の種類ごとに1枚ずつです。上の数字は、その1枚の結果です。
 - 生成AIを足したときの数字（73%、93〜97%）は10月3日の記録で、今日は動かし直していません。
-- 日本語用の読み取りモデルを名前で指定したときに、結果がどう変わるか。
+- 読み取りのモデルをほかのもの（`PP-OCRv5_server_rec` など）に替えたときに、結果がどう変わるか。
 - 既定の検出モデルと軽い検出モデルで、読み取りの結果に差が出る書類があるか。40秒と17秒の計測は、10月3日にコードへ残したものです。
 - GPU で動かしたときの速さ。
 - 縦書き、横倒し、大きく傾いた書類。向きの判定を切っているので、そのままでは読めないはずですが、試していません。
