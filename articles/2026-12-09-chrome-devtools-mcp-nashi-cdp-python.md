@@ -6,7 +6,7 @@ topics: ["chrome", "cdp", "claudecode", "python", "e2e"]
 description: "当社は Chrome DevTools MCP を入れていません。Chrome DevTools Protocol（CDP）に websocket で直接つなぐ短い Python のスクリプトを Claude Code に書かせ、走らせて結果を読ませています。Chrome の起動、つなぎ方、命令を送る関数、スマホ幅の出し方、ページ全体の撮り方を、設備点検アプリ「Kurage 点検」の通し試験のコードと今日の実測で書きました。"
 seo_title: "Chrome DevTools MCP を入れず CDP に Python で直接つなぐ"
 head_keyword: "Chrome DevTools"
-og_stat: "Chrome DevTools Protocol"
+og_stat: "Chrome DevTools"
 og_stat_label: "CDP に Python で直接つなぐ"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 title_hatena: "Chrome を Python から websocket で直接動かす。関数2つで足りた、Chrome DevTools Protocol の通し試験の中身"
