@@ -678,3 +678,4 @@ kfreqai-entry-threshold-explained
 2026-12-09-chrome-devtools-mcp-nashi-cdp-python
 2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg
 2026-12-09-pdf-markdown-henkan-hikaku-jissoku
+2026-12-09-docling-nihongo-pdf-hyo-jissoku
