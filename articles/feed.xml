@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 10:38:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:38:03 +0000</lastBuildDate>
+    <item>
+      <title>Agentsで読む：Hugging Faceの評価フレームワークやGoogleによる量子コンピュータ攻撃のシミュレーションなど、最新A… 12-10</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news.html</guid>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Hugging FaceがAIエージェントの記憶評価用フレームワーク「recall-eval」を発表しました。また、Googleによる量子コンピュータでのビットコイン攻撃シミュレーションや、AgentPhoneの資金調達など最新技術動向を解説します。</description>
+    </item>
     <item>
       <title>Gemma 4 を Ollama API で使う実装｜think: false を付けないと応答が空になる穴と、AIチャットボット Kurage Light ChatBot での指定</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-04-ai-news.html</guid>
       <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
       <description>Cloudflareが2027年までの耐量子暗号（PQC）移行ロードマップを発表しました。また、AutomatticによるAIデザインツールMilesの買収や、Dew社のAIエージェント搭載ブラウザなど最新技術動向を解説します。</description>
-    </item>
-    <item>
-      <title>Molmo 3の3D空間理解とNVIDIAによるチップ供給制限など、AIインフラの最前線 12-04</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-04-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-04-ai-news-2.html</guid>
-      <pubDate>Fri, 04 Dec 2026 09:00:00 +0000</pubDate>
-      <description>最新の視覚言語モデルMolmo 3が3D空間理解とグラウンディング能力を強化したほか、NVIDIAによるチップ供給停止の背景や欧州発のオープンモデルPrelude 9Bの登場など、AIインフラの最前線ニュースを解説します。</description>
     </item>
   </channel>
 </rss>
