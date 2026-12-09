@@ -101,6 +101,7 @@
 - 2026-12-03-penpot-nihongo-dounyu-kit
 - 2026-12-03-rustdesk-jisha-server-nihongo-dounyu-kit
 - 2026-12-03-vaultwarden-nihongo-dounyu-kit
+- 2026-12-09-chrome-devtools-mcp-nashi-cdp-python
 - 2026-12-09-claude-code-hooks-stop-hook-jitsurei
 - 2026-12-09-claude-code-skills-kurage-ai-mail
 - 2026-12-09-claude-code-subagent-kurage-ocr-work
@@ -109,7 +110,9 @@
 - 2026-12-09-markitdown-nihongo-excel-pdf-jissoku
 - 2026-12-09-mcp-server-tsukurikata-php-kurage-tenken
 - 2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work
+- 2026-12-09-pdf-markdown-henkan-hikaku-jissoku
 - 2026-12-09-playwright-claude-code-gamen-kakunin-kurage-tenken
+- 2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg
 - 2026-12-09-qr-yomitori-browser-getusermedia-zxing
 - 2026-12-09-qwen-vs-gemma4-japanese-judgment
 - 2026-12-09-whisper-mojiokoshi-whisper-cpp-kurage-ai-mom
