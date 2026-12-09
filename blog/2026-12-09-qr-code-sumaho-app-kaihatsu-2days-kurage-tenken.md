@@ -24,6 +24,12 @@ iPhone と Android の両方で動かすために使っている技術は3つで
 - [QRコードのスマホアプリ・設備点検を2日でつくる（第82弾のページ）](https://kappstore.exbridge.jp/ai-2days-tenken#ref=vibeblog-2days-tenken)
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム（シリーズの一覧）](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-2days-tenken)
 
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#f6f5f0">
+  <video src="https://kurage.exbridge.jp/pv/ai-2days-tenken-pv-40s.mp4" poster="https://kurage.exbridge.jp/pv/ai-2days-tenken-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
+第82弾の紹介動画です（音声が出ます）。
+
 ## こんなことで困っていませんか
 
 **紙の点検表は、月末に集めるまで中身が分からない。** 設備ごとに吊るした点検表を月末に回収し、Excel に写している。不良に丸が付いていても、回収するまで誰も気づかない。点検を忘れている設備も分からない。
