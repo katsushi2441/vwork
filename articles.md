@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Microsoftが警告するAIエージェントの制御不能なリスクと、最新モデルNano Banana 3の進化 12-09](2026-12-09-ai-news-4.html)
 - [Docling の使い方と実測｜日本語の注文書 PDF を表ごと Markdown にする実装と、スキャン PDF で OCR に回ったときの結果](2026-12-09-docling-nihongo-pdf-hyo-jissoku.html)
 - [Chrome DevTools MCP を入れずに、CDP に websocket で直接つなぐ Python を Claude Code に書かせる｜スマホ幅は window-size では出ない（実測）](2026-12-09-chrome-devtools-mcp-nashi-cdp-python.html)
 - [Puppeteer で Web アプリの操作を録画して mp4 にする｜page.screencast() が動かず、CDP の Page.startScreencast と ffmpeg で束ねた実装](2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg.html)
