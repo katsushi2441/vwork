@@ -20,6 +20,13 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Claude Code skills の書き方と実例｜Agent Skills の SKILL.md でメール送信の作法を AI に守らせた Kurage AI Mail](2026-12-09-claude-code-skills-kurage-ai-mail.html)
+- [MCPサーバーの作り方｜PHP 1ファイル・依存ライブラリなしで自作した stdio ブリッジと、認証つきの窓口（設備点検アプリ Kurage 点検の実装）](2026-12-09-mcp-server-tsukurikata-php-kurage-tenken.html)
+- [Gemma 4 を Ollama API で使う実装｜think: false を付けないと応答が空になる穴と、AIチャットボット Kurage Light ChatBot での指定](2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html)
+- [Whisper の文字起こしを自社サーバーで実装｜whisper.cpp と large-v3-turbo で作った AI議事録システム Kurage AI MOM](2026-12-09-whisper-mojiokoshi-whisper-cpp-kurage-ai-mom.html)
+- [PaddleOCR で日本語の注文書を読む実装｜pypdfium2・Tesseract・Docling と使い分けた AI-OCR の Kurage OCR Work](2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work.html)
+- [HyperFrames で HTML から動画をレンダリング｜spec の JSON 1枚から製品PVを組み立てる kpvgen の実装（縦長 1080×1920・GSAP）](2026-12-09-hyperframes-html-douga-pv-jidou-seisei.html)
+- [Playwright MCP を入れずに、Claude Code に Playwright のスクリプトで画面を確かめさせる｜スマホ幅・偽カメラ・横はみ出しを Kurage 点検で確認](2026-12-09-playwright-claude-code-gamen-kakunin-kurage-tenken.html)
 - [QRコード読み取りをブラウザで実装｜getUserMedia と ZXing で iPhone・Android 両対応にした設備点検アプリ Kurage 点検](2026-12-09-qr-yomitori-browser-getusermedia-zxing.html)
 - [Cryptoで読む：MicrosoftとAnthropicの警告から見るAIによる暗号解読のリスクと規制動向 12-09](2026-12-09-ai-news-2.html)
 - [Inferenceで読む：SpaceXAIへの訴訟とHashiCorpのセキュリティ侵害に見る技術インフラの課題 12-09](2026-12-09-ai-news.html)

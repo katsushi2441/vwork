@@ -6,7 +6,21 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:39:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:16:20 +0000</lastBuildDate>
+    <item>
+      <title>Gemma 4 を Ollama API で使う実装｜think: false を付けないと応答が空になる穴と、AIチャットボット Kurage Light ChatBot での指定</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Gemma 4 を Ollama の API から業務システムで呼ぶときの実装の記録です。Gemma 4 は思考型のモデルなので、think: false を付けないと response が空で done_reason が length になります。当社のサーバーで測った結果と、/api/generate と OpenAI 互換 API のそれぞれでの直し方を、AIチャットボット「Kurage Light ChatBot」と動画生成システムのコード付きで書きました。</description>
+    </item>
+    <item>
+      <title>Whisper の文字起こしを自社サーバーで実装｜whisper.cpp と large-v3-turbo で作った AI議事録システム Kurage AI MOM</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-whisper-mojiokoshi-whisper-cpp-kurage-ai-mom.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-whisper-mojiokoshi-whisper-cpp-kurage-ai-mom.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Whisper の文字起こしを、自社のサーバーの中だけで動かした実装の記録です。whisper.cpp をビルドし、large-v3-turbo のモデルを置き、ffmpeg で 16kHz モノラルに直して whisper-cli を呼びます。沈黙の区間に実在しない発言が出る穴を VAD でふさいだ話と、文字起こしのあと議事録の下書きを作る部分を、AI議事録システム「Kurage AI MOM」のコード付きで書きました。</description>
+    </item>
     <item>
       <title>QRコード読み取りをブラウザで実装｜getUserMedia と ZXing で iPhone・Android 両対応にした設備点検アプリ Kurage 点検</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-qr-yomitori-browser-getusermedia-zxing.html</link>
@@ -15,11 +29,46 @@
       <description>スマホのブラウザだけで QRコードを読み取る実装の記録です。getUserMedia でカメラの映像を出し、使えない端末では input の capture で写真入力へ切り替え、読み取りはサーバー側の ZXing（PHP）で行います。iPhone と Android のどちらでもアプリを入れずに動く設備点検アプリ「Kurage 点検」で使った部品と、踏んだ穴をコード付きで書きました。</description>
     </item>
     <item>
+      <title>HyperFrames で HTML から動画をレンダリング｜spec の JSON 1枚から製品PVを組み立てる kpvgen の実装（縦長 1080×1920・GSAP）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-hyperframes-html-douga-pv-jidou-seisei.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-hyperframes-html-douga-pv-jidou-seisei.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>HyperFrames で HTML から動画をレンダリングする実装の記録です。場面・テロップ・ナレーションを書いた JSON 1枚から、Python で HTML と GSAP のタイムラインを組み立て、npx hyperframes render で mp4 にします。当社の PV 生成システム kpvgen のコードと、アニメが動かない・音が二重になる・メモリ不足で Chrome が止まる、といった踏んだ穴を書きました。</description>
+    </item>
+    <item>
+      <title>Playwright MCP を入れずに、Claude Code に Playwright のスクリプトで画面を確かめさせる｜スマホ幅・偽カメラ・横はみ出しを Kurage 点検で確認</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-playwright-claude-code-gamen-kakunin-kurage-tenken.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-playwright-claude-code-gamen-kakunin-kurage-tenken.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Claude Code に作らせた画面を、実際のブラウザで確かめさせている方法の記録です。当社は Playwright MCP を入れていません。Playwright（Python）と Chrome のスクリプトを AI に書かせて走らせ、スマホ幅での横はみ出し、PHP のエラー、カメラを使う画面の通し操作を見ています。設備点検アプリ「Kurage 点検」で実際に使っているコードを載せました。</description>
+    </item>
+    <item>
+      <title>MCPサーバーの作り方｜PHP 1ファイル・依存ライブラリなしで自作した stdio ブリッジと、認証つきの窓口（設備点検アプリ Kurage 点検の実装）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-mcp-server-tsukurikata-php-kurage-tenken.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-mcp-server-tsukurikata-php-kurage-tenken.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>MCPサーバーを PHP 1ファイル・依存ライブラリなしで自作した記録です。手元のパソコンに置く stdio のブリッジと、製品側に開ける HTTP の窓口（?api=mcp）の2つに分け、合言葉での認証、間違いが続いた接続元を止める仕組み、読むだけに絞った道具の決め方を、設備点検アプリ「Kurage 点検」の実際のコードで書きました。同じ型で MCP の窓口を入れた当社の製品の一覧も載せています。</description>
+    </item>
+    <item>
+      <title>PaddleOCR で日本語の注文書を読む実装｜pypdfium2・Tesseract・Docling と使い分けた AI-OCR の Kurage OCR Work</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>PaddleOCR で日本語の注文書を読む実装の記録です。PDF は pypdfium2 で画像にし、PaddleOCR 3.7 を CPU で動かし、読んだ文字を行にまとめ直して項目を拾います。Tesseract・OCRmyPDF・Docling との使い分け、oneDNN を切った理由、lang の指定が効いていなかった話まで、AI-OCR の製品「Kurage OCR Work」のコードと実測で書きました。</description>
+    </item>
+    <item>
       <title>Inferenceで読む：SpaceXAIへの訴訟とHashiCorpのセキュリティ侵害に見る技術インフラの課題 12-09</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-ai-news.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <description>HashiCorpでのセキュリティ侵害やSpaceXAIへの著作権訴訟から、技術インフラの課題を分析します。また、Bitesの600万ドル調達やInco AIによる推論速度向上など、最新のAI・Web3動向も網羅しています。</description>
+    </item>
+    <item>
+      <title>Claude Code skills の書き方と実例｜Agent Skills の SKILL.md でメール送信の作法を AI に守らせた Kurage AI Mail</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-skills-kurage-ai-mail.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-skills-kurage-ai-mail.html</guid>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Claude Code の skills（Agent Skills）を、製品に同梱して使っている実例の記録です。AI駆動メール「Kurage AI Mail」に入れている SKILL.md の中身と、その skill が呼ぶ MCP の窓口、送る前に人が全文を見たことをコードの側で確かめる「確認の合言葉」の実装を、コード付きで書きました。</description>
     </item>
     <item>
       <title>Cryptoで読む：MicrosoftとAnthropicの警告から見るAIによる暗号解読のリスクと規制動向 12-09</title>
@@ -237,55 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-2.html</guid>
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
       <description>NSAによる耐量子暗号（PQC）への移行勧告や、NVIDIAジェンセン・ファンCEOの証言から見える地政学的リスクを解説します。さらにInstagramのAI規制やPerplexityでのAIハッカー検知など最新技術動向を網羅します。</description>
-    </item>
-    <item>
-      <title>CRM OSS を日本語で、共有レンタルサーバーに｜かんばん式の顧客管理 Krayin を立てて踏んだ穴11個</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-krayin-crm-oss-nihongo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-krayin-crm-oss-nihongo-dounyu-kit.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>オープンソースの CRM「Krayin」（MITライセンス・Laravel 12系）を、共有レンタルサーバーのサブディレクトリに日本語で立てた記録です。PHP 8.3.33・MySQL 8.4.8 で確認しました。公式手順どおり public/index.php を入口にすると SCRIPT_NAME がずれて全ルートが404、標準の public/.htaccess は Options の行で500、表示言語は .env の APP_LOCALE ではなく DB の core_config、通貨は逆に .env の APP_CURRENCY。当社が訳した日本語ファイル2,392キー、本番で動いている .htaccess と入口の index.php、落とし穴11個をまとめて導入キットにしました。</description>
-    </item>
-    <item>
-      <title>Nvidiaのジェンセン・ファンCEOが証言、NSAは量子耐性暗号への移行を警告 12-03</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-ai-news-4.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Nvidiaのジェンセン・ファンCEOが中国へのチップ流出を認めるなど衝撃的な証言を行う一方で、NSAは量子コンピュータの脅威に対するポスト量子暗号（PQC）への移行を勧告しました。最新のAI技術動向も解説します。</description>
-    </item>
-    <item>
-      <title>AnythingLLM の使い方を自社サーバーで｜社内文書に日本語で答えさせるまでに、埋め込み・作り話・思考型モデルで確かめたこと</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-anythingllm-nihongo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-anythingllm-nihongo-dounyu-kit.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>社内文書に答える AI のオープンソース AnythingLLM（1.20.0）を、自社のサーバーと社内の Ollama（gemma4:12b-it-qat）で動かし、架空の会社の文書9件と35問で確かめた記録です。既定の埋め込みでは正しい抜粋が上位4件に入ったのが35問中5問、multilingual-e5-small に替えると35問中35問だったこと、query モードでも作り話は止まらず日本語の指示文で止まったこと、思考型モデルの思考は API では切れないことを、実測でまとめました。</description>
-    </item>
-    <item>
-      <title>EspoCRM を日本語で使う｜共有レンタルサーバーに立てて、架電の予定と結果を残す顧客管理にするまで</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-03-espocrm-nihongo-teleapo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-03-espocrm-nihongo-teleapo-dounyu-kit.html</guid>
-      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
-      <description>オープンソースの CRM「EspoCRM」（AGPL-3.0・v10.0.6）を、共有レンタルサーバーのサブディレクトリに日本語で立てた記録です。PHP 8.3.33・MySQL 8.4.8、展開後173MBで動きました。日本語は36言語の一つとして公式配布に入っていますが、Lead が「鉛」、Case が「場合」、Contact の役職欄が「アカウント名」のような機械翻訳が残ります。custom/ に重ねる8つのファイルで直し、通話の結果の選択肢と必須の次回予定日でテレアポの顧客管理に組む方法、本番で動いている .htaccess、落とし穴10個とあわせて導入キットにしました。</description>
-    </item>
-    <item>
-      <title>Amazon Ergoの登場とDR Tulu 2による高度なAI研究エージェントの進化 12-02</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-2.html</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Amazonが高速でコスト効率の高いオープンウェイトモデル「Ergo」を発表しました。またHuggingFaceは高度なディープリサーチエージェント「DR Tulu 2」を公開し、AI研究の進化や最新の技術動向を紹介します。</description>
-    </item>
-    <item>
-      <title>UpholdがDLT Financeを買収：欧州の規制対応型トークン化証券市場への進出を加速 12-02</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news.html</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-      <description>暗号資産プラットフォームのUpholdがDLT Financeを買収しました。この買収により、高度な規制が求められる欧州のトークン化証券市場における存在感を高め、同地域でのサービス提供を大幅に強化する方針です。</description>
-    </item>
-    <item>
-      <title>OpenAIも採用する「ty 1.0」のリリースとSpaceXによる大規模な宇宙チップ展開 12-02</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-02-ai-news-4.html</guid>
-      <pubDate>Wed, 02 Dec 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIも採用する型チェックツール「ty 1.0」のリリースや、SpaceXが年間約190億ドル規模で宇宙へチップを投入する計画など、最新のAI・宇宙技術ニュースを要約します。Amazonの新型モデルErgoの情報も網羅しています。</description>
     </item>
   </channel>
 </rss>
