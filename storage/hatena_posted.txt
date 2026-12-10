@@ -829,3 +829,11 @@ note-n29b87dbd59bd
 2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg
 2026-12-09-pdf-markdown-henkan-hikaku-jissoku
 2026-12-09-docling-nihongo-pdf-hyo-jissoku
+2026-12-09-ai-news-4
+2026-12-10-ai-news
+2026-12-10-ai-news-2
+2026-12-10-ai-news-3
+2026-12-10-ai-news-4
+2026-12-11-ai-news
+2026-12-11-sculta-ai-cad-nihongo-dounyu-kit
+2026-12-11-oss-contribute-docspell-pr-merge-build
