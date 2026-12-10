@@ -21,6 +21,12 @@ permalink: /blog/2026-12-10-ai-ni-shigoto-wo-makaseru-shikumi-ai-dake-no-kaisha.
 
 AI に「仕事を手伝ってもらう」のではなく、「仕事を全部任せられる」ようにするには、AI が賢いだけでは足りませんでした。任せるための仕組みを、業務ごとに作る必要がありました。その仕組みと、いま任せている7つの仕事を書きます。
 
+30秒ほどの紹介動画です（音声が出ます）。
+
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#000">
+  <video src="https://kurage.exbridge.jp/pv/ai-ni-shigoto-wo-makaseru-pv.mp4" poster="https://kurage.exbridge.jp/pv/ai-ni-shigoto-wo-makaseru-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
 ## 任せるために作った4つのもの
 
 どの業務でも、作ったものは同じ4つです。
