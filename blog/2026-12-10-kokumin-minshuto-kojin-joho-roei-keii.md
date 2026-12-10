@@ -23,6 +23,12 @@ permalink: /blog/2026-12-10-kokumin-minshuto-kojin-joho-roei-keii.html
 
 結果として、漏えいは防げませんでした。何を、いつ、だれにお伝えし、何が変わらなかったのか。手元の記録のとおりに書きます。
 
+40秒ほどで経緯をまとめた動画です（音声が出ます）。
+
+<div style="width:100%;max-width:360px;margin:16px auto;border-radius:10px;overflow:hidden;background:#000">
+  <video src="https://kurage.exbridge.jp/pv/kokumin-roei-keii-pv.mp4" poster="https://kurage.exbridge.jp/pv/kokumin-roei-keii-pv-poster.jpg" controls playsinline preload="metadata" style="display:block;width:100%;height:auto"></video>
+</div>
+
 ## 先にまとめ
 
 - 11月8日、党の公式サイトと党サポマイページを外から確認し、玉木代表・伊藤たかえ議員・議員事務所の秘書の方に、概要をお伝えしました。
