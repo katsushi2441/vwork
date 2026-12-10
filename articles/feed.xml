@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 10:12:31 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:41:43 +0000</lastBuildDate>
+    <item>
+      <title>ModelとGitHubで読む：Google Cloud TPUによる次世代Olmoの学習とNYSEのトークン化進展 12-11</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Hugging FaceがGoogle Cloud TPUを用いて次世代Olmoモデルを学習する計画を発表しました。また、NYSEによる株式のトークン化対応やGitHub Sponsorsのバグ、Qwen-SVGの登場など最新技術動向を解説します。</description>
+    </item>
     <item>
       <title>EUのデジタルユーロ導入とNVIDIAの事業課題、そしてQVACの音声認識技術革新 12-10</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news-4.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news.html</guid>
       <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
       <description>エッジデバイス向け物理AIモデル「Ash」の登場や、Ethereumが量子耐性を優先し2027年のアップグレード計画を変更した動向を解説します。また、Google Cloudでの高額請求トラブルなど最新の技術ニュースを網羅しています。</description>
-    </item>
-    <item>
-      <title>OpenAIの評価制限とTSMCによる1,000億ドルの投資：AIインフラを巡る動向 12-05</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-05-ai-news-3.html</guid>
-      <pubDate>Sat, 05 Dec 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIが独立した評価者を制限している可能性や、TSMCによるアリゾナ工場への1,000億ドルの追加投資など、最新のAIインフラ動向を解説します。また、AIによる暗号攻撃の再発見やWebAssemblyでのDatasette動作についても紹介します。</description>
     </item>
   </channel>
 </rss>

@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [ModelとGitHubで読む：Google Cloud TPUによる次世代Olmoの学習とNYSEのトークン化進展 12-11](2026-12-11-ai-news.html)
 - [EUのデジタルユーロ導入とNVIDIAの事業課題、そしてQVACの音声認識技術革新 12-10](2026-12-10-ai-news-4.html)
 - [TheとDatasetteで読む：Qwenのローカル実行とPQCへの移行：AI時代のセキュリティとデータ活用 12-10](2026-12-10-ai-news-3.html)
 - [HashiCorpのセキュリティ侵害とIBM Researchによる自律型AIエージェント「CUGA」の動向 12-10](2026-12-10-ai-news-2.html)
