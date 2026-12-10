@@ -22,6 +22,12 @@ permalink: /blog/2026-12-11-sagyou-tejunsho-gyoumu-manual-kanri-kurage-ai-tejuns
 - [Kurage AI 手順書のデモ（架空の会社の手順書5本と、その記録を触れます）](https://proto.exbridge.jp/kplaybook/#ref=vibeblog-kplaybook)
 - [Kurage AI 手順書の販売ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=cf0922731d0f12f3#ref=vibeblog-kplaybook)
 
+Kurage AI 手順書の紹介動画（41秒）です。
+
+[![Kurage AI 手順書の紹介動画。夜のオフィスで、光のクラゲが光の玉を上から順に灯していき、5つめの玉で止まって机の女性の確認を待つ場面と、「AIも人も、手順書どおりに1行ずつ。」の見出し](https://kurage.exbridge.jp/pv/kplaybook-pv-poster.jpg)](https://kurage.exbridge.jp/kpv/kplaybook#ref=vibeblog-kplaybook)
+
+- [Kurage AI 手順書の紹介動画（41秒）](https://kurage.exbridge.jp/kpv/kplaybook#ref=vibeblog-kplaybook)
+
 ## AI が、決めたはずの手順を忘れる
 
 当社では、紹介動画を作る、記事を公開する、導入キットを出品する、といった仕事の多くを AI（Claude Code）に任せています。やり方はそのたびに口で伝え、AI のメモにも残してきました。
