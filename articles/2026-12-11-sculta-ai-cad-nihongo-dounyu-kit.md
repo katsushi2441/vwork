@@ -22,11 +22,11 @@ Sculta は、AI のために作られた 3D の形を作る道具です。2026�
 
 当社は今日、これを社内で使うための日本語導入キットを Kurage App Store に出しました。ここでは、そのとき実機で確かめたことをまとめます。
 
-この記事の内容を、Kurage が2分半で話す解説動画にしました。映っている部品は、どれも Sculta で作った見本の実物です。
+Sculta 日本語導入キットの紹介動画（38秒）です。映っている部品は、どれも Sculta で作った見本の実物です。
 
-[![Kurage の解説動画「AI CAD の Sculta を日本語で使う」。上に題名、下に Sculta で作った丸フランジ・治具プレート・歯車・電装ボックス・リブ付きの台座・日本語の銘板の3D画像](https://kurage.exbridge.jp/thumbs/547009cb36cc4d2d.jpg)](https://kurage.exbridge.jp/kuragev.php?id=547009cb36cc4d2d#ref=vibeblog-sculta-kit)
+[![Sculta 日本語導入キットの紹介動画。町工場の作業台でアルミのフランジを前に笑う技術者と、「日本語で頼むと、3D部品とSTEPに。」の見出し](https://kurage.exbridge.jp/pv/sculta-kit-pv-poster.jpg)](https://kurage.exbridge.jp/kpv/sculta-kit#ref=vibeblog-sculta-kit)
 
-- [Kurage の解説動画「AI CAD の Sculta を日本語で使う」（2分半）](https://kurage.exbridge.jp/kuragev.php?id=547009cb36cc4d2d#ref=vibeblog-sculta-kit)
+- [Sculta 日本語導入キットの紹介動画（38秒）](https://kurage.exbridge.jp/kpv/sculta-kit#ref=vibeblog-sculta-kit)
 
 ## 結論：形はすぐできる。気をつけるのは STEP の面と、日本語と、AI に渡す窓口
 
