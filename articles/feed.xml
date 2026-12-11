@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 21:55:28 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:06:42 +0000</lastBuildDate>
     <item>
       <title>AI CAD の Sculta を日本語で使う｜STEP の穴を円筒のまま残す決まり・日本語の刻印・AI に頼むときの注意を実測</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-sculta-ai-cad-nihongo-dounyu-kit.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-oss-contribute-docspell-pr-merge-build.html</guid>
       <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
       <description>書類管理OSS「Docspell」に出した日本語化のプルリクエスト（160ファイル）が、出してから98日後にマージされました。ところが同じ時間に別のプルリクエストが画面の文言を足していて、マージの直後から本家の master のビルドが落ちていました。気づいた経緯、Elm で翻訳がコードになっていると何が起きるか、直したプルリクエストの中身、OSS にコントリビュートするときにマージ後に確かめることを書きます。</description>
+    </item>
+    <item>
+      <title>GoogleのAI開発への懸念とGitLabにおけるプロンプト注入の衝撃 12-11</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-3.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Google Cloud TPUを用いた次世代Olmoモデルの開発や、GitLabによるプロンプト注入の実装に伴うセキュリティ懸念を解説します。また、AI開発のペースに対するエンジニアの退職やNVIDIAのチップ流用防止策も紹介します。</description>
     </item>
     <item>
       <title>ModelとGitHubで読む：Google Cloud TPUによる次世代Olmoの学習とNYSEのトークン化進展 12-11</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news-3.html</guid>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
       <description>AnthropicとOpenAIによる暗号技術の進歩に関する共同声明や、AIエージェントにおける長期記憶の実装課題を解説します。Datasette Agentの登場やYouTubeのAI楽曲への収益分配停止方針など、最新動向を網羅しています。</description>
-    </item>
-    <item>
-      <title>AnthropicとOpenAIが共同声明を発表：暗号技術の進歩とAI安全性の課題 12-06</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news-2.html</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-      <description>AnthropicとOpenAIが暗号技術の進歩とAI安全性の課題に関する共同声明を発表しました。また、YouTubeによるAI生成楽曲への支払い制限や、FinCENによるMEXCへの送金禁止措置延期の最新動向を解説します。</description>
     </item>
   </channel>
 </rss>
