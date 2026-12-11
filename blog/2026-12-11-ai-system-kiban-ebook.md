@@ -20,6 +20,14 @@ pickup: [AIシステム基盤・AI導入]
 
 ![電子書籍『AIシステム基盤の作り方』の表紙。書名の下に「AIシステム基盤の5つの層」が並び、右に著者の X アカウント @xb_bittensor のアイコン、下に手順書を持つクラゲと手紙を持つ貝のキャラクターがいる](assets/2026-12-11-ai-system-kiban-ebook/cover.jpg)
 
+## 1分で見る：Kurage の紹介ショート動画
+
+この本の紹介を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の紹介ショート動画「AIを入れても業務が変わらない理由」。夕方のオフィスで2台の画面に向かう人を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/cbe69632583d2c7d.jpg)](https://kurage.exbridge.jp/kuragev.php?id=cbe69632583d2c7d#ref=vibeblog-ai-system-kiban-ebook)
+
+- [Kurage の紹介ショート「AIを入れても業務が変わらない理由」（1分）](https://kurage.exbridge.jp/kuragev.php?id=cbe69632583d2c7d#ref=vibeblog-ai-system-kiban-ebook)
+
 ## どんな本か
 
 書名は『AIシステム基盤の作り方』、副題は「会社の業務をAIで自動化する ── MCP対応の業務システムとAI手順書」です。
