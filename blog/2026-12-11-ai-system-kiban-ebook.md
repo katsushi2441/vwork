@@ -28,6 +28,12 @@ pickup: [AIシステム基盤・AI導入]
 
 - [Kurage の紹介ショート「AIを入れても業務が変わらない理由」（1分）](https://kurage.exbridge.jp/kuragev.php?id=cbe69632583d2c7d#ref=vibeblog-ai-system-kiban-ebook)
 
+第9章「私のバイブコーディングは、こう変わった」も、ショートにしました。頭で設計したシステムをAIに作らせていたころから、AIに相談するようになり、いまは毎日の業務をAIと回す中で、AIが「この業務はシステムにした方がいい」と提案してくる。その変わり方を1分で話しています。
+
+[![Kurage の紹介ショート「バイブコーディングは3段階で変わった」。夕方のオフィスでホワイトボードにシステムの図を描く人を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/ff4510432021ad5a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=ff4510432021ad5a#ref=vibeblog-ai-system-kiban-ebook)
+
+- [Kurage の紹介ショート「AIが『この業務をシステムに』と提案してきた」（1分）](https://kurage.exbridge.jp/kuragev.php?id=ff4510432021ad5a#ref=vibeblog-ai-system-kiban-ebook)
+
 ## どんな本か
 
 書名は『AIシステム基盤の作り方』、副題は「会社の業務をAIで自動化する ── MCP対応の業務システムとAI手順書」です。
