@@ -34,6 +34,12 @@ pickup: [AIシステム基盤・AI導入]
 
 - [Kurage の紹介ショート「AIが『この業務をシステムに』と提案してきた」（1分）](https://kurage.exbridge.jp/kuragev.php?id=ff4510432021ad5a#ref=vibeblog-ai-system-kiban-ebook)
 
+第13章「費用と体制」もショートにしました。1か月30時間で約40の業務システムを作れた理由と、お客様の担当者の目の前でバイブコーディングをして、かかった時間だけを請求する AI-IT顧問の進め方を1分で話しています。
+
+[![Kurage の紹介ショート「システム開発の費用」。明るいオフィスでノートパソコンに向かう担当者と開発者を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/2aacbfdb32873ef9.jpg)](https://kurage.exbridge.jp/kuragev.php?id=2aacbfdb32873ef9#ref=vibeblog-ai-system-kiban-ebook)
+
+- [Kurage の紹介ショート「1時間の仕事に10時間分の請求？ システム開発の費用」（1分）](https://kurage.exbridge.jp/kuragev.php?id=2aacbfdb32873ef9#ref=vibeblog-ai-system-kiban-ebook)
+
 ## どんな本か
 
 書名は『AIシステム基盤の作り方』、副題は「会社の業務をAIで自動化する ── MCP対応の業務システムとAI手順書」です。
