@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:06:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 10:19:06 +0000</lastBuildDate>
+    <item>
+      <title>Googleエンジニアの辞任とNVIDIA、Zcashが示すAI・Web3の最前線 12-11</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-4.html</guid>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+      <description>GoogleエンジニアがAI開発のスピードと倫理を懸念し辞任したニュースや、Zcashによる量子耐性アップグレードの導入、NVIDIAのチップ流用防止策など、AI・Web3分野の最新動向を網羅的に解説します。</description>
+    </item>
     <item>
       <title>AI CAD の Sculta を日本語で使う｜STEP の穴を円筒のまま残す決まり・日本語の刻印・AI に頼むときの注意を実測</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-sculta-ai-cad-nihongo-dounyu-kit.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news.html</guid>
       <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenSSHのデフォルト鍵タイプがECDSA NISTP384に変更される最新動向や、FinCENによるMEXCへの送金禁止措置延期のニュースを解説します。BISの論文に基づくステーブルコインと米国債利回りの関係も紹介します。</description>
-    </item>
-    <item>
-      <title>Datasetteで読む：AnthropicとOpenAIが提唱する暗号技術の進歩と、AIエージェントにおける「記憶」の課題 12-06</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-06-ai-news-3.html</guid>
-      <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
-      <description>AnthropicとOpenAIによる暗号技術の進歩に関する共同声明や、AIエージェントにおける長期記憶の実装課題を解説します。Datasette Agentの登場やYouTubeのAI楽曲への収益分配停止方針など、最新動向を網羅しています。</description>
     </item>
   </channel>
 </rss>

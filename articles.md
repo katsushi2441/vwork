@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Googleエンジニアの辞任とNVIDIA、Zcashが示すAI・Web3の最前線 12-11](2026-12-11-ai-news-4.html)
 - [GoogleのAI開発への懸念とGitLabにおけるプロンプト注入の衝撃 12-11](2026-12-11-ai-news-3.html)
 - [GoogleのAI開発への懸念とNVIDIAによるチップ流出対策、DeepSeekの巨額IPO計画 12-11](2026-12-11-ai-news-2.html)
 - [OSS コントリビュートの実録｜Docspell の日本語化のプルリクエストがマージされた直後に、本家のビルドを壊して直した話](2026-12-11-oss-contribute-docspell-pr-merge-build.html)
