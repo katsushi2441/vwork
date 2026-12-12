@@ -74,3 +74,9 @@ og_stat_note: "株式会社エクスブリッジ"
 
 - [カブアンドの一斉買取とは｜12月10日までにID連携しないと払込額で買い取られる。上場できなかったときの買取保証（1.2倍は上限）との違い](https://exbridge.jp/vibeblog/2026-11-26-kabuand-issei-kaitori-kaitori-hosho.html#ref=vibeblog-kabuand-lockup)
 - [カブアンドと大和コネクト証券｜「キックバックは1円もない」は本当か。仕組みを作ってもらったことは、見返りを受けたのと同じではないかを目論見書から考える](https://exbridge.jp/vibeblog/2026-11-26-kabuand-daiwa-connect-kickback-mikaeri.html#ref=vibeblog-kabuand-lockup)
+
+## 電子書籍『AIシステム基盤の作り方』で、この話の続きを書いています
+
+カブアンドを目論見書で読んできたこれまでの記事をもとに、電子書籍『AIシステム基盤の作り方』の第2章「資本を持つ人が得をする社会 ── バブルと、成功の物語」を書きました。101万人の株主は、目論見書の数字ではなく、成功者の物語を見て株主になったのではないか。資本を持つ人が得をし、いちばん下で働く人ほど過酷な労働を強いられる社会を、AIでどう変えられるのか。本の紹介と目次は、次の記事にまとめています。
+
+- [電子書籍『AIシステム基盤の作り方』を準備しています（紹介と目次）](https://exbridge.jp/vibeblog/2026-12-11-ai-system-kiban-ebook.html#ref=vibeblog-2026-11-26-kabuand-lockup-kakuyakusho)
