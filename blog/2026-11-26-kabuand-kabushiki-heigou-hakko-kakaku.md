@@ -76,3 +76,9 @@ og_stat_note: "株式会社エクスブリッジ"
 
 - [カブアンドは赤字？決算を目論見書で読む｜第2期は13.5億円の赤字、第3期の中間期は営業黒字4.1億円に](https://exbridge.jp/vibeblog/2026-11-26-kabuand-akaji-kessan.html#ref=vibeblog-kabuand-heigou)
 - [カブアンドのロックアップとは｜「確約書に同意してください」の意味と、上場後すぐに売れない理由。期間は公表されていない](https://exbridge.jp/vibeblog/2026-11-26-kabuand-lockup-kakuyakusho.html#ref=vibeblog-kabuand-heigou)
+
+## 電子書籍『AIシステム基盤の作り方』で、この話の続きを書いています
+
+カブアンドを目論見書で読んできたこれまでの記事をもとに、電子書籍『AIシステム基盤の作り方』の第2章「資本を持つ人が得をする社会 ── バブルと、成功の物語」を書きました。101万人の株主は、目論見書の数字ではなく、成功者の物語を見て株主になったのではないか。資本を持つ人が得をし、いちばん下で働く人ほど過酷な労働を強いられる社会を、AIでどう変えられるのか。本の紹介と目次は、次の記事にまとめています。
+
+- [電子書籍『AIシステム基盤の作り方』を準備しています（紹介と目次）](https://exbridge.jp/vibeblog/2026-12-11-ai-system-kiban-ebook.html#ref=vibeblog-2026-11-26-kabuand-kabushiki-heigou-hakko-kakaku)
