@@ -40,6 +40,12 @@ pickup: [AIシステム基盤・AI導入]
 
 - [Kurage の紹介ショート「1時間の仕事に10時間分の請求？ システム開発の費用」（1分）](https://kurage.exbridge.jp/kuragev.php?id=2aacbfdb32873ef9#ref=vibeblog-ai-system-kiban-ebook)
 
+第1章「人をむしばむ働き方」もショートにしました。速く終えるほど売上が減る人月と多重下請けの仕組み、雇う側に回っても満足な給料を払えなかったこと、そして夜の病院で見た、激務が事故を生む現場。ITでは変えられなかった働き方を、AIと、AIが働ける基盤で変えたい、という本の出発点を1分で話しています。
+
+[![Kurage の紹介ショート「人をむしばむ働き方」。夜のオフィスで頭を抱える技術者を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/6d42fe90ed84d995.jpg)](https://kurage.exbridge.jp/kuragev.php?id=6d42fe90ed84d995#ref=vibeblog-ai-system-kiban-ebook)
+
+- [Kurage の紹介ショート「速く終えるほど売上が減る？ 人をむしばむ働き方」（1分）](https://kurage.exbridge.jp/kuragev.php?id=6d42fe90ed84d995#ref=vibeblog-ai-system-kiban-ebook)
+
 ## どんな本か
 
 書名は『AIシステム基盤の作り方』、副題は「会社の業務をAIで自動化する ── MCP対応の業務システムとAI手順書」です。
