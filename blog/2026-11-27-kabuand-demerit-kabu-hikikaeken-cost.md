@@ -119,6 +119,12 @@ permalink: /blog/2026-11-27-kabuand-demerit-kabu-hikikaeken-cost.html
 - [カブアンドの一斉買取と買取保証](https://exbridge.jp/vibeblog/2026-11-26-kabuand-issei-kaitori-kaitori-hosho.html)
 - [カブアンドの株式併合と発行価格の推移](https://exbridge.jp/vibeblog/2026-11-26-kabuand-kabushiki-heigou-hakko-kakaku.html)
 
+## 電子書籍『AIシステム基盤の作り方』で、この話の続きを書いています
+
+カブアンドを目論見書で読んできたこれまでの記事をもとに、電子書籍『AIシステム基盤の作り方』の第2章「資本を持つ人が得をする社会 ── バブルと、成功の物語」を書きました。101万人の株主は、目論見書の数字ではなく、成功者の物語を見て株主になったのではないか。資本を持つ人が得をし、いちばん下で働く人ほど過酷な労働を強いられる社会を、AIでどう変えられるのか。本の紹介と目次は、次の記事にまとめています。
+
+- [電子書籍『AIシステム基盤の作り方』を準備しています（紹介と目次）](https://exbridge.jp/vibeblog/2026-12-11-ai-system-kiban-ebook.html#ref=vibeblog-2026-11-27-kabuand-demerit-kabu-hikikaeken-cost)
+
 ## よくある質問
 
 ### カブアンドの株引換券に、失効益はありますか？
