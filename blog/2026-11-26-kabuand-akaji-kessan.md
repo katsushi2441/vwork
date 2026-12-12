@@ -81,3 +81,9 @@ og_stat_note: "株式会社エクスブリッジ"
 
 - [カブアンドの株価と上場｜株引換券の原資は料金の上乗せ。会員の名簿と取り次ぎの手数料に、株価を支える価値はあるか](https://exbridge.jp/vibeblog/2026-11-02-kabuand-kabuka-jojo-shikumi.html#ref=vibeblog-kabuand-kessan)
 - [カブアンドの一斉買取とは｜12月10日までにID連携しないと払込額で買い取られる。上場できなかったときの買取保証（1.2倍は上限）との違い](https://exbridge.jp/vibeblog/2026-11-26-kabuand-issei-kaitori-kaitori-hosho.html#ref=vibeblog-kabuand-kessan)
+
+## 電子書籍『AIシステム基盤の作り方』で、この話の続きを書いています
+
+カブアンドを目論見書で読んできたこれまでの記事をもとに、電子書籍『AIシステム基盤の作り方』の第2章「資本を持つ人が得をする社会 ── バブルと、成功の物語」を書きました。101万人の株主は、目論見書の数字ではなく、成功者の物語を見て株主になったのではないか。資本を持つ人が得をし、いちばん下で働く人ほど過酷な労働を強いられる社会を、AIでどう変えられるのか。本の紹介と目次は、次の記事にまとめています。
+
+- [電子書籍『AIシステム基盤の作り方』を準備しています（紹介と目次）](https://exbridge.jp/vibeblog/2026-12-11-ai-system-kiban-ebook.html#ref=vibeblog-2026-11-26-kabuand-akaji-kessan)
