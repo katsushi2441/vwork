@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Cosmopolitan v5.0のリリースとAI国家管理におけるセキュリティ課題 12-12](2026-12-12-ai-news-4.html)
 - [DatasetteのGraphQL対応と、国家によるAI管理の課題 12-12](2026-12-12-ai-news-3.html)
 - [GPT-6.3 Astraの登場とAIの国家管理における課題：セキュリティからインフラまで 12-12](2026-12-12-ai-news-2.html)
 - [HuggingFaceのデータ基盤強化とオンチェーン・パーペチュアル市場の拡大予測 12-12](2026-12-12-ai-news.html)

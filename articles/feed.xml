@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 04:05:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:17:57 +0000</lastBuildDate>
     <item>
       <title>DatasetteのGraphQL対応と、国家によるAI管理の課題 12-12</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news-3.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news.html</guid>
       <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
       <description>HuggingFaceによるペタバイト規模のデータ移行技術やモデル学習を加速させる「群れ」の手法を紹介します。また、2027年までのオンチェーン・パーペチュアル市場の拡大予測やOpenFaceの登場など最新動向を解説します。</description>
+    </item>
+    <item>
+      <title>Cosmopolitan v5.0のリリースとAI国家管理におけるセキュリティ課題 12-12</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news-4.html</guid>
+      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Cosmopolitan v5.0のリリースによりバイナリ実行機能が導入されデプロイメントが簡素化されました。また、米国当局によるAI技術のソフトな国有化と、セキュリティクリアランスにおける個人的要因の課題についても解説します。</description>
     </item>
     <item>
       <title>GPT-6.3 Astraの登場とAIの国家管理における課題：セキュリティからインフラまで 12-12</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news-2.html</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
       <description>TencentがLLMと形式証明システムLeanを統合し、数学研究を支援する信頼できるアシスタントを開発しました。またDatasette Appsの新機能やAIによる暗号技術への脅威、Vibe-coding企業の動向など最新技術ニュースを解説します。</description>
-    </item>
-    <item>
-      <title>OpenAIとAnthropicが警告する暗号技術の脆弱性と、ローカルLLMの実用性の到達点 12-07</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-07-ai-news.html</guid>
-      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIとAnthropicが共同で発表したインターネット暗号技術の脆弱性と耐量子計算機暗号への移行の必要性を解説します。また、ローカルLLMの実用性が到達点に達しているかという議論についても詳しく紹介します。</description>
     </item>
   </channel>
 </rss>
