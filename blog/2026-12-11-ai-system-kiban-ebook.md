@@ -34,7 +34,7 @@ pickup: [AIシステム基盤・AI導入]
 
 - [Kurage の紹介ショート「AIが『この業務をシステムに』と提案してきた」（1分）](https://kurage.exbridge.jp/kuragev.php?id=ff4510432021ad5a#ref=vibeblog-ai-system-kiban-ebook)
 
-第13章「費用と体制」もショートにしました。1か月30時間で約40の業務システムを作れた理由と、お客様の担当者の目の前でバイブコーディングをして、かかった時間だけを請求する AI-IT顧問の進め方を1分で話しています。
+第13章「費用と体制」もショートにしました。1か月30時間ずつ、4か月で約40の業務システムを作れた理由と、お客様の担当者の目の前でバイブコーディングをして、かかった時間だけを請求する AI-IT顧問の進め方を1分で話しています。
 
 [![Kurage の紹介ショート「システム開発の費用」。明るいオフィスでノートパソコンに向かう担当者と開発者を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/2aacbfdb32873ef9.jpg)](https://kurage.exbridge.jp/kuragev.php?id=2aacbfdb32873ef9#ref=vibeblog-ai-system-kiban-ebook)
 
@@ -82,11 +82,13 @@ Copilot や Claude Code を入れても、会社の業務そのものはなか�
 - 第11章　進め方 ── 1つの業務から始めて、毎月増やす（最初の90日の進め方・点検表）
 - 第12章　AIに任せても安全な設計
 - 第13章　費用と体制
+- 終章　閉じずに渡す ── 私がこの本を書いた理由
 - おわりに
 - 付録A　決まりのファイルの見本
 - 付録B　AIの入口（MCP）の作り方
 - 付録C　手順書の見本集
 - 付録D　失敗と決まり集
+- 著者について
 
 例に出すのは、当社が開発して自社の業務で使っているシステムです。財務会計と給与の Kurage Vibe ERP、グループウェアの Kurage Vibe Groupware、ECサイトの Kurage Vibe-Cart、Webメーラーの Kurage AI Mail などで、どれも MCP の入口を持っています。
 
