@@ -100,6 +100,10 @@ pickup: [AIシステム基盤・AI導入]
 
 - [電子書籍『AIシステム基盤の作り方』を準備しています（紹介と目次）](https://exbridge.jp/vibeblog/2026-12-11-ai-system-kiban-ebook.html#ref=vibeblog-shihonshugi-mondai-kabuand)
 
+いまは下書きの版を、招待した方に読んでいただきながら書き進めています。第2章の最後には、カブアンドに期待を寄せた101万人の方に、株券ではなく、自分の手に残る仕組みとして私が渡したいものを書きました。カブアンドの記事を読んで、この話の続きに興味を持っていただいた方は、次のページから招待をお申し込みください。お名前とメールアドレスを入れると、お一人ずつの読むリンクをメールでお送りします。
+
+- [『AIシステム基盤の作り方』下書きを読む（招待の申し込み・X-Direct Kurage Mind）](https://www.exdirect.net/mind/invite/ai-kiban#ref=vibeblog-shihonshugi-mondai-kabuand)
+
 カブアンドの数字は、次の記事で目論見書から整理しています。
 
 - [国民総株主とは？みんなが株主になれば、みんなが豊かになるのか｜資本の希少価値と、カブアンドの「資本の分散」を数字で考える](https://exbridge.jp/vibeblog/2026-12-07-kokumin-sokabunushi-shihon-no-bunsan.html#ref=vibeblog-shihonshugi-mondai-kabuand)

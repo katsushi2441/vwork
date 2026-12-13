@@ -92,6 +92,10 @@ permalink: /blog/2026-11-28-kabuand-jojo-itsu-koza-kigen.html
 
 - [電子書籍『AIシステム基盤の作り方』を準備しています（紹介と目次）](https://exbridge.jp/vibeblog/2026-12-11-ai-system-kiban-ebook.html#ref=vibeblog-2026-11-28-kabuand-jojo-itsu-koza-kigen)
 
+いまは下書きの版を、招待した方に読んでいただきながら書き進めています。第2章の最後には、カブアンドに期待を寄せた101万人の方に、株券ではなく、自分の手に残る仕組みとして私が渡したいものを書きました。カブアンドの記事を読んで、この話の続きに興味を持っていただいた方は、次のページから招待をお申し込みください。お名前とメールアドレスを入れると、お一人ずつの読むリンクをメールでお送りします。
+
+- [『AIシステム基盤の作り方』下書きを読む（招待の申し込み・X-Direct Kurage Mind）](https://www.exdirect.net/mind/invite/ai-kiban#ref=vibeblog-2026-11-28-kabuand-jojo-itsu-koza-kigen)
+
 ## よくある質問
 
 ### カブアンドの上場はいつですか？
