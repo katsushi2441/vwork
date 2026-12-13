@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 10:17:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 15:36:25 +0000</lastBuildDate>
+    <item>
+      <title>ResearchersとTetrisで読む：テトリスがサイバー攻撃を防ぐ？最新のAIセキュリティ研究と技術への展望 12-14</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news.html</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+      <description>テトリスのようなビデオゲームがAIによるサイバー攻撃を阻害する可能性について解説します。最新の研究に基づき、ゲーム理論や機械学習を用いた新しいセキュリティ防御策の展望や、Hacker NewsでのAI技術に関する議論を紹介します。</description>
+    </item>
     <item>
       <title>abc予想の論文公開とOpenAI・AnthropicによるAI安全性の規制動向 12-13</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news.html</guid>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
       <description>TeamViewerでCVSS 10.0の深刻なRCE脆弱性が発見されたため即時更新が必要です。またCohereが音声認識モデルのnano版を公開したほか、LoRa技術を用いたセンサー構築やCoinbaseの欧州拠点統合のニュースを解説します。</description>
-    </item>
-    <item>
-      <title>Nvidiaと中国規制当局の裏取引、DeepSeekの躍進に影を落とすか 12-08</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news-2.html</guid>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Nvidiaと中国規制当局の秘密合意がDeepSeekのLLM開発に影響を与えた可能性を報じます。またHugging Faceの新機能やCohereの音声モデルTransap 2、Sunoのラベル新設など最新AI動向を解説します。</description>
     </item>
   </channel>
 </rss>

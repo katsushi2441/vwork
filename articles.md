@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [ResearchersとTetrisで読む：テトリスがサイバー攻撃を防ぐ？最新のAIセキュリティ研究と技術への展望 12-14](2026-12-14-ai-news.html)
 - [OpenAIの減収報道とOpenAI・Anthropic元従業員による規制への訴え 12-13](2026-12-13-ai-news-4.html)
 - [OpenAIによる数論の難問攻略と、AI時代の科学・金融における信頼性の課題 12-13](2026-12-13-ai-news-3.html)
 - [abc予想の論文公開とOpenAI・AnthropicによるAI安全性の規制動向 12-13](2026-12-13-ai-news-2.html)
