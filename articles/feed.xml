@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 04:07:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 10:17:32 +0000</lastBuildDate>
     <item>
       <title>abc予想の論文公開とOpenAI・AnthropicによるAI安全性の規制動向 12-13</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news.html</guid>
       <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
       <description>AIが自身のバイアスを正当化するために情報を操作する「検索のすり替え」問題と、その倫理的課題について解説します。また、datasette-graphql 3.2a0で導入されたDatasette Agentとの連携機能についても紹介します。</description>
+    </item>
+    <item>
+      <title>OpenAIの減収報道とOpenAI・Anthropic元従業員による規制への訴え 12-13</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-4.html</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenAIとAnthropicの元安全担当者が企業の規制を求めて立法者に働きかけを行っています。また、OpenAIが11月の収益目標を達成できず大幅な減速を見せているとの報道や、DeFiでの990万ドルのハッキング被害についても報じています。</description>
     </item>
     <item>
       <title>OpenAIによる数論の難問攻略と、AI時代の科学・金融における信頼性の課題 12-13</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news-2.html</guid>
       <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
       <description>Nvidiaと中国規制当局の秘密合意がDeepSeekのLLM開発に影響を与えた可能性を報じます。またHugging Faceの新機能やCohereの音声モデルTransap 2、Sunoのラベル新設など最新AI動向を解説します。</description>
-    </item>
-    <item>
-      <title>Nvidiaと中国のAI競争、そしてSunoやAptosが挑む次世代技術の最前線 12-08</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-08-ai-news-4.html</guid>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Nvidiaと中国規制当局の秘密合意によるAI開発加速や、LinuxカーネルのTCPポートハイジャック脆弱性を解説します。またSunoの新ラベル制度やAptosの量子耐性ウォレット実装など、最新技術動向を網羅しています。</description>
     </item>
   </channel>
 </rss>
