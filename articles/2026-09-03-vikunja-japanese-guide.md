@@ -44,7 +44,7 @@ services:
   vikunja:
     image: vikunja/vikunja
     environment:
-      VIKUNJA_SERVICE_PUBLICURL: http://192.168.0.3:18365/
+      VIKUNJA_SERVICE_PUBLICURL: https://tasks.example.co.jp/
       VIKUNJA_SERVICE_JWTSECRET: change-me-to-a-random-secret
       VIKUNJA_SERVICE_ENABLEREGISTRATION: "true"
     user: "0:0"
