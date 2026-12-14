@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:51:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:03:43 +0000</lastBuildDate>
+    <item>
+      <title>GPT-6.3 Astraの動画生成能力と、AI・仮想通貨が揺るがす金融の最前線 12-14</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-3.html</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+      <description>GPT-6.3 Astraによる高度な動画生成や3Dモデリングの実力と、仮想通貨規制に関するKalshiの訴訟動向を解説します。また、AIが引き起こす銀行危機への懸念やビットコインのセキュリティ問題など、金融の最前線の動きを網羅しています。</description>
+    </item>
     <item>
       <title>DatasetteとSafetyで読む：Claudeのユーザーが求めるAI安全性と、加速するAI生成コンテンツの氾濫 12-14</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-skills-kurage-ai-mail.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <description>Claude Code の skills（Agent Skills）を、製品に同梱して使っている実例の記録です。AI駆動メール「Kurage AI Mail」に入れている SKILL.md の中身と、その skill が呼ぶ MCP の窓口、送る前に人が全文を見たことをコードの側で確かめる「確認の合言葉」の実装を、コード付きで書きました。</description>
-    </item>
-    <item>
-      <title>Cryptoで読む：MicrosoftとAnthropicの警告から見るAIによる暗号解読のリスクと規制動向 12-09</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-ai-news-2.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>MicrosoftとAnthropicがAIによる暗号解読のリスクについて警告を発しました。量子コンピュータより早く現在の暗号標準を破る可能性や、Claudeの利用規約更新など、最新のセキュリティ動向と規制の現状を解説します。</description>
     </item>
   </channel>
 </rss>
