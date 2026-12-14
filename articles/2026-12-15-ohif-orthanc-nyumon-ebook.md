@@ -7,7 +7,7 @@ description: "ブラウザで動く DICOM ビューア OHIF Viewer と画像サ�
 seo_title: "OHIF Viewer 入門｜DICOM ビューアを院内サーバーに日本語で"
 head_keyword: "ohif viewer 入門"
 og_stat: "OHIF Viewer＋Orthanc 入門"
-og_stat_label: "665語を日本語に・CTとMRIで確認"
+og_stat_label: "665語の訳・CTとMRIで確認"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 published: true
 ---
