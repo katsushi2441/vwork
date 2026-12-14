@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Perplexityの350億ドル評価とNvidiaの参画、そしてGoogle Gemini Agentの展開 12-15](2026-12-15-ai-news-2.html)
 - [DeepSeekの高速モデル登場とGitHub Sponsorsの支払い遅延問題 12-15](2026-12-15-ai-news.html)
 - [Canonicalで読む：GPT-6.3 Astraの動画生成能力とAIチップを巡る巨額債務の動向 12-14](2026-12-14-ai-news-4.html)
 - [GPT-6.3 Astraの動画生成能力と、AI・仮想通貨が揺るがす金融の最前線 12-14](2026-12-14-ai-news-3.html)
