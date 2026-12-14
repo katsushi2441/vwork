@@ -19,6 +19,14 @@ pickup: [AIシステム基盤・AI導入]
 
 ![Kurage Mind-Store のデモの本のページ。見本の本『Kurage Mind-Store の使い方』の表紙と、書名・副題、「下書き 0.2版」の印、紹介文が並んでいる](assets/2026-12-14-kurage-mind-store/book.jpg)
 
+## 1分で見る：驚きのショート動画
+
+Kurage Mind-Store のしくみを、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の驚きのショート動画「書き上げる前から売れる電子書籍」。暗い劇場で、客席から流れる光が書きかけの本に注ぐ背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/b0b5bb37956ebc9a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=b0b5bb37956ebc9a#ref=vibeblog-kurage-mind-store)
+
+- [Kurage の驚きのショート「書き上げる前から売れる電子書籍」（1分）](https://kurage.exbridge.jp/kuragev.php?id=b0b5bb37956ebc9a#ref=vibeblog-kurage-mind-store)
+
 ## 作品ができていく途中は、それだけで読みたい人がいる
 
 本は、書き上げてから売るのが当たり前です。読者は完成するまで待つしかなく、作者は書いているあいだ、反応も収入もないまま進めることになります。
