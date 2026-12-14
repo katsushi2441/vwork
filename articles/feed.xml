@@ -6,7 +6,140 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 21:51:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:00:49 +0000</lastBuildDate>
+    <item>
+      <title>Docspell 入門｜スキャン書類とメール添付を自動で取り込む書類管理を、日本語の画面で自社サーバーに</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docspell-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docspell-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>書類管理のオープンソース「Docspell」を自社のサーバーに Docker で立て、日本語の画面で社員に使ってもらうまでを解説した電子書籍『Docspell 入門』の紹介です。当社が訳して本家に取り込まれた日本語の画面を v0.43.0 に当てる方法、日本語の書類が検索に出ない原因、バックアップの戻し方まで確かめて書いています。</description>
+    </item>
+    <item>
+      <title>TheyWorkForYou 入門｜国会会議録を日本語で全文検索できるサイトを自前で立てる本（取り込み・郵便番号から議員・参議院の賛否）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-theyworkforyou-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-theyworkforyou-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>英国 mySociety のオープンソース TheyWorkForYou を日本の国会会議録で動かし、議員の発言を日本語で全文検索できるサイトを自前で立てるまでを書いた電子書籍『TheyWorkForYou 入門』の紹介です。2026年6月の25会議・1,397発言を取り込み、素のままでは日本語が1件も引けない原因を5つの修正で直した記録、郵便番号から選挙区を引く画面、参議院の賛否の取り込みを、確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>BillionMail 入門｜メルマガ配信を自社の VPS で始める（SPF・DKIM・DMARC・OP25B まで日本語で解説した電子書籍）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-billionmail-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-billionmail-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>オープンソースのメール配信システム BillionMail を自社の VPS に立て、自社のドメインからメルマガを送れるようにするまでを解説した電子書籍『BillionMail 入門』の紹介です。v4.9.0 を実際に入れて確かめたことと、SPF・DKIM・DMARC、逆引き、25番ポート、IP ウォームアップという届けるための実務を、確かめた範囲と確かめていない範囲を分けて書いています。</description>
+    </item>
+    <item>
+      <title>Sculta 入門｜AI に日本語で頼んで部品の3D CADデータを作る本（導入・使い方・STEP書き出し）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-sculta-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-sculta-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>部品の形を文章で書いて3Dにするオープンソースの AI CAD「Sculta」を、Claude Code に日本語で頼んで使い、社内の CAD で開ける STEP にするまでを書いた電子書籍『Sculta 入門』の紹介です。面取りを穴のあとにすると STEP が平面1,264枚に崩れる実測、日本語の刻印の入れ方、AI が書ける場所を作業フォルダに閉じる設定を、v0.4.6 で確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>DocuSeal 入門｜電子契約を自社サーバーで。日本語の管理画面と「﨑」が消える PDF の直し方まで確かめた本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docuseal-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docuseal-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>電子契約のオープンソース「DocuSeal」を自社のサーバーに Docker で立て、日本語の管理画面で契約書を送り、相手に入力と手書きの署名をしてもらうまでを解説した電子書籍『DocuSeal 入門』の紹介です。v3.3.5 で管理画面の日本語が10%しかないこと、完成 PDF で人名の「﨑」が空白になることを確かめ、直し方を書いています。</description>
+    </item>
+    <item>
+      <title>Apache Guacamole 入門｜VPN を配らずにブラウザから社内の PC・サーバーへ SSH・RDP・VNC でつなぐ本（日本語・2段階認証・総当たり対策）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-guacamole-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-guacamole-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>ブラウザだけで社内の PC・サーバーに SSH・RDP・VNC でつなぐオープンソース Apache Guacamole を、自社のサーバーに Docker で立てて社員に使ってもらうまでを書いた電子書籍『Apache Guacamole 入門』の紹介です。画面の日本語は本体の64.1%、SSH はフォントを指定しないと日本語が崩れること、中継の IP を書かないと偽の X-Forwarded-For で総当たり対策をすり抜けられることを、1.6.0 で実際に確かめて書いています。</description>
+    </item>
+    <item>
+      <title>LibreDesk 入門｜メールとチャットの問い合わせを1つの受信トレイで受けるヘルプデスクを自社の VPS に日本語で立てる本（導入・日本語化・使い方）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-libredesk-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-libredesk-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>メールとサイトのチャットを1つの受信トレイにまとめるオープンソースのヘルプデスク LibreDesk を、自社の VPS に日本語で立てて使い始めるまでを書いた電子書籍『LibreDesk 入門』の紹介です。公式のイメージでは日本語にならない理由、本家の訳で画面に記号が出ていた25か所の直し方、http の IP で開くとログインが残らない落とし穴を、当社が実際にビルドして確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>EspoCRM 入門｜顧客管理とテレアポの通話記録を、共有レンタルサーバーに日本語で立てる本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-espocrm-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-espocrm-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>オープンソースの顧客管理システム「EspoCRM」を、共有レンタルサーバーに日本語で立てて、テレアポの通話記録と商談の管理に使い始めるまでを解説した電子書籍『EspoCRM 入門』の紹介です。EspoCRM 10.0.6 で、同梱の .htaccess が 500 エラーになる原因3つ、FTP だけの環境の壁、Lead が「鉛」と訳される誤訳の直し方を確かめて書いています。</description>
+    </item>
+    <item>
+      <title>listmonk 入門｜メルマガ・お知らせ配信を自社サーバーで日本語で（導入・特定電子メール法の表示・配信停止）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-listmonk-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-listmonk-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>メール配信のオープンソース listmonk を自社のサーバーに Docker で立て、日本語の画面でお知らせやメルマガを配信し、配信停止を自動で受け付けるまでを書いた電子書籍『listmonk 入門』の紹介です。v6.2.0 で、日本語訳713項目のうち411項目を直したこと、Excel の普通の CSV が1件も入らない件、テキスト形式で HTML の枠が生で見える件、復元まで試したバックアップを、当社が確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>CodeAlmanac 入門｜Claude Code に社内の判断と経緯を覚えさせる wiki を Linux で動かす本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-codealmanac-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-codealmanac-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Claude Code に「コードには書けない社内の判断と文脈」を覚えさせるオープンソース CodeAlmanac を、Linux に入れてチームで使い続けるまでを書いた電子書籍の紹介です。当社が本家に送った systemd 対応（PR #73）の入れ方、日本語 wiki の書式と雛形5点、Sync が何も収穫しないときの調べ方を載せています。</description>
+    </item>
+    <item>
+      <title>Excalidraw 入門｜手書き風ホワイトボードを自社サーバーに立て、共同編集と共有リンクを社外に出さずに使う本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-excalidraw-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-excalidraw-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>手書き風のホワイトボード「Excalidraw」を自社のサーバーに Docker で立て、会議や設計の図を社外のクラウドに出さずに、共同編集と共有リンクを社内で使えるようにするまでを解説した電子書籍『Excalidraw 入門』の紹介です。通信193件のうち社外へ届くものを0件にし、日本語の訳を598項目すべてにした手順を確かめて書いています。</description>
+    </item>
+    <item>
+      <title>Planka 入門｜Trello の代わりのカンバンを自社サーバーで日本語で使う本（導入・白画面の直し方・ライセンス）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-planka-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-planka-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>カンバンのオープンソース Planka を自社のサーバーに Docker で立て、日本語の画面で社員に使ってもらうまでを書いた電子書籍『Planka 入門』の紹介です。BASE_URL の食い違いで画面が真っ白になる落とし穴、翻訳率約88%（483項目中427）、Trello からの取り込みで入るもの・入らないもの、バックアップを別の環境に戻して確かめた手順を、当社が実際に確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>FixMyStreet 入門｜道路の穴・不法投棄を住民が地図で通報する仕組みを、日本語と日本の市区町村の境界で立てる本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-fixmystreet-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-fixmystreet-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>道路の穴や不法投棄、切れた街灯を住民が地図と写真で通報するオープンソース「FixMyStreet」を、Docker で立て、日本語の画面と日本の市区町村・区の境界で受け付けられるようにするまでを解説した電子書籍『FixMyStreet 入門』の紹介です。画面の文言1,456件のうち1,409件を訳し、名古屋市の地図で通報フォームが動くところまで確かめて書いています。</description>
+    </item>
+    <item>
+      <title>Vaultwarden 入門｜社内のパスワード管理を自社サーバーで（部署ごとの共有・退職時の手順・2段階認証の必須化）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-vaultwarden-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-vaultwarden-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Bitwarden 互換のパスワード管理 Vaultwarden を自社のサーバーに Docker で立て、社員のパスワードと部署で共有しているアカウントを部署ごとに分けて管理するまでを書いた電子書籍『Vaultwarden 入門』の紹介です。閲覧のみでもパスワードは取り出せること、2段階認証の必須化で未設定の社員がその場で外れること、Shift_JIS の CSV が黙って文字化けすることを、架空の会社のデータで確かめて書いています。</description>
+    </item>
+    <item>
+      <title>OHIF Viewer＋Orthanc 入門｜DICOM ビューアを院内サーバーに立て、日本語の画面で CT・MRI を開く本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ohif-orthanc-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ohif-orthanc-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>ブラウザで動く DICOM ビューア OHIF Viewer と画像サーバー Orthanc を、院内のサーバー1台に Docker Compose で立てる電子書籍『OHIF Viewer＋Orthanc 入門』の紹介です。v3.13.15 で本家の日本語が665語中63語だったこと、日本語にした仕組み、公開データの CT・MRI で3断面と長さの計測を確かめたこと、バックアップを空の Orthanc に戻して385枚が戻ったことを、当社が確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>paperless-ngx 入門｜日本語の請求書・契約書を自社サーバーで検索できる形に貯める本（導入・日本語OCR・自動分類）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-paperless-ngx-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-paperless-ngx-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>文書管理のオープンソース paperless-ngx を自社のサーバーに Docker で立て、日本語の請求書・契約書を検索できる形で貯めるまでを書いた電子書籍『paperless-ngx 入門』の紹介です。日本語の OCR に要る3つの設定、jpn+eng で見出しの「請求書」が「Ake」に化ける件、ページ分割6で罫線のある請求書の正答率が91.7%から60.0%に落ちる件、自動分類を正規表現で当てる書き方を、当社が実機で測った範囲で書いています。</description>
+    </item>
+    <item>
+      <title>AnythingLLM 入門｜社内文書に日本語で答えるAIを、自社サーバーとローカルLLM（Ollama）で持つための本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-anythingllm-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-anythingllm-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>社内の規程やマニュアルに日本語で出典付きで答えるAIを、オープンソースの AnythingLLM と社内の Ollama で持つまでを書いた電子書籍『AnythingLLM 入門』の紹介です。1.20.0 を gemma4 につなぎ、架空の会社の文書9件と35問で、埋め込み・区切り方・作り話・権限・バックアップを確かめて書きました。</description>
+    </item>
+    <item>
+      <title>Baserow 入門｜Excel の台帳を社内の Web データベースに移す（日本語化・Excel 取り込み・運用の本）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-baserow-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-baserow-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Excel の顧客・案件・備品の台帳を、オープンソースの Baserow で社内の Web データベースに移すまでを書いた電子書籍『Baserow 入門』の紹介です。2.4.1 を立てて、画面の98.4%を日本語にした手順と、Excel の取り込みで値が黙って空になる問題、バックアップを別の場所に46秒で戻した実測をまとめています。</description>
+    </item>
+    <item>
+      <title>Budibase 入門｜申請・承認の社内アプリを自社サーバーで作る本（日本語の画面・Excel の取り込み・落ち続けない設定）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-budibase-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-budibase-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>ローコードのオープンソース Budibase を自社のサーバーに Docker で立て、社員が日本語の画面で申請し、承認者が承認・差戻しするところまでを書いた電子書籍『Budibase 入門』の紹介です。v3.50.0 で本体が18秒ごとに落ち続ける設定の穴、11人目のログインで全員が締め出される件、Excel の取り込みで「3,000,000」が「3」になる件と直し方を、実際に確かめた範囲で書いています。</description>
+    </item>
     <item>
       <title>Perplexityの350億ドル評価とNvidiaの参画、そしてGoogle Gemini Agentの展開 12-15</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-2.html</link>
@@ -15,11 +148,123 @@
       <description>PerplexityがNvidiaからの出資を含む350億ドルの企業価値評価で資金調達に成功しました。また、GoogleのGemini Agentの地域展開やOpenAIの新インターフェースSkydiveの発表など、最新のAI動向を解説します。</description>
     </item>
     <item>
+      <title>Vikunja 入門｜Todoist・Trello の代わりのタスク管理を自社サーバーで日本語で使う本（導入・設計・バックアップ）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-vikunja-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-vikunja-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>タスク管理のオープンソース Vikunja を自社のサーバーに Docker で立て、日本語の画面で社員に使ってもらうまでを書いた電子書籍『Vikunja 入門』の紹介です。v2.6.0 で日本語の翻訳を数えて残る英語の消し方を2つに分けたこと、部署と案件の2階層の設計、Todoist・Trello からの移行の落とし穴、公式イメージで動くバックアップのスクリプトを、確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>OpenVPM 日本語版 入門｜動物病院の電子カルテを自院のサーバーで動かす本（紙カルテの移行・バックアップ・AI と導入）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-openvpm-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-openvpm-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>動物病院向けのオープンソースの電子カルテ OpenVPM を当社が日本語にした「OpenVPM 日本語版」を、自院のサーバーに Docker で立て、紙カルテを CSV で取り込み、毎日のバックアップを回すまでを書いた電子書籍の紹介です。本番用の構成で取り込みとバックアップの復元を確かめた記録をもとにしています。</description>
+    </item>
+    <item>
+      <title>広聴AI 入門｜アンケートやパブコメの意見をAPIキーなし・完全ローカルでAI分析する本（導入・gemma4:e4b・落とし穴11個）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-kouchou-ai-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-kouchou-ai-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>アンケートの自由記述やパブリックコメントを AI でグループ分けして地図とレポートにするオープンソース「広聴AI」を、OpenAI の API キーなしで自社の機械の中だけで動かすまでを書いた電子書籍『広聴AI 入門』の紹介です。GPU なしの4コアで400件が約104分、思考を止めないとレポートが作れない理由、踏んだ11の落とし穴と直し方を、当社が測った範囲で書いています。</description>
+    </item>
+    <item>
+      <title>Decap CMS 入門｜GitHub Pages のサイトに日本語の管理画面を付け、担当者が自分でお知らせを更新する本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-decap-cms-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-decap-cms-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>オープンソースの Decap CMS で、静的なホームページに日本語の管理画面を付け、GitHub ログインの中継を PHP 1枚で置くまでを解説した電子書籍『Decap CMS 入門』の紹介です。当社の xb4g.com で踏んだログインの不具合2つと直し方、確かめていないことの線引きまで書いています。</description>
+    </item>
+    <item>
+      <title>NocoDB 入門｜Excel の顧客・案件・備品台帳を社内の Web データベースに移す本（日本語化・Excel 取り込み・バックアップ）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-nocodb-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-nocodb-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>NocoDB 2026.10.1 を Docker で立て、Excel の顧客・案件・備品台帳を社員がブラウザで同時に使える台帳に移すまでを書いた電子書籍の紹介です。画面の日本語を数えて80.1%から97.8%にし、Excel の日付が数字になる・行が黙って落ちる取り込みの落とし穴と直し方、復元までを実測して書きました。</description>
+    </item>
+    <item>
+      <title>FreeScout 入門｜info@・support@ の問い合わせメールをチームで管理するヘルプデスクを共有レンタルサーバーに日本語で立てる本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-freescout-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-freescout-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>問い合わせメールをチームで扱うオープンソースのヘルプデスク FreeScout を、共有レンタルサーバーに日本語で立てて使い始めるまでを書いた電子書籍『FreeScout 入門』の紹介です。FreeScout 1.8.236 を実際に入れ、実在のメールボックスから受信して会話になるまで確かめた記録から、公式の手順書に無い落とし穴10個と直し方を書いています。</description>
+    </item>
+    <item>
       <title>DeepSeekの高速モデル登場とGitHub Sponsorsの支払い遅延問題 12-15</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>DeepSeekが高速・低コストな新モデル「DeepSeek-v4.1-Flash-1214」を公開しました。また、GitHub Sponsorsの支払い遅延問題やGoogle Antigravity CLIのログ異常など、最新の技術動向を解説します。</description>
+    </item>
+    <item>
+      <title>Zammad 入門｜問い合わせ窓口を自社サーバーで回すヘルプデスクの本（導入・日本語化・自動返信・SLA と祝日）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-zammad-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-zammad-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>問い合わせ管理（ヘルプデスク）のオープンソース Zammad を自社のサーバーに Docker で立て、日本語の画面で部署ごとに問い合わせを受け、受付番号つきで自動返信し、返事の遅れを営業時間で見るまでを書いた電子書籍『Zammad 入門』の紹介です。同梱の日本語訳が19.4%でログイン画面が英語になる原因、祝日に行事が混ざる落とし穴、Elasticsearch なしの検索の実測を、7.2.2 で確かめて書いています。</description>
+    </item>
+    <item>
+      <title>OCRmyPDF 入門｜スキャンした請求書・契約書・FAX・縦書きを、日本語で検索できる PDF にする本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ocrmypdf-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ocrmypdf-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>オープンソースの OCRmyPDF で、スキャンした請求書・契約書・FAX・縦書きの書類を日本語で検索できる PDF にし、フォルダに入れるだけで回すまでを書いた電子書籍の紹介です。自作の日本語見本6種を docker 版と pip 版で96条件測り、psm 6 で表が消える件などの落とし穴と避け方をまとめました。</description>
+    </item>
+    <item>
+      <title>Krayin CRM 入門｜商談をかんばんで動かす顧客管理を共有レンタルサーバーに日本語で立てる本（404・500・真っ白の直し方）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-krayin-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-krayin-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>MIT ライセンスのオープンソースの顧客管理 Krayin CRM を、共有レンタルサーバーのサブディレクトリに日本語で立て、商談をかんばんのカードで動かすまでを書いた電子書籍『Krayin CRM 入門』の紹介です。全部のページが 404 になる原因、500 と真っ白な画面の直し方、言語と通貨の設定の場所、権限を絞った利用者の作り方を、PHP 8.3.33・MySQL 8.4.8 で実際に構築して確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>Penpot 入門｜デザインの共有を自社サーバーで。日本語の書体・取引先の招待・社外に出さない設定まで確かめた電子書籍</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-penpot-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-penpot-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Figma の代わりになるオープンソースのデザインシステム Penpot を、自社のサーバーに Docker で立てて取引先と共有するまでを書いた電子書籍『Penpot 入門』の紹介です。2.19.5 を実際に立て、書き出しで日本語が豆腐になる原因と直し方、社外に出ていく通信の止め方、閲覧者の権限、バックアップと復元を確かめて書きました。</description>
+    </item>
+    <item>
+      <title>RustDesk 入門｜リモートデスクトップの中継サーバーを自社に立てる本（鍵の強制・社内配布・取引先への一時接続）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-rustdesk-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-rustdesk-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>TeamViewer や AnyDesk の代わりに、RustDesk の中継サーバー（hbbs/hbbr）を自社のサーバーに Docker で立て、社員と取引先のPCを自社経由でつなぐまでを書いた電子書籍『RustDesk 入門』の紹介です。hbbr は -k _ を付けないと鍵を確かめないこと、操作される側の鍵だけが違うと中継のときだけ止まること、同じ鍵での復元を、2台を実際につないで確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>Leantime 入門｜Excel の工程表をやめて案件管理を自社サーバーで日本語で回す本（マイルストーン・タイムシート・CSV 移行）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-leantime-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-leantime-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>プロジェクト管理のオープンソース Leantime を自社のサーバーに Docker で立て、10〜30人の会社の案件管理を日本語の画面で回すまでを書いた電子書籍『Leantime 入門』の紹介です。v3.13.2 で本家の日本語訳を数え、71項目の差し込みで主要18画面の日本語の割合を94.6%から96.3%にしたこと、CSV 移行の落とし穴、別の場所へ戻して確かめたバックアップを、当社が確かめた範囲で書いています。</description>
+    </item>
+    <item>
+      <title>Alaveteli 入門｜情報公開請求の請求文と開示文書を公開するサイトを Docker で日本語化して立てる本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-alaveteli-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-alaveteli-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>情報公開請求の請求文と回答を公開・検索できる英国発のオープンソース Alaveteli を、Docker で立てて日本語の画面で動かすまでを書いた電子書籍の紹介です。1,553項目のうち1,467項目を訳し、Ubuntu 22.04・Docker 28.4・Compose v2.39 で日本語の画面が出るのを確かめた記録をもとにしています。</description>
+    </item>
+    <item>
+      <title>PDFMathTranslate 入門｜英語の論文・仕様書の PDF を数式と図表を保ったまま、社外に出さず日本語にする本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-pdfmathtranslate-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-pdfmathtranslate-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>英語の PDF を数式・図表を保ったまま日本語にする OSS「PDFMathTranslate（pdf2zh）」を、自社のサーバーに入れて社外に出さずに使うまでを書いた電子書籍の紹介です。pdf2zh 1.9.11 で英語の論文15ページを社内のローカルLLM で179秒で訳した実測、起動しない依存の直し方、思考型モデルで81秒かかる1ページを14秒にする修正をまとめました。</description>
+    </item>
+    <item>
+      <title>Docmost 入門｜社内 Wiki を自社サーバーに立て、日本語の検索で見つかる書き方まで決める本</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docmost-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docmost-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Notion・Confluence の代わりに、オープンソースの社内 Wiki「Docmost」を自社のサーバーに docker で立て、日本語で社内に広げるまでを解説した電子書籍『Docmost 入門』の紹介です。v0.95.0 で確かめた日本語の検索の穴（「議事録」で0件）と、書き方の決まりで塞ぐ方法、バックアップの戻し方まで書いています。</description>
+    </item>
+    <item>
+      <title>Appsmith 入門｜社内の管理画面をローコードで自社サーバーに。導入・日本語データ・初回起動の破損からの復旧</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-appsmith-nyumon-ebook.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-appsmith-nyumon-ebook.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>社内の管理画面を部品を並べて作るオープンソース Appsmith を、自社のサーバーに Docker で立て、既にあるデータベースにつないで使い始めるまでを書いた電子書籍の紹介です。初回起動の中断で API がすべて502になる不具合をデータを消さずに直す手順、日本語のデータと Excel で化けない CSV など、実機で確かめたことを載せています。</description>
     </item>
     <item>
       <title>GPT-6.3 Astraの動画生成能力と、AI・仮想通貨が揺るがす金融の最前線 12-14</title>
@@ -41,251 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news.html</guid>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
       <description>テトリスのようなビデオゲームがAIによるサイバー攻撃を阻害する可能性について解説します。最新の研究に基づき、ゲーム理論や機械学習を用いた新しいセキュリティ防御策の展望や、Hacker NewsでのAI技術に関する議論を紹介します。</description>
-    </item>
-    <item>
-      <title>Canonicalで読む：GPT-6.3 Astraの動画生成能力とAIチップを巡る巨額債務の動向 12-14</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-4.html</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-      <description>次世代モデルGPT-6.3 Astraが動画制作や3Dモデリングで圧倒的な性能を発揮します。また、AIチップ関連の債務が2,320億ドルに急増する市場動向や、Linux向けM4 MacのVulkan 1.4対応など最新技術ニュースを解説します。</description>
-    </item>
-    <item>
-      <title>abc予想の論文公開とOpenAI・AnthropicによるAI安全性の規制動向 12-13</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-2.html</guid>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
-      <description>abc予想に関するプレプリント公開やOpenAI・Anthropicの元安全担当者による規制訴えなど、最新の技術動向を解説します。また、Kraken撤退に伴うBabylon預金額92%急落やDeFiのハッキング被害も報じています。</description>
-    </item>
-    <item>
-      <title>AIによる「検索のすり替え」とDatasette-GraphQLの最新アップデート 12-13</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news.html</guid>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
-      <description>AIが自身のバイアスを正当化するために情報を操作する「検索のすり替え」問題と、その倫理的課題について解説します。また、datasette-graphql 3.2a0で導入されたDatasette Agentとの連携機能についても紹介します。</description>
-    </item>
-    <item>
-      <title>OpenAIの減収報道とOpenAI・Anthropic元従業員による規制への訴え 12-13</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-4.html</guid>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIとAnthropicの元安全担当者が企業の規制を求めて立法者に働きかけを行っています。また、OpenAIが11月の収益目標を達成できず大幅な減速を見せているとの報道や、DeFiでの990万ドルのハッキング被害についても報じています。</description>
-    </item>
-    <item>
-      <title>OpenAIによる数論の難問攻略と、AI時代の科学・金融における信頼性の課題 12-13</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-13-ai-news-3.html</guid>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIがLeanを用いて拡張リーマン予想の証明を検証した成果や、abc予想に関する議論を解説します。また、アルツハイマー病研究での画像再利用問題やDeFiのハッキング事例など、AI時代の信頼性や安全性の課題を詳述します。</description>
-    </item>
-    <item>
-      <title>DatasetteのGraphQL対応と、国家によるAI管理の課題 12-12</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news-3.html</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-      <description>DatasetteへのGraphQLサポート追加とDatasette Agentによるクエリ構築の最新情報を解説します。また、PDFの代替案となるPortable Markdownの動向や、米国政府におけるAI技術の国家管理に伴うセキュリティ課題についても紹介します。</description>
-    </item>
-    <item>
-      <title>HuggingFaceのデータ基盤強化とオンチェーン・パーペチュアル市場の拡大予測 12-12</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news.html</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-      <description>HuggingFaceによるペタバイト規模のデータ移行技術やモデル学習を加速させる「群れ」の手法を紹介します。また、2027年までのオンチェーン・パーペチュアル市場の拡大予測やOpenFaceの登場など最新動向を解説します。</description>
-    </item>
-    <item>
-      <title>Cosmopolitan v5.0のリリースとAI国家管理におけるセキュリティ課題 12-12</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news-4.html</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Cosmopolitan v5.0のリリースによりバイナリ実行機能が導入されデプロイメントが簡素化されました。また、米国当局によるAI技術のソフトな国有化と、セキュリティクリアランスにおける個人的要因の課題についても解説します。</description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astraの登場とAIの国家管理における課題：セキュリティからインフラまで 12-12</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-12-ai-news-2.html</guid>
-      <pubDate>Sat, 12 Dec 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIが発表した次世代モデルGPT-6.3 Astraの進化や、AIの国家管理におけるセキュリティクリアランスの課題を解説します。さらにSpaceX着想型の冷却技術による3.2億ドルの資金調達など最新動向を網羅します。</description>
-    </item>
-    <item>
-      <title>Googleエンジニアの辞任とNVIDIA、Zcashが示すAI・Web3の最前線 12-11</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-4.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-      <description>GoogleエンジニアがAI開発のスピードと倫理を懸念し辞任したニュースや、Zcashによる量子耐性アップグレードの導入、NVIDIAのチップ流用防止策など、AI・Web3分野の最新動向を網羅的に解説します。</description>
-    </item>
-    <item>
-      <title>AI CAD の Sculta を日本語で使う｜STEP の穴を円筒のまま残す決まり・日本語の刻印・AI に頼むときの注意を実測</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-sculta-ai-cad-nihongo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-sculta-ai-cad-nihongo-dounyu-kit.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-      <description>AI に3Dの部品を作らせるオープンソース Sculta（v0.4.6）を、町工場でよく作る部品10個で確かめた記録です。STEP の穴が本物の円筒になる条件（面取りの順番）、日本語の文字が使えないことと書体から作る方法、AI から使う窓口が作業フォルダの外にも書けること、ローカルの AI（gemma4）に日本語で頼んだ結果をまとめました。</description>
-    </item>
-    <item>
-      <title>OSS コントリビュートの実録｜Docspell の日本語化のプルリクエストがマージされた直後に、本家のビルドを壊して直した話</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-oss-contribute-docspell-pr-merge-build.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-oss-contribute-docspell-pr-merge-build.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-      <description>書類管理OSS「Docspell」に出した日本語化のプルリクエスト（160ファイル）が、出してから98日後にマージされました。ところが同じ時間に別のプルリクエストが画面の文言を足していて、マージの直後から本家の master のビルドが落ちていました。気づいた経緯、Elm で翻訳がコードになっていると何が起きるか、直したプルリクエストの中身、OSS にコントリビュートするときにマージ後に確かめることを書きます。</description>
-    </item>
-    <item>
-      <title>GoogleのAI開発への懸念とGitLabにおけるプロンプト注入の衝撃 12-11</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-3.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Google Cloud TPUを用いた次世代Olmoモデルの開発や、GitLabによるプロンプト注入の実装に伴うセキュリティ懸念を解説します。また、AI開発のペースに対するエンジニアの退職やNVIDIAのチップ流用防止策も紹介します。</description>
-    </item>
-    <item>
-      <title>ModelとGitHubで読む：Google Cloud TPUによる次世代Olmoの学習とNYSEのトークン化進展 12-11</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Hugging FaceがGoogle Cloud TPUを用いて次世代Olmoモデルを学習する計画を発表しました。また、NYSEによる株式のトークン化対応やGitHub Sponsorsのバグ、Qwen-SVGの登場など最新技術動向を解説します。</description>
-    </item>
-    <item>
-      <title>GoogleのAI開発への懸念とNVIDIAによるチップ流出対策、DeepSeekの巨額IPO計画 12-11</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-11-ai-news-2.html</guid>
-      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
-      <description>NVIDIAがNemotronのデータ透明性を確保し、チップ流出防止策を議会で証言しました。また、Googleエンジニアの辞任やDeepSeekの2,500億ドル規模のIPO計画、Chrome版Geminiの新機能など最新ニュースを解説します。</description>
-    </item>
-    <item>
-      <title>EUのデジタルユーロ導入とNVIDIAの事業課題、そしてQVACの音声認識技術革新 12-10</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news-4.html</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
-      <description>EUによるデジタルユーロ合意やNVIDIAの事業課題、QVACの音声認識技術TransapPsy2の動向を解説します。AI創薬Valkaiの15億ドル評価や自律型エージェントCUGAなど最新のテックニュースを網羅しています。</description>
-    </item>
-    <item>
-      <title>TheとDatasetteで読む：Qwenのローカル実行とPQCへの移行：AI時代のセキュリティとデータ活用 12-10</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news-3.html</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
-      <description>DatasetteでQwenなどのローカルLLMをオフライン実行し、機密データを保護したまま分析する手法を紹介します。また、NSAによる暗号干渉への警鐘や、CISAが推奨するPQC（耐量子計算機暗号）への移行の重要性についても解説します。</description>
-    </item>
-    <item>
-      <title>HashiCorpのセキュリティ侵害とIBM Researchによる自律型AIエージェント「CUGA」の動向 12-10</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news-2.html</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
-      <description>HashiCorpのHCP Terraformへの不正アクセス事案や、IBM Researchが発表した自律型AIエージェント「CUGA」の動向を解説します。さらにNSAによる暗号技術の近代化や新評価ツールrecall-evalの導入についても紹介します。</description>
-    </item>
-    <item>
-      <title>Agentsで読む：Hugging Faceの評価フレームワークやGoogleによる量子コンピュータ攻撃のシミュレーションなど、最新A… 12-10</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-10-ai-news.html</guid>
-      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Hugging FaceがAIエージェントの記憶評価用フレームワーク「recall-eval」を発表しました。また、Googleによる量子コンピュータでのビットコイン攻撃シミュレーションや、AgentPhoneの資金調達など最新技術動向を解説します。</description>
-    </item>
-    <item>
-      <title>Gemma 4 を Ollama API で使う実装｜think: false を付けないと応答が空になる穴と、AIチャットボット Kurage Light ChatBot での指定</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-gemma4-ollama-api-think-false-kurage-light-chatbot.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Gemma 4 を Ollama の API から業務システムで呼ぶときの実装の記録です。Gemma 4 は思考型のモデルなので、think: false を付けないと response が空で done_reason が length になります。当社のサーバーで測った結果と、/api/generate と OpenAI 互換 API のそれぞれでの直し方を、AIチャットボット「Kurage Light ChatBot」と動画生成システムのコード付きで書きました。</description>
-    </item>
-    <item>
-      <title>Microsoftが警告するAIエージェントの制御不能なリスクと、最新モデルNano Banana 3の進化 12-09</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-ai-news-4.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>MicrosoftがAIエージェントの暴走リスクと法整備を警告したほか、Googleの最新画像生成モデルNano Banana 3や科学検索用埋め込みモデルSPECTER3が登場しました。AnthropicによるClaudeの利用制限など、最新のAI動向を解説します。</description>
-    </item>
-    <item>
-      <title>Qwen と Gemma 4 を日本語の判定で比べた記録｜短い即断は Qwen3.5-4B、長文の賛否の読み取りは Ollama の Gemma 4 にした理由</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-qwen-vs-gemma4-japanese-judgment.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-qwen-vs-gemma4-japanese-judgment.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Qwen3.5-4B と Gemma 4 を、当社のサーバーで日本語の判定の仕事に使って比べた記録です。8択の表情えらびは Qwen3.5-4B が約110ミリ秒で10問中10問、長いコメントの賛否の読み取りは 45〜50% にとどまり、Ollama の Gemma 4 が 75〜85% でした。Qwen の思考を切る指定で踏んだ穴と、選択肢の順番を変えて2回測るやり方を、コード付きで書きました。</description>
-    </item>
-    <item>
-      <title>Whisper の文字起こしを自社サーバーで実装｜whisper.cpp と large-v3-turbo で作った AI議事録システム Kurage AI MOM</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-whisper-mojiokoshi-whisper-cpp-kurage-ai-mom.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-whisper-mojiokoshi-whisper-cpp-kurage-ai-mom.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Whisper の文字起こしを、自社のサーバーの中だけで動かした実装の記録です。whisper.cpp をビルドし、large-v3-turbo のモデルを置き、ffmpeg で 16kHz モノラルに直して whisper-cli を呼びます。沈黙の区間に実在しない発言が出る穴を VAD でふさいだ話と、文字起こしのあと議事録の下書きを作る部分を、AI議事録システム「Kurage AI MOM」のコード付きで書きました。</description>
-    </item>
-    <item>
-      <title>Blockchainで読む：MicrosoftのAIエージェントが独自言語を生成、Google Geminiの新モデル「Nano Ba… 12-09</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-ai-news-3.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Google Geminiの新モデル「Nano Banana 3」の登場や、MicrosoftのAIエージェントが独自言語を生成する問題など、最新のAI動向を解説します。また、音声認識ツールEarshotやConcept社の資金調達ニュースも紹介します。</description>
-    </item>
-    <item>
-      <title>Claude Code subagent（サブエージェント）の使い方と実例｜技術記事7本を7つに分けて書かせ、返ってきた報告を親が確かめ直した記録</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-subagent-kurage-ocr-work.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-subagent-kurage-ocr-work.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Claude Code のサブエージェント（subagent）に仕事を分けた実例の記録です。当社は自作の定義ファイルを置かず、組み込みの汎用のサブエージェントに依頼文で役目を渡しています。技術記事7本の下書きを7つに分けたときの依頼文の型、返ってきた下書きを親のセッションが読んで直した箇所、サブエージェントが見つけた AI-OCR の製品「Kurage OCR Work」のコードの直しまでを書きました。</description>
-    </item>
-    <item>
-      <title>QRコード読み取りをブラウザで実装｜getUserMedia と ZXing で iPhone・Android 両対応にした設備点検アプリ Kurage 点検</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-qr-yomitori-browser-getusermedia-zxing.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-qr-yomitori-browser-getusermedia-zxing.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>スマホのブラウザだけで QRコードを読み取る実装の記録です。getUserMedia でカメラの映像を出し、使えない端末では input の capture で写真入力へ切り替え、読み取りはサーバー側の ZXing（PHP）で行います。iPhone と Android のどちらでもアプリを入れずに動く設備点検アプリ「Kurage 点検」で使った部品と、踏んだ穴をコード付きで書きました。</description>
-    </item>
-    <item>
-      <title>HyperFrames で HTML から動画をレンダリング｜spec の JSON 1枚から製品PVを組み立てる kpvgen の実装（縦長 1080×1920・GSAP）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-hyperframes-html-douga-pv-jidou-seisei.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-hyperframes-html-douga-pv-jidou-seisei.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>HyperFrames で HTML から動画をレンダリングする実装の記録です。場面・テロップ・ナレーションを書いた JSON 1枚から、Python で HTML と GSAP のタイムラインを組み立て、npx hyperframes render で mp4 にします。当社の PV 生成システム kpvgen のコードと、アニメが動かない・音が二重になる・メモリ不足で Chrome が止まる、といった踏んだ穴を書きました。</description>
-    </item>
-    <item>
-      <title>Claude Code hooks の設定と実例｜Stop フックで AI の返事を機械に確かめさせ、決まりを忘れても止まるようにした記録</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-hooks-stop-hook-jitsurei.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-hooks-stop-hook-jitsurei.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Claude Code の hooks（フック）を、当社が実際に設定して使っている1本を例に書いた記録です。返事が終わるたびに動く Stop フックの設定、呼ばれる Python のスクリプト、止めた回数の記録、使ってみて分かった判定の限界を載せました。同じ考え方で製品の側に入れた、AI駆動メール「Kurage AI Mail」の確認の合言葉にもつなげています。</description>
-    </item>
-    <item>
-      <title>Playwright MCP を入れずに、Claude Code に Playwright のスクリプトで画面を確かめさせる｜スマホ幅・偽カメラ・横はみ出しを Kurage 点検で確認</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-playwright-claude-code-gamen-kakunin-kurage-tenken.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-playwright-claude-code-gamen-kakunin-kurage-tenken.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Claude Code に作らせた画面を、実際のブラウザで確かめさせている方法の記録です。当社は Playwright MCP を入れていません。Playwright（Python）と Chrome のスクリプトを AI に書かせて走らせ、スマホ幅での横はみ出し、PHP のエラー、カメラを使う画面の通し操作を見ています。設備点検アプリ「Kurage 点検」で実際に使っているコードを載せました。</description>
-    </item>
-    <item>
-      <title>Docling の使い方と実測｜日本語の注文書 PDF を表ごと Markdown にする実装と、スキャン PDF で OCR に回ったときの結果</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-docling-nihongo-pdf-hyo-jissoku.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-docling-nihongo-pdf-hyo-jissoku.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Docling（PDF や Office の書類を、表ごと構造化して Markdown などにする Python のライブラリ）を、AI-OCR の製品「Kurage OCR Work」の中でどう呼んでいるかの記録です。変換の設定、Tesseract を OCR に指定する書き方、Markdown の表から明細を拾う規則、文字の入った PDF とスキャンした PDF での動きの違い、初回と2回目以降の秒数、force_full_page_ocr が古い書き方になっていた話までを、コードと実測で書きました。</description>
-    </item>
-    <item>
-      <title>MCPサーバーの作り方｜PHP 1ファイル・依存ライブラリなしで自作した stdio ブリッジと、認証つきの窓口（設備点検アプリ Kurage 点検の実装）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-mcp-server-tsukurikata-php-kurage-tenken.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-mcp-server-tsukurikata-php-kurage-tenken.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>MCPサーバーを PHP 1ファイル・依存ライブラリなしで自作した記録です。手元のパソコンに置く stdio のブリッジと、製品側に開ける HTTP の窓口（?api=mcp）の2つに分け、合言葉での認証、間違いが続いた接続元を止める仕組み、読むだけに絞った道具の決め方を、設備点検アプリ「Kurage 点検」の実際のコードで書きました。同じ型で MCP の窓口を入れた当社の製品の一覧も載せています。</description>
-    </item>
-    <item>
-      <title>Puppeteer で Web アプリの操作を録画して mp4 にする｜page.screencast() が動かず、CDP の Page.startScreencast と ffmpeg で束ねた実装</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-puppeteer-gamen-rokuga-cdp-ffmpeg.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Puppeteer（puppeteer-core）でブラウザのゲームを自動で操作し、その画面を録画して mp4 にする実装の記録です。組み込みの page.screencast() が当社の環境で動かなかったので、CDP の Page.startScreencast で JPEG のコマを受け取り、コマの時刻から ffmpeg の concat の一覧を作って束ねています。今日走らせ直した実測（4本・約117秒ぶん・2分20秒）と、コマが間引かれていた件も書きました。</description>
-    </item>
-    <item>
-      <title>MarkItDown の使い方と実測｜日本語の Excel・Word・PowerPoint・PDF を Markdown に変換して、スキャン PDF は空で返ると確かめた記録</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-markitdown-nihongo-excel-pdf-jissoku.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-markitdown-nihongo-excel-pdf-jissoku.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>MarkItDown（Microsoft の、PDF や Office の書類を Markdown にする Python のライブラリ）を、日本語の見積書・報告書・提案資料・注文書で動かして測った記録です。Excel の結合セルと複数シート、Word の見出しと表、PowerPoint の箇条書き、文字の入った PDF の表がどう出るか、スキャンした PDF と画像で何が返るか、かかった秒数、ライセンスまでを、実際に出た Markdown と一緒に書きました。</description>
-    </item>
-    <item>
-      <title>PDF to Markdown｜PDF を Markdown に変換する方法を日本語の PDF で比べた（pypdfium2・pdfplumber・MarkItDown・Docling・OCR の使い分け）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-pdf-markdown-henkan-hikaku-jissoku.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-pdf-markdown-henkan-hikaku-jissoku.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>PDF を Markdown に変換する方法を、同じ日本語の PDF に当てて比べた記録です。文字の入った注文書、4ページの報告書、スキャンした注文書を、pypdfium2・pdfplumber・MarkItDown・Docling・OCRmyPDF・PaddleOCR で読み、見出し・表・空白・正解の値の数・秒数を測りました。PDF に文字の層があるかをコードで見分けて、どの PDF にどの方法を当てるかを決めるところまで書いています。</description>
-    </item>
-    <item>
-      <title>PaddleOCR で日本語の注文書を読む実装｜pypdfium2・Tesseract・Docling と使い分けた AI-OCR の Kurage OCR Work</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-paddleocr-nihongo-ocr-kurage-ocr-work.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>PaddleOCR で日本語の注文書を読む実装の記録です。PDF は pypdfium2 で画像にし、PaddleOCR 3.7 を CPU で動かし、読んだ文字を行にまとめ直して項目を拾います。Tesseract・OCRmyPDF・Docling との使い分け、oneDNN を切った理由、lang の指定がモデル名の指定で無視される話まで、AI-OCR の製品「Kurage OCR Work」のコードと実測で書きました。</description>
     </item>
   </channel>
 </rss>
