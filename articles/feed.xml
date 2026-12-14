@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:03:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:17:28 +0000</lastBuildDate>
     <item>
       <title>GPT-6.3 Astraの動画生成能力と、AI・仮想通貨が揺るがす金融の最前線 12-14</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-3.html</link>
@@ -27,6 +27,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news.html</guid>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
       <description>テトリスのようなビデオゲームがAIによるサイバー攻撃を阻害する可能性について解説します。最新の研究に基づき、ゲーム理論や機械学習を用いた新しいセキュリティ防御策の展望や、Hacker NewsでのAI技術に関する議論を紹介します。</description>
+    </item>
+    <item>
+      <title>Canonicalで読む：GPT-6.3 Astraの動画生成能力とAIチップを巡る巨額債務の動向 12-14</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-4.html</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
+      <description>次世代モデルGPT-6.3 Astraが動画制作や3Dモデリングで圧倒的な性能を発揮します。また、AIチップ関連の債務が2,320億ドルに急増する市場動向や、Linux向けM4 MacのVulkan 1.4対応など最新技術ニュースを解説します。</description>
     </item>
     <item>
       <title>abc予想の論文公開とOpenAI・AnthropicによるAI安全性の規制動向 12-13</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-chrome-devtools-mcp-nashi-cdp-python.html</guid>
       <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
       <description>当社は Chrome DevTools MCP を入れていません。Chrome DevTools Protocol（CDP）に websocket で直接つなぐ短い Python のスクリプトを Claude Code に書かせ、走らせて結果を読ませています。Chrome の起動、つなぎ方、命令を送る関数、スマホ幅の出し方、ページ全体の撮り方を、設備点検アプリ「Kurage 点検」の通し試験のコードと今日の実測で書きました。</description>
-    </item>
-    <item>
-      <title>Claude Code skills の書き方と実例｜Agent Skills の SKILL.md でメール送信の作法を AI に守らせた Kurage AI Mail</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-skills-kurage-ai-mail.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-09-claude-code-skills-kurage-ai-mail.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Claude Code の skills（Agent Skills）を、製品に同梱して使っている実例の記録です。AI駆動メール「Kurage AI Mail」に入れている SKILL.md の中身と、その skill が呼ぶ MCP の窓口、送る前に人が全文を見たことをコードの側で確かめる「確認の合言葉」の実装を、コード付きで書きました。</description>
     </item>
   </channel>
 </rss>
