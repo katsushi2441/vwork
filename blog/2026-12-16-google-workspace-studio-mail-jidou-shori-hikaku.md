@@ -18,7 +18,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 名古屋でシステム開発をしている小嶋です。
 
-AI でメールの仕事を回すやり方を調べていたら、「Google Workspace Flows のメール自動処理が最強」という記事を見かけました。当社は、自社のメールサーバーのまま AI にメールの仕事を任せる Kurage AI Mail を作り、その考え方を電子書籍『AI駆動メールの始め方』にまとめたばかりなので、気になって Google の公式の案内を読みました。この記事では、Workspace Studio のメール自動処理でできることと、業務システムとのつなぎ方を整理し、当社のやり方と比べます。Studio の中身は、2026年12月16日に Google の公式のページで確かめた範囲で書いています。
+AI でメールの仕事を回すやり方を調べていたら、「Google Workspace Flows のメール自動処理が最強」という記事を見かけました。当社は、自社のメールサーバーのまま AI にメールの仕事を任せる Kurage AI Mail を作り、その考え方を電子書籍[『AI駆動メールの始め方』](https://www.exdirect.net/mind/kaimail#ref=vibeblog-workspace-studio)にまとめたばかりなので、気になって Google の公式の案内を読みました。この記事では、Workspace Studio のメール自動処理でできることと、業務システムとのつなぎ方を整理し、当社のやり方と比べます。Studio の中身は、2026年12月16日に Google の公式のページで確かめた範囲で書いています。
 
 ## Workspace Flows は、いまは Workspace Studio
 
