@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [n8n を日本語で使う｜Docker で立てて社内のAIで問い合わせを振り分け、Shift_JIS の CSV とバックアップの罠を実測](2026-12-15-n8n-nihongo-local-ai-dounyu-kit.html)
 - [Dify をローカルLLMで使う｜Ollama の gemma4 と日本語の RAG を Docker で実測（埋め込みモデルで当たりが倍違った）](2026-12-15-dify-local-llm-rag-nihongo-dounyu-kit.html)
 - [Perplexityの350億ドル評価とOracleのAI投資、そしてDeepSeekの衝撃 12-15](2026-12-15-ai-news-3.html)
 - [Alaveteli 入門｜情報公開請求の請求文と開示文書を公開するサイトを Docker で日本語化して立てる本](2026-12-15-alaveteli-nyumon-ebook.html)
