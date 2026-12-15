@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:38:54 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 21:50:44 +0000</lastBuildDate>
+    <item>
+      <title>Nvidiaの対中輸出停止とWisdomTreeによるトークン化ETF市場の拡大 12-16</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-2.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Nvidiaが中国へのAIチップ出荷を一時停止する報道や、WisdomTreeによるトークン化ETF市場の拡大など、最新のテックニュースをまとめました。iOSの脆弱性公開やComma.aiの自動運転システムに関する議論も紹介します。</description>
+    </item>
     <item>
       <title>Nvidiaの対中輸出停止報道とNeuralwattによるAI推論効率の革新 12-16</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-alaveteli-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>情報公開請求の請求文と回答を公開・検索できる英国発のオープンソース Alaveteli を、Docker で立てて日本語の画面で動かすまでを書いた電子書籍の紹介です。1,553項目のうち1,467項目を訳し、Ubuntu 22.04・Docker 28.4・Compose v2.39 で日本語の画面が出るのを確かめた記録をもとにしています。</description>
-    </item>
-    <item>
-      <title>PDFMathTranslate 入門｜英語の論文・仕様書の PDF を数式と図表を保ったまま、社外に出さず日本語にする本</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-pdfmathtranslate-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-pdfmathtranslate-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>英語の PDF を数式・図表を保ったまま日本語にする OSS「PDFMathTranslate（pdf2zh）」を、自社のサーバーに入れて社外に出さずに使うまでを書いた電子書籍の紹介です。pdf2zh 1.9.11 で英語の論文15ページを社内のローカルLLM で179秒で訳した実測、起動しない依存の直し方、思考型モデルで81秒かかる1ページを14秒にする修正をまとめました。</description>
     </item>
   </channel>
 </rss>
