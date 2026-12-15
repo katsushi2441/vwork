@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 10:29:32 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:38:54 +0000</lastBuildDate>
+    <item>
+      <title>Nvidiaの対中輸出停止報道とNeuralwattによるAI推論効率の革新 12-16</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Nvidiaが中国向けAIチップ出荷を自主規制する報道や、Neuralwattによる推論容量を倍増させる新技術の発表を解説します。さらに英国CMAによるWhatsAppへの規制措置など、最新のAI動向を網羅しています。</description>
+    </item>
     <item>
       <title>Docspell 入門｜スキャン書類とメール添付を自動で取り込む書類管理を、日本語の画面で自社サーバーに</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docspell-nyumon-ebook.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-pdfmathtranslate-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>英語の PDF を数式・図表を保ったまま日本語にする OSS「PDFMathTranslate（pdf2zh）」を、自社のサーバーに入れて社外に出さずに使うまでを書いた電子書籍の紹介です。pdf2zh 1.9.11 で英語の論文15ページを社内のローカルLLM で179秒で訳した実測、起動しない依存の直し方、思考型モデルで81秒かかる1ページを14秒にする修正をまとめました。</description>
-    </item>
-    <item>
-      <title>Docmost 入門｜社内 Wiki を自社サーバーに立て、日本語の検索で見つかる書き方まで決める本</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docmost-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docmost-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Notion・Confluence の代わりに、オープンソースの社内 Wiki「Docmost」を自社のサーバーに docker で立て、日本語で社内に広げるまでを解説した電子書籍『Docmost 入門』の紹介です。v0.95.0 で確かめた日本語の検索の穴（「議事録」で0件）と、書き方の決まりで塞ぐ方法、バックアップの戻し方まで書いています。</description>
     </item>
   </channel>
 </rss>
