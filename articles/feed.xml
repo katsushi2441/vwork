@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:11:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:28:37 +0000</lastBuildDate>
     <item>
       <title>Docspell 入門｜スキャン書類とメール添付を自動で取り込む書類管理を、日本語の画面で自社サーバーに</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docspell-nyumon-ebook.html</link>
@@ -125,6 +125,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-paperless-ngx-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>文書管理のオープンソース paperless-ngx を自社のサーバーに Docker で立て、日本語の請求書・契約書を検索できる形で貯めるまでを書いた電子書籍『paperless-ngx 入門』の紹介です。日本語の OCR に要る3つの設定、jpn+eng で見出しの「請求書」が「Ake」に化ける件、ページ分割6で罫線のある請求書の正答率が91.7%から60.0%に落ちる件、自動分類を正規表現で当てる書き方を、当社が実機で測った範囲で書いています。</description>
+    </item>
+    <item>
+      <title>Dify をローカルLLMで使う｜Ollama の gemma4 と日本語の RAG を Docker で実測（埋め込みモデルで当たりが倍違った）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-dify-local-llm-rag-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-dify-local-llm-rag-nihongo-dounyu-kit.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AI アプリを画面で組み立てるオープンソース Dify（1.21.0）を Docker で自社のサーバーに立て、Ollama の gemma4 と日本語の社内規程で問い合わせに答えさせた記録です。gemma4 の考えごとが答えに混ざる問題と止め方、日本語の文書検索で埋め込みモデルの当たりが 5/10 と 10/10 に分かれたこと、バックアップで索引が抜け落ちる罠をまとめました。</description>
     </item>
     <item>
       <title>AnythingLLM 入門｜社内文書に日本語で答えるAIを、自社サーバーとローカルLLM（Ollama）で持つための本</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-3.html</guid>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
       <description>GPT-6.3 Astraによる高度な動画生成や3Dモデリングの実力と、仮想通貨規制に関するKalshiの訴訟動向を解説します。また、AIが引き起こす銀行危機への懸念やビットコインのセキュリティ問題など、金融の最前線の動きを網羅しています。</description>
-    </item>
-    <item>
-      <title>DatasetteとSafetyで読む：Claudeのユーザーが求めるAI安全性と、加速するAI生成コンテンツの氾濫 12-14</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-2.html</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-      <description>AI生成コンテンツが15日で公共インターネット相当量に達する現状と、Anthropic社の調査で判明したClaudeユーザーの安全性への関心を解説します。また、テトリスによるサイバー攻撃抑制やKalshi社の訴訟動向も紹介します。</description>
     </item>
   </channel>
 </rss>
