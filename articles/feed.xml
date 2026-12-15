@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:05:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:29:32 +0000</lastBuildDate>
     <item>
       <title>Docspell 入門｜スキャン書類とメール添付を自動で取り込む書類管理を、日本語の画面で自社サーバーに</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docspell-nyumon-ebook.html</link>
@@ -48,6 +48,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docuseal-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>電子契約のオープンソース「DocuSeal」を自社のサーバーに Docker で立て、日本語の管理画面で契約書を送り、相手に入力と手書きの署名をしてもらうまでを解説した電子書籍『DocuSeal 入門』の紹介です。v3.3.5 で管理画面の日本語が10%しかないこと、完成 PDF で人名の「﨑」が空白になることを確かめ、直し方を書いています。</description>
+    </item>
+    <item>
+      <title>Perplexityの350億ドル評価とOracle、NVIDIAが牽引するAIインフラ投資の最前線 12-15</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-4.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>PerplexityがNvidiaからの出資を含む資金調達を行い、企業価値350億ドルを達成しました。また、OracleのAI投資計画やダイヤモンドを用いたチップ冷却技術、DeepSeekの新モデルなど最新動向を解説します。</description>
     </item>
     <item>
       <title>Apache Guacamole 入門｜VPN を配らずにブラウザから社内の PC・サーバーへ SSH・RDP・VNC でつなぐ本（日本語・2段階認証・総当たり対策）</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docmost-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>Notion・Confluence の代わりに、オープンソースの社内 Wiki「Docmost」を自社のサーバーに docker で立て、日本語で社内に広げるまでを解説した電子書籍『Docmost 入門』の紹介です。v0.95.0 で確かめた日本語の検索の穴（「議事録」で0件）と、書き方の決まりで塞ぐ方法、バックアップの戻し方まで書いています。</description>
-    </item>
-    <item>
-      <title>Appsmith 入門｜社内の管理画面をローコードで自社サーバーに。導入・日本語データ・初回起動の破損からの復旧</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-appsmith-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-appsmith-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>社内の管理画面を部品を並べて作るオープンソース Appsmith を、自社のサーバーに Docker で立て、既にあるデータベースにつないで使い始めるまでを書いた電子書籍の紹介です。初回起動の中断で API がすべて502になる不具合をデータを消さずに直す手順、日本語のデータと Excel で化けない CSV など、実機で確かめたことを載せています。</description>
     </item>
   </channel>
 </rss>
