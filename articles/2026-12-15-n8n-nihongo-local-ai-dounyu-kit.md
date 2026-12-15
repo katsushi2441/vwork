@@ -4,7 +4,7 @@ emoji: "🔁"
 type: "tech"
 topics: ["n8n", "ollama", "docker", "automation", "oss"]
 description: "業務の自動化をつないで作るオープンソース n8n（3.5.6）を、日本語の画面と社内の生成AI（Ollama の gemma4）で動かした記録です。問い合わせ10件の振り分け、考えごとを止めると6倍速くなること、Shift_JIS の CSV が読めない・書けない問題と回避、認証情報がデータベースの中の鍵で暗号化されていて普通の書き出しでは移せない罠をまとめました。"
-seo_title: "n8n を日本語で使う｜Docker・社内のAI・Shift_JIS・バックアップを実測"
+seo_title: "n8n を日本語で使う｜社内のAI・Shift_JIS・バックアップ"
 head_keyword: "n8n"
 og_stat: "n8n"
 og_stat_label: "日本語の画面と社内のAIで自動化"
