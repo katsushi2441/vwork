@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Perplexityの350億ドル評価とOracleのAI投資、そしてDeepSeekの衝撃 12-15](2026-12-15-ai-news-3.html)
 - [Alaveteli 入門｜情報公開請求の請求文と開示文書を公開するサイトを Docker で日本語化して立てる本](2026-12-15-alaveteli-nyumon-ebook.html)
 - [AnythingLLM 入門｜社内文書に日本語で答えるAIを、自社サーバーとローカルLLM（Ollama）で持つための本](2026-12-15-anythingllm-nyumon-ebook.html)
 - [Appsmith 入門｜社内の管理画面をローコードで自社サーバーに。導入・日本語データ・初回起動の破損からの復旧](2026-12-15-appsmith-nyumon-ebook.html)

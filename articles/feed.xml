@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:00:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:11:40 +0000</lastBuildDate>
     <item>
       <title>Docspell 入門｜スキャン書類とメール添付を自動で取り込む書類管理を、日本語の画面で自社サーバーに</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docspell-nyumon-ebook.html</link>
@@ -27,6 +27,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-billionmail-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>オープンソースのメール配信システム BillionMail を自社の VPS に立て、自社のドメインからメルマガを送れるようにするまでを解説した電子書籍『BillionMail 入門』の紹介です。v4.9.0 を実際に入れて確かめたことと、SPF・DKIM・DMARC、逆引き、25番ポート、IP ウォームアップという届けるための実務を、確かめた範囲と確かめていない範囲を分けて書いています。</description>
+    </item>
+    <item>
+      <title>Perplexityの350億ドル評価とOracleのAI投資、そしてDeepSeekの衝撃 12-15</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-3.html</guid>
+      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
+      <description>PerplexityがNVIDIAの出資を含む350億ドルの評価で資金調達を実施したほか、OracleのAIインフラ投資やDeepSeekの新モデル発表など、最新のAI動向を網羅します。ダイヤモンド冷却技術やWASMの再評価についても解説します。</description>
     </item>
     <item>
       <title>Sculta 入門｜AI に日本語で頼んで部品の3D CADデータを作る本（導入・使い方・STEP書き出し）</title>
@@ -236,7 +243,7 @@
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-leantime-nyumon-ebook.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-leantime-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>プロジェクト管理のオープンソース Leantime を自社のサーバーに Docker で立て、10〜30人の会社の案件管理を日本語の画面で回すまでを書いた電子書籍『Leantime 入門』の紹介です。v3.13.2 で本家の日本語訳を数え、71項目の差し込みで主要18画面の日本語の割合を94.6%から96.3%にしたこと、CSV 移行の落とし穴、別の場所へ戻して確かめたバックアップを、当社が確かめた範囲で書いています。</description>
+      <description>プロジェクト管理のオープンソース Leantime を自社のサーバーに Docker で立て、10〜30人の会社の案件管理を日本語の画面で回すまでを書いた電子書籍『Leantime 入門』の紹介です。v3.13.2 で本家の日本語訳を数え、70項目の差し込みで主要18画面の日本語の割合を94.6%から96.3%にしたこと、CSV 移行の落とし穴、別の場所へ戻して確かめたバックアップを、当社が確かめた範囲で書いています。</description>
     </item>
     <item>
       <title>Alaveteli 入門｜情報公開請求の請求文と開示文書を公開するサイトを Docker で日本語化して立てる本</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news-2.html</guid>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
       <description>AI生成コンテンツが15日で公共インターネット相当量に達する現状と、Anthropic社の調査で判明したClaudeユーザーの安全性への関心を解説します。また、テトリスによるサイバー攻撃抑制やKalshi社の訴訟動向も紹介します。</description>
-    </item>
-    <item>
-      <title>ResearchersとTetrisで読む：テトリスがサイバー攻撃を防ぐ？最新のAIセキュリティ研究と技術への展望 12-14</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-14-ai-news.html</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-      <description>テトリスのようなビデオゲームがAIによるサイバー攻撃を阻害する可能性について解説します。最新の研究に基づき、ゲーム理論や機械学習を用いた新しいセキュリティ防御策の展望や、Hacker NewsでのAI技術に関する議論を紹介します。</description>
     </item>
   </channel>
 </rss>
