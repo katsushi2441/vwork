@@ -20,6 +20,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 AI でメールの仕事を回すやり方を調べていたら、「Google Workspace Flows のメール自動処理が最強」という記事を見かけました。当社は、自社のメールサーバーのまま AI にメールの仕事を任せる Kurage AI Mail を作り、その考え方を電子書籍[『AI駆動メールの始め方』](https://www.exdirect.net/mind/kaimail#ref=vibeblog-workspace-studio)にまとめたばかりなので、気になって Google の公式の案内を読みました。この記事では、Workspace Studio のメール自動処理でできることと、業務システムとのつなぎ方を整理し、当社のやり方と比べます。Studio の中身は、2026年12月16日に Google の公式のページで確かめた範囲で書いています。
 
+この記事の中身は、Kurage が1分あまりで話すショート動画にもしました。
+
+[![Kurage の驚きのショート動画「Gmail自動処理は最強？」。光る封筒が舞う夜の机の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/49e40fdf33b66125.jpg)](https://kurage.exbridge.jp/kuragev.php?id=49e40fdf33b66125#ref=vibeblog-workspace-studio)
+
 ## Workspace Flows は、いまは Workspace Studio
 
 Workspace Flows は名前が変わり、いまは Google Workspace Studio として出ています。2025年12月に一般に使えるようになり、Google Workspace の Business と Enterprise の契約で使えます。
