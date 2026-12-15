@@ -11,9 +11,10 @@ date: 2026-12-15
 layout: default
 permalink: /blog/2026-12-15-ai-mail-gosoushin-boushi-kurage-ai-mail.html
 pickup: [AIシステム基盤・AI導入]
-og_stat: "AI メール 誤送信"
+og_stat: "AIメール誤送信"
 og_stat_label: "下書きの合言葉と、止まるところ"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
+og_mascot: kai
 ---
 
 名古屋でシステム開発をしている小嶋です。
