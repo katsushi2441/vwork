@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:24:28 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 15:42:03 +0000</lastBuildDate>
+    <item>
+      <title>Hugging Faceのtokenizers v1.0.0リリースとMeta・AdobeのAI・プラットフォーム動向 12-17</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Hugging Faceがtokenizers v1.0.0をリリースし、処理速度と互換性を向上させました。また、MetaによるSNSの青少年保護強化や、AdobeのPhotoshop等における生成AI機能のオフ設定など最新動向を解説します。</description>
+    </item>
     <item>
       <title>SECとSecurityで読む：iOSのゼロデイ公開やコーディングエージェントを標的とした新サイバー攻撃の脅威 12-16</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-3.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-krayin-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>MIT ライセンスのオープンソースの顧客管理 Krayin CRM を、共有レンタルサーバーのサブディレクトリに日本語で立て、商談をかんばんのカードで動かすまでを書いた電子書籍『Krayin CRM 入門』の紹介です。全部のページが 404 になる原因、500 と真っ白な画面の直し方、言語と通貨の設定の場所、権限を絞った利用者の作り方を、PHP 8.3.33・MySQL 8.4.8 で実際に構築して確かめた範囲で書いています。</description>
-    </item>
-    <item>
-      <title>Penpot 入門｜デザインの共有を自社サーバーで。日本語の書体・取引先の招待・社外に出さない設定まで確かめた電子書籍</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-penpot-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-penpot-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Figma の代わりになるオープンソースのデザインシステム Penpot を、自社のサーバーに Docker で立てて取引先と共有するまでを書いた電子書籍『Penpot 入門』の紹介です。2.19.5 を実際に立て、書き出しで日本語が豆腐になる原因と直し方、社外に出ていく通信の止め方、閲覧者の権限、バックアップと復元を確かめて書きました。</description>
     </item>
   </channel>
 </rss>
