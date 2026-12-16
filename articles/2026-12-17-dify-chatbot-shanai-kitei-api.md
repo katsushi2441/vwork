@@ -22,6 +22,10 @@ Dify で社内のチャットボットを作りたいという相談の多くは
 
 [![『Dify 入門』の表紙。社内文書に日本語で答える AI を自社で](https://www.exdirect.net/mind/pub/dify/cover.jpg)](https://www.exdirect.net/mind/dify#ref=vibeblog-dify-chatbot)
 
+規程に無いことを断らせる一文と、実際の答えを、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の驚きのショート動画「規程に無いことは断る」。本と規程の綴じから光の糸がノートPCへ流れる背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/e892f28e754978f2.jpg)](https://kurage.exbridge.jp/kuragev.php?id=e892f28e754978f2#ref=vibeblog-dify-chatbot)
+
 ## 規程に無いことは「書かれていません」と答えさせる
 
 社内のチャットボットでいちばん困るのは、規程に書いていないことを、それらしく答えてしまうことです。社員はチャットボットの答えを会社の決まりだと受け取ります。
