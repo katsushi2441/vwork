@@ -33,7 +33,7 @@ published: true
 | 「Convert to File」の CSV で Encoding を shiftjis にして書き出す | BOM 付きの UTF-8 で出た。ノードの版 1.1・1.2 とも指定が効かない |
 | Code ノードで CSV の文字列を作り、「Convert to File」の Text で Encoding を shiftjis にして書き出す | 正しい Shift_JIS（改行 CRLF）で出た |
 
-読むほうは、CSV の操作に Shift_JIS の選択肢がそもそもありません。項目名の「受注番号」が「�󒍔ԍ�」のように化けます。
+読むほうは、CSV の操作に Shift_JIS の選択肢がそもそもありません。項目名の「受注番号」が、読めない記号の並びに化けます。
 
 書き出すほうは、選択肢に shiftjis があるのに、出てきたファイルの頭は BOM（ef bb bf）の付いた UTF-8 でした。画面ではちゃんと指定できているので気づきにくく、相手のシステムが Shift_JIS しか受けない場合は「n8n から出した CSV が取り込めない」という形で表に出ます。
 
@@ -52,7 +52,8 @@ published: true
 
 ```javascript
 // Shift_JIS から読んだ文字列（$json.data）を、引用符つきの CSV として行と列に分ける
-const text = $input.first().json.data.replace(/^﻿/, '');
+const raw = $input.first().json.data;
+const text = raw.charCodeAt(0) === 0xFEFF ? raw.slice(1) : raw;   // 頭の BOM を取り除く
 const rows = []; let row = [], cell = '', q = false;
 for (let i = 0; i < text.length; i++) {
   const c = text[i];
@@ -72,7 +73,7 @@ const head = rows.shift();
 return rows.map(r => ({ json: Object.fromEntries(head.map((h, i) => [h, r[i] ?? ''])) }));
 ```
 
-1行目の BOM を取り除くところは、記事では見えるように `﻿` と書きました。
+頭の BOM を取り除くところは、キットのファイルでは正規表現に BOM の文字そのものを書いています。記事では見えない文字を避けて、文字の番号（0xFEFF）で比べる形にしました。
 
 Webhook で受ける形にしておくと、次のようにファイルを送って試せます。
 
