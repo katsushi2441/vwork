@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Dify で社内規程に答えるチャットボットを作る｜規程に無いことを断らせるプロンプトと API の呼び方（Dify 1.21.0・gemma4）](2026-12-17-dify-chatbot-shanai-kitei-api.html)
 - [Hugging Faceのtokenizers v1.0.0リリースとMeta・AdobeのAI・プラットフォーム動向 12-17](2026-12-17-ai-news.html)
 - [Appleのゼロデイ脆弱性とNVIDIAのオープンウェイトモデルが示す最新技術動向 12-16](2026-12-16-ai-news-4.html)
 - [SECとSecurityで読む：iOSのゼロデイ公開やコーディングエージェントを標的とした新サイバー攻撃の脅威 12-16](2026-12-16-ai-news-3.html)

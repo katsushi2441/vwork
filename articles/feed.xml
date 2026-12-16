@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 15:42:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:25:36 +0000</lastBuildDate>
     <item>
       <title>Hugging Faceのtokenizers v1.0.0リリースとMeta・AdobeのAI・プラットフォーム動向 12-17</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
       <description>Hugging Faceがtokenizers v1.0.0をリリースし、処理速度と互換性を向上させました。また、MetaによるSNSの青少年保護強化や、AdobeのPhotoshop等における生成AI機能のオフ設定など最新動向を解説します。</description>
+    </item>
+    <item>
+      <title>Dify で社内規程に答えるチャットボットを作る｜規程に無いことを断らせるプロンプトと API の呼び方（Dify 1.21.0・gemma4）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-dify-chatbot-shanai-kitei-api.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-dify-chatbot-shanai-kitei-api.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Dify 1.21.0 と社内の Ollama（gemma4）で、就業規則や経費精算規程に日本語で答える社内チャットボットを作るときの、答え方の決まり（規程に無いことを作らせないプロンプト）、実際の答えと秒数、自社の質問で当たりを数える方法、社内のシステムから API で呼ぶときの返事の中身とコンソール API の 401 の罠をまとめました。電子書籍『Dify 入門』の第5章と第6章から抜き出した内容です。</description>
     </item>
     <item>
       <title>SECとSecurityで読む：iOSのゼロデイ公開やコーディングエージェントを標的とした新サイバー攻撃の脅威 12-16</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ocrmypdf-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>オープンソースの OCRmyPDF で、スキャンした請求書・契約書・FAX・縦書きの書類を日本語で検索できる PDF にし、フォルダに入れるだけで回すまでを書いた電子書籍の紹介です。自作の日本語見本6種を docker 版と pip 版で96条件測り、psm 6 で表が消える件などの落とし穴と避け方をまとめました。</description>
-    </item>
-    <item>
-      <title>Krayin CRM 入門｜商談をかんばんで動かす顧客管理を共有レンタルサーバーに日本語で立てる本（404・500・真っ白の直し方）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-krayin-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-krayin-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>MIT ライセンスのオープンソースの顧客管理 Krayin CRM を、共有レンタルサーバーのサブディレクトリに日本語で立て、商談をかんばんのカードで動かすまでを書いた電子書籍『Krayin CRM 入門』の紹介です。全部のページが 404 になる原因、500 と真っ白な画面の直し方、言語と通貨の設定の場所、権限を絞った利用者の作り方を、PHP 8.3.33・MySQL 8.4.8 で実際に構築して確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>
