@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [SECとSecurityで読む：iOSのゼロデイ公開やコーディングエージェントを標的とした新サイバー攻撃の脅威 12-16](2026-12-16-ai-news-3.html)
 - [Nvidiaの対中輸出停止とWisdomTreeによるトークン化ETF市場の拡大 12-16](2026-12-16-ai-news-2.html)
 - [Nvidiaの対中輸出停止報道とNeuralwattによるAI推論効率の革新 12-16](2026-12-16-ai-news.html)
 - [Perplexityの350億ドル評価とOracle、NVIDIAが牽引するAIインフラ投資の最前線 12-15](2026-12-15-ai-news-4.html)

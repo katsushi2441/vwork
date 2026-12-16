@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:38:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:11:31 +0000</lastBuildDate>
+    <item>
+      <title>SECとSecurityで読む：iOSのゼロデイ公開やコーディングエージェントを標的とした新サイバー攻撃の脅威 12-16</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-3.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <description>iOSのゼロデイ脆弱性が公開された背景や、コーディングエージェントを標的とした新種のサイバー攻撃について解説します。また、WisdomTreeによるSECからの緩和措置やOpenPilot 1.0のリリースなど最新技術動向を網羅します。</description>
+    </item>
     <item>
       <title>Nvidiaの対中輸出停止とWisdomTreeによるトークン化ETF市場の拡大 12-16</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-rustdesk-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>TeamViewer や AnyDesk の代わりに、RustDesk の中継サーバー（hbbs/hbbr）を自社のサーバーに Docker で立て、社員と取引先のPCを自社経由でつなぐまでを書いた電子書籍『RustDesk 入門』の紹介です。hbbr は -k _ を付けないと鍵を確かめないこと、操作される側の鍵だけが違うと中継のときだけ止まること、同じ鍵での復元を、2台を実際につないで確かめた範囲で書いています。</description>
-    </item>
-    <item>
-      <title>Leantime 入門｜Excel の工程表をやめて案件管理を自社サーバーで日本語で回す本（マイルストーン・タイムシート・CSV 移行）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-leantime-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-leantime-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>プロジェクト管理のオープンソース Leantime を自社のサーバーに Docker で立て、10〜30人の会社の案件管理を日本語の画面で回すまでを書いた電子書籍『Leantime 入門』の紹介です。v3.13.2 で本家の日本語訳を数え、70項目の差し込みで主要18画面の日本語の割合を94.6%から96.3%にしたこと、CSV 移行の落とし穴、別の場所へ戻して確かめたバックアップを、当社が確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>
