@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:25:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:29:47 +0000</lastBuildDate>
     <item>
       <title>Hugging Faceのtokenizers v1.0.0リリースとMeta・AdobeのAI・プラットフォーム動向 12-17</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
       <description>Hugging Faceがtokenizers v1.0.0をリリースし、処理速度と互換性を向上させました。また、MetaによるSNSの青少年保護強化や、AdobeのPhotoshop等における生成AI機能のオフ設定など最新動向を解説します。</description>
+    </item>
+    <item>
+      <title>n8n で CSV が文字化けする｜Shift_JIS の CSV を読む・書き出す Code ノードの見本（n8n 3.5.6 で実測）</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-n8n-csv-mojibake-shift-jis.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-n8n-csv-mojibake-shift-jis.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <description>業務の自動化の n8n（3.5.6）で、基幹システムや会計ソフトの Shift_JIS の CSV を扱うと、読むと文字化けし、Shift_JIS を指定して書き出しても BOM 付きの UTF-8 で出ます。髙・﨑・㈱・①・～ と引用符の中のカンマを含む CSV で4つのやり方を確かめた結果と、テキストとして読み書きして Code ノードで行と列を扱う見本をまとめました。電子書籍『n8n 入門』の第6章から抜き出した内容です。</description>
     </item>
     <item>
       <title>Dify で社内規程に答えるチャットボットを作る｜規程に無いことを断らせるプロンプトと API の呼び方（Dify 1.21.0・gemma4）</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-zammad-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>問い合わせ管理（ヘルプデスク）のオープンソース Zammad を自社のサーバーに Docker で立て、日本語の画面で部署ごとに問い合わせを受け、受付番号つきで自動返信し、返事の遅れを営業時間で見るまでを書いた電子書籍『Zammad 入門』の紹介です。同梱の日本語訳が19.4%でログイン画面が英語になる原因、祝日に行事が混ざる落とし穴、Elasticsearch なしの検索の実測を、7.2.2 で確かめて書いています。</description>
-    </item>
-    <item>
-      <title>OCRmyPDF 入門｜スキャンした請求書・契約書・FAX・縦書きを、日本語で検索できる PDF にする本</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ocrmypdf-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ocrmypdf-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>オープンソースの OCRmyPDF で、スキャンした請求書・契約書・FAX・縦書きの書類を日本語で検索できる PDF にし、フォルダに入れるだけで回すまでを書いた電子書籍の紹介です。自作の日本語見本6種を docker 版と pip 版で96条件測り、psm 6 で表が消える件などの落とし穴と避け方をまとめました。</description>
     </item>
   </channel>
 </rss>
