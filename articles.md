@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [MetaのAIグラスへのMuse導入と、Cognitionによるサイバーセキュリティ企業の買収 12-17](2026-12-17-ai-news-2.html)
 - [ONLYOFFICE の編集画面を自社システムに組み込む｜JWT の署名・保存の受け取り（callbackUrl）・同じ key で古い版が出る罠（10.0.0.1 で実測）](2026-12-17-onlyoffice-kumikomi-jwt-callback-key.html)
 - [n8n で CSV が文字化けする｜Shift_JIS の CSV を読む・書き出す Code ノードの見本（n8n 3.5.6 で実測）](2026-12-17-n8n-csv-mojibake-shift-jis.html)
 - [Dify で社内規程に答えるチャットボットを作る｜規程に無いことを断らせるプロンプトと API の呼び方（Dify 1.21.0・gemma4）](2026-12-17-dify-chatbot-shanai-kitei-api.html)

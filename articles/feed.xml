@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:32:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:55:48 +0000</lastBuildDate>
     <item>
       <title>Hugging Faceのtokenizers v1.0.0リリースとMeta・AdobeのAI・プラットフォーム動向 12-17</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</link>
@@ -34,6 +34,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-dify-chatbot-shanai-kitei-api.html</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
       <description>Dify 1.21.0 と社内の Ollama（gemma4）で、就業規則や経費精算規程に日本語で答える社内チャットボットを作るときの、答え方の決まり（規程に無いことを作らせないプロンプト）、実際の答えと秒数、自社の質問で当たりを数える方法、社内のシステムから API で呼ぶときの返事の中身とコンソール API の 401 の罠をまとめました。電子書籍『Dify 入門』の第5章と第6章から抜き出した内容です。</description>
+    </item>
+    <item>
+      <title>MetaのAIグラスへのMuse導入と、Cognitionによるサイバーセキュリティ企業の買収 12-17</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-2.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <description>MetaのAIグラスでMuseが利用可能になり、デバイス間でのシームレスな会話が可能になります。また、Cognition社によるZellic買収やCyera社の10億ドル資金調達など、最新のAI・サイバーセキュリティ動向を解説します。</description>
     </item>
     <item>
       <title>SECとSecurityで読む：iOSのゼロデイ公開やコーディングエージェントを標的とした新サイバー攻撃の脅威 12-16</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-n8n-nihongo-local-ai-dounyu-kit.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>業務の自動化をつないで作るオープンソース n8n（3.5.6）を、日本語の画面と社内の生成AI（Ollama の gemma4）で動かした記録です。問い合わせ10件の振り分け、考えごとを止めると6倍速くなること、Shift_JIS の CSV が読めない・書けない問題と回避、認証情報がデータベースの中の鍵で暗号化されていて普通の書き出しでは移せない罠をまとめました。</description>
-    </item>
-    <item>
-      <title>DeepSeekの高速モデル登場とGitHub Sponsorsの支払い遅延問題 12-15</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>DeepSeekが高速・低コストな新モデル「DeepSeek-v4.1-Flash-1214」を公開しました。また、GitHub Sponsorsの支払い遅延問題やGoogle Antigravity CLIのログ異常など、最新の技術動向を解説します。</description>
     </item>
   </channel>
 </rss>
