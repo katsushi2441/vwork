@@ -22,6 +22,10 @@ published: true
 
 [![『n8n 入門』の表紙。業務の自動化を日本語の画面と社内の AI で](https://www.exdirect.net/mind/pub/n8n/cover.jpg)](https://www.exdirect.net/mind/n8n#ref=vibeblog-n8n-csv)
 
+Shift_JIS の CSV で起きたことと直し方を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の驚きのショート動画「CSVが読めない」。本から光のノードの鎖が伸び、封筒が棚に仕分けられる事務所の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/3a8f6f02454744e7.jpg)](https://kurage.exbridge.jp/kuragev.php?id=3a8f6f02454744e7#ref=vibeblog-n8n-csv)
+
 ## 4つのやり方で確かめた
 
 髙・﨑・㈱・①・～ と、引用符の中のカンマを含む Shift_JIS の CSV を作り、4つのやり方で確かめました。
