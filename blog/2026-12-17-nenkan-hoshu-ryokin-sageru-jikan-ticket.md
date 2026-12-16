@@ -125,5 +125,6 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ## 本と X-Direct Kurage 保守サービス
 
 - [電子書籍『高いシステム保守料金を下げる方法』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/hoshu-cost-down#ref=vibeblog-hoshu-cost-down)：システム保守料金の中身の分け方、依頼の数え方、契約の見直し方、切り替えの点検表まで、AI に読ませて自社の契約を点検できる形でまとめた本です。
+- [本の中身と、どんな会社に向けた本かの紹介（X-Direct ブログ）](https://www.exdirect.net/guide/nenkan-hoshu-ryokin-sageru-hoho-xdirect-kurage-hoshu#ref=vibeblog-hoshu-cost-down)：章の中身と、外注した Web システムの保守を、使う時間だけ買う形に切り替える流れを紹介した記事です。
 - [X-Direct Kurage 保守サービスの申し込みと残り時間の確認](https://kappstore.exbridge.jp/helpdesk/#ref=vibeblog-hoshu-cost-down)：10時間チケットの申し込み・お支払いと、お客様専用のページで残り時間を確かめる入口です。
 - [電子書籍『AI駆動 保守チケットの始め方』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/hoshu-ticket#ref=vibeblog-hoshu-cost-down)：こちらは保守を売る側の会社に向けて、時間チケットで保守を売る進め方を書いた本です。

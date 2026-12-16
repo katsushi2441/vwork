@@ -129,6 +129,7 @@ AI に改造を頼んだあとは、この試験とデモの試験（`tests/test
 ## キットと本
 
 - [電子書籍『AI駆動 保守チケットの始め方』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/hoshu-ticket#ref=vibeblog-hoshu-ticket)：年間保守契約を時間チケットで売る仕組みを自社に入れ、AI と一緒に回す進め方をまとめた本です。
+- [本の中身と、どんな会社に向けた本かの紹介（X-Direct ブログ）](https://www.exdirect.net/guide/ai-kudo-hoshu-ticket-hajimekata-kurage-help#ref=vibeblog-hoshu-ticket)：章の中身と、見本のシステム Kurage Help とあわせて本を紹介した記事です。
 - [Kurage Help の商品ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=fdd4759d85933a71#ref=vibeblog-hoshu-ticket)：この記事で書いた保守チケットの仕組みの導入版です。
 - [Kurage Help のデモ](https://proto.exbridge.jp/khelp/#ref=vibeblog-hoshu-ticket)：申し込みから管理画面での消し込みまでを、見る人ごとに別の見本の台帳で試せます（管理画面のパスワードは demo）。
 - [Kurage Help のソースコード（GitHub）](https://github.com/katsushi2441/khelp)：README に置き方、CLAUDE.md に5つの決まりがあります。
