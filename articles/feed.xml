@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:11:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:24:28 +0000</lastBuildDate>
     <item>
       <title>SECとSecurityで読む：iOSのゼロデイ公開やコーディングエージェントを標的とした新サイバー攻撃の脅威 12-16</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-3.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-2.html</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
       <description>Nvidiaが中国へのAIチップ出荷を一時停止する報道や、WisdomTreeによるトークン化ETF市場の拡大など、最新のテックニュースをまとめました。iOSの脆弱性公開やComma.aiの自動運転システムに関する議論も紹介します。</description>
+    </item>
+    <item>
+      <title>Appleのゼロデイ脆弱性とNVIDIAのオープンウェイトモデルが示す最新技術動向 12-16</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-4.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AppleのiOSにおけるゼロデイ脆弱性の公開や、コーディングエージェントへのサイバー攻撃など最新のセキュリティ動向を解説します。また、NVIDIA Kumo-Labsによる表形式データの予測モデルやWeb3のトークン化ETF市場の展望も紹介します。</description>
     </item>
     <item>
       <title>Nvidiaの対中輸出停止報道とNeuralwattによるAI推論効率の革新 12-16</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-penpot-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>Figma の代わりになるオープンソースのデザインシステム Penpot を、自社のサーバーに Docker で立てて取引先と共有するまでを書いた電子書籍『Penpot 入門』の紹介です。2.19.5 を実際に立て、書き出しで日本語が豆腐になる原因と直し方、社外に出ていく通信の止め方、閲覧者の権限、バックアップと復元を確かめて書きました。</description>
-    </item>
-    <item>
-      <title>RustDesk 入門｜リモートデスクトップの中継サーバーを自社に立てる本（鍵の強制・社内配布・取引先への一時接続）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-rustdesk-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-rustdesk-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>TeamViewer や AnyDesk の代わりに、RustDesk の中継サーバー（hbbs/hbbr）を自社のサーバーに Docker で立て、社員と取引先のPCを自社経由でつなぐまでを書いた電子書籍『RustDesk 入門』の紹介です。hbbr は -k _ を付けないと鍵を確かめないこと、操作される側の鍵だけが違うと中継のときだけ止まること、同じ鍵での復元を、2台を実際につないで確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>
