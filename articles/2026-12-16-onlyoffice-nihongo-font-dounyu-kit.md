@@ -24,6 +24,10 @@ ONLYOFFICE Docs は、Word・Excel・PowerPoint の文書をブラウザで開�
 
 ![ONLYOFFICE の日本語の編集画面。フォント欄が BIZ UDPゴシックで、就業規則の見本が日本の字形で表示されている](assets/onlyoffice-kit-editor-bizud.png)
 
+游明朝の文書が韓国語のフォントで描かれる理由と直し方を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の驚きのショート動画「明朝が韓国語の字に」。夕方の事務所で文書の画面を見る人の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/75e753d4ac3c5210.jpg)](https://kurage.exbridge.jp/kuragev.php?id=75e753d4ac3c5210#ref=vibeblog-onlyoffice-kit)
+
 ## 結論：日本語の文書は、そのままでは日本のフォントで描かれない
 
 検証は2026年12月15日に行いました。公式の Docker イメージ onlyoffice/documentserver:10.0.0.1 を、Ubuntu の機械で動かしています。起動直後のメモリは約0.9GBでした。

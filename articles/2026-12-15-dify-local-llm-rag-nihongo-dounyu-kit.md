@@ -24,6 +24,10 @@ Dify は、生成AIを使ったチャットや業務の流れを、画面で組�
 
 ![手元の Dify に見本の社内規程を入れ、「終電を逃したときのタクシー代は出ますか？」と聞いた画面。経費規程どおりに答え、引用元の規程が下に出ている](assets/dify-kit-rag-chat.png)
 
+埋め込みモデルで当たりが倍違ったことなどを、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の驚きのショート動画「選び方で当たりが倍」。社内のサーバーの前で規程の綴じを持つ人の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/8bba167e07061315.jpg)](https://kurage.exbridge.jp/kuragev.php?id=8bba167e07061315#ref=vibeblog-dify-kit)
+
 ## 結論：立てるのは簡単。つまずくのは、gemma4 の考えごとと、日本語の埋め込みモデル
 
 検証は2026年12月13日に行いました。Dify 1.21.0（12月11日公開・コミット 2f409bc）を公式の Docker Compose で立て、Ubuntu の機械で動かしています。生成AIは、同じ社内の RTX 3090 の機械で動く Ollama の gemma4:12b です。
