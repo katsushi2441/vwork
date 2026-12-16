@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 21:50:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:38:11 +0000</lastBuildDate>
     <item>
       <title>Nvidiaの対中輸出停止とWisdomTreeによるトークン化ETF市場の拡大 12-16</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news.html</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
       <description>Nvidiaが中国向けAIチップ出荷を自主規制する報道や、Neuralwattによる推論容量を倍増させる新技術の発表を解説します。さらに英国CMAによるWhatsAppへの規制措置など、最新のAI動向を網羅しています。</description>
+    </item>
+    <item>
+      <title>ONLYOFFICE を日本語で使う｜游明朝やメイリオが中国語・韓国語のフォントになる罠と、保存・社内のAIまで実測</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-onlyoffice-nihongo-font-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-onlyoffice-nihongo-font-dounyu-kit.html</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Word・Excel・PowerPoint をブラウザで編集できるオープンソース ONLYOFFICE Docs（10.0）を自社のサーバーに立てて確かめた記録です。游明朝・メイリオ・ＭＳ 明朝の文書が韓国語や中国語のフォントで描かれ、フォントを入れても直らない理由と直し方、自社のシステムに編集画面を組み込んで保存する手順、同じ key で古い版が出る罠、社内の生成AI（gemma4）に文書を読ませる方法をまとめました。</description>
     </item>
     <item>
       <title>Docspell 入門｜スキャン書類とメール添付を自動で取り込む書類管理を、日本語の画面で自社サーバーに</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-leantime-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>プロジェクト管理のオープンソース Leantime を自社のサーバーに Docker で立て、10〜30人の会社の案件管理を日本語の画面で回すまでを書いた電子書籍『Leantime 入門』の紹介です。v3.13.2 で本家の日本語訳を数え、70項目の差し込みで主要18画面の日本語の割合を94.6%から96.3%にしたこと、CSV 移行の落とし穴、別の場所へ戻して確かめたバックアップを、当社が確かめた範囲で書いています。</description>
-    </item>
-    <item>
-      <title>Alaveteli 入門｜情報公開請求の請求文と開示文書を公開するサイトを Docker で日本語化して立てる本</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-alaveteli-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-alaveteli-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>情報公開請求の請求文と回答を公開・検索できる英国発のオープンソース Alaveteli を、Docker で立てて日本語の画面で動かすまでを書いた電子書籍の紹介です。1,553項目のうち1,467項目を訳し、Ubuntu 22.04・Docker 28.4・Compose v2.39 で日本語の画面が出るのを確かめた記録をもとにしています。</description>
     </item>
   </channel>
 </rss>

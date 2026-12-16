@@ -23,6 +23,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 - [Nvidiaの対中輸出停止とWisdomTreeによるトークン化ETF市場の拡大 12-16](2026-12-16-ai-news-2.html)
 - [Nvidiaの対中輸出停止報道とNeuralwattによるAI推論効率の革新 12-16](2026-12-16-ai-news.html)
 - [Perplexityの350億ドル評価とOracle、NVIDIAが牽引するAIインフラ投資の最前線 12-15](2026-12-15-ai-news-4.html)
+- [ONLYOFFICE を日本語で使う｜游明朝やメイリオが中国語・韓国語のフォントになる罠と、保存・社内のAIまで実測](2026-12-16-onlyoffice-nihongo-font-dounyu-kit.html)
 - [n8n を日本語で使う｜Docker で立てて社内のAIで問い合わせを振り分け、Shift_JIS の CSV とバックアップの罠を実測](2026-12-15-n8n-nihongo-local-ai-dounyu-kit.html)
 - [Dify をローカルLLMで使う｜Ollama の gemma4 と日本語の RAG を Docker で実測（埋め込みモデルで当たりが倍違った）](2026-12-15-dify-local-llm-rag-nihongo-dounyu-kit.html)
 - [Perplexityの350億ドル評価とOracleのAI投資、そしてDeepSeekの衝撃 12-15](2026-12-15-ai-news-3.html)
