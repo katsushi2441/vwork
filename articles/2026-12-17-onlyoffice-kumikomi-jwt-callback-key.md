@@ -22,6 +22,10 @@ ONLYOFFICE Docs は、Word・Excel・PowerPoint の文書をブラウザで開�
 
 [![『ONLYOFFICE 入門』の表紙。Word・Excel を自社のサーバーで日本語のまま編集する](https://www.exdirect.net/mind/pub/onlyoffice/cover.jpg)](https://www.exdirect.net/mind/onlyoffice#ref=vibeblog-onlyoffice-kumikomi)
 
+同じ key の罠と nginx の罠を、Kurage が1分で話すショート動画にしました。
+
+[![Kurage の驚きのショート動画「保存したのに前の版」。机の上の本と、モニターの前でほっとする人の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/509a969ace81d042.jpg)](https://kurage.exbridge.jp/kuragev.php?id=509a969ace81d042#ref=vibeblog-onlyoffice-kumikomi)
+
 ## やりとりは3つだけ
 
 組み込みのやりとりは、次の3つです。
