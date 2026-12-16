@@ -153,6 +153,7 @@ Kurage 点検なら、設備1台ずつに貼り、点検する社員が撮り、
 この記事のコードは、公開しているソースコードで全体を読めます。
 
 - [電子書籍『AI駆動 QRコード業務システムの始め方』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/qr-system#ref=vibeblog-qr-system)：カメラ・QR の読み取り・写真の送信の作り方から、Kurage 点検の入れ方、ほかの業務への当てはめ方までをまとめた本です。
+- [本の中身と、どんな会社に向けた本かの紹介（X-Direct ブログ）](https://www.exdirect.net/guide/ai-kudo-qr-code-gyomu-system-hajimekata-kurage-tenken#ref=vibeblog-qr-system)：点検・貸出・棚卸しといった現場の記録に、この本をどう使うかを紹介した記事です。
 - [Kurage 点検の商品ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=5fa4d3eefd3be9c8#ref=vibeblog-qr-system)：設備点検のシステム Kurage 点検の商品ページです。
 - [Kurage 点検のデモ](https://proto.exbridge.jp/ktenken/#ref=vibeblog-qr-system)：QR を撮る画面・点検表・一覧・QRラベルの印刷を、ブラウザで試せます。
 - [Kurage 点検のソースコード（GitHub）](https://github.com/katsushi2441/ktenken)：本体の ktenken.php と、カメラの代わりの動画と大きな写真で通す試験が入っています。
