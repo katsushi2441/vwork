@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:55:48 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:29:26 +0000</lastBuildDate>
     <item>
       <title>Hugging Faceのtokenizers v1.0.0リリースとMeta・AdobeのAI・プラットフォーム動向 12-17</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-onlyoffice-kumikomi-jwt-callback-key.html</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
       <description>Word・Excel・PowerPoint をブラウザで編集できる ONLYOFFICE Docs（10.0.0.1）の編集画面を、社内の Web システムや文書管理に組み込むときのやりとりを確かめた記録です。JWT で署名する設定のいちばん小さい形、保存の知らせ（callbackUrl）で届いた status と返し方、同じ key で別のファイルを開くと中身が前の版になる罠、nginx の X-Forwarded-Host を $host にすると文書が読み込まれない罠をまとめました。電子書籍『ONLYOFFICE 入門』の第5章と第7章から抜き出した内容です。</description>
+    </item>
+    <item>
+      <title>OpenAIとAnthropicの安全基準への懸念とGoogleの新モデル「Titanium」の衝撃 12-17</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-3.html</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenAIとAnthropicが市場競争のために安全基準を妥協したとの疑惑や、Googleの新モデル「Titanium」によるサイバー防衛への活用など、最新のAI動向を解説します。またカナダのBill C-22等のニュースも網羅しています。</description>
     </item>
     <item>
       <title>n8n で CSV が文字化けする｜Shift_JIS の CSV を読む・書き出す Code ノードの見本（n8n 3.5.6 で実測）</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-freescout-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>問い合わせメールをチームで扱うオープンソースのヘルプデスク FreeScout を、共有レンタルサーバーに日本語で立てて使い始めるまでを書いた電子書籍『FreeScout 入門』の紹介です。FreeScout 1.8.236 を実際に入れ、実在のメールボックスから受信して会話になるまで確かめた記録から、公式の手順書に無い落とし穴10個と直し方を書いています。</description>
-    </item>
-    <item>
-      <title>n8n を日本語で使う｜Docker で立てて社内のAIで問い合わせを振り分け、Shift_JIS の CSV とバックアップの罠を実測</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-n8n-nihongo-local-ai-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-n8n-nihongo-local-ai-dounyu-kit.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>業務の自動化をつないで作るオープンソース n8n（3.5.6）を、日本語の画面と社内の生成AI（Ollama の gemma4）で動かした記録です。問い合わせ10件の振り分け、考えごとを止めると6倍速くなること、Shift_JIS の CSV が読めない・書けない問題と回避、認証情報がデータベースの中の鍵で暗号化されていて普通の書き出しでは移せない罠をまとめました。</description>
     </item>
   </channel>
 </rss>
