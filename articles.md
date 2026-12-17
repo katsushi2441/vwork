@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Theで読む：OpenAIとAnthropicの安全基準への疑念と、Googleの新型サイバーモデル「Titanium」の登場 12-17](2026-12-17-ai-news-4.html)
 - [OpenAIとAnthropicの安全基準への懸念とGoogleの新モデル「Titanium」の衝撃 12-17](2026-12-17-ai-news-3.html)
 - [MetaのAIグラスへのMuse導入と、Cognitionによるサイバーセキュリティ企業の買収 12-17](2026-12-17-ai-news-2.html)
 - [ONLYOFFICE の編集画面を自社システムに組み込む｜JWT の署名・保存の受け取り（callbackUrl）・同じ key で古い版が出る罠（10.0.0.1 で実測）](2026-12-17-onlyoffice-kumikomi-jwt-callback-key.html)
