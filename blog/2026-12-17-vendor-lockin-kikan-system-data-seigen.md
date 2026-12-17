@@ -140,7 +140,7 @@ ODBC は、どのデータベースにも同じ方法でつなぐための共通
 
 ## この考えを本にしています
 
-ここに書いたベンダーロックインの話と、エクスブリッジを創業した理由は、電子書籍『AIシステム基盤の作り方』の終章と第14章にも書きました。本は、書いている途中の下書きの版から X-Direct Kurage Mind で公開しています。
+ここに書いたベンダーロックインの話と、エクスブリッジを創業した理由は、電子書籍『AIシステム基盤の作り方』の終章と第15章にも書きました。本は、書いている途中の下書きの版から X-Direct Kurage Mind で公開しています。
 
 [![X-Direct Kurage Mind｜AIが読める電子書籍。本に書いた導入の手順を、AIが説明しながら一緒に進める（MCP対応・Claude Code で読める）](https://www.exdirect.net/mind/ogp.png)](https://www.exdirect.net/mind/#ref=vibeblog-vendor-lockin-banner)
 
