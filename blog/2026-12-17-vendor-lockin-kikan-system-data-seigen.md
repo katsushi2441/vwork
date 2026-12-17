@@ -138,6 +138,12 @@ ODBC は、どのデータベースにも同じ方法でつなぐための共通
 
 ソースコードがあれば、ほかの会社が作ったシステムでも、使った時間だけの精算で当社がシステム保守をお受けします。詳しくは [X-Direct Kurage 保守サービス](https://kappstore.exbridge.jp/helpdesk/#ref=vibeblog-vendor-lockin) をご覧ください。
 
+## この考えを本にしています
+
+ここに書いたベンダーロックインの話と、エクスブリッジを創業した理由は、電子書籍『AIシステム基盤の作り方』の終章と第14章にも書きました。本は、書いている途中の下書きの版から X-Direct Kurage Mind で公開しています。
+
+[![X-Direct Kurage Mind｜AIが読める電子書籍。本に書いた導入の手順を、AIが説明しながら一緒に進める（MCP対応・Claude Code で読める）](https://www.exdirect.net/mind/ogp.png)](https://www.exdirect.net/mind/#ref=vibeblog-vendor-lockin-banner)
+
 ## 関連する記事と本
 
 - [高いシステム保守料金を下げるには、中身を分けて数える](https://exbridge.jp/vibeblog/2026-12-17-nenkan-hoshu-ryokin-sageru-jikan-ticket.html#ref=vibeblog-vendor-lockin)：外注した Web システムの保守を、使う時間だけ買う形に切り替える考え方の記事です。
