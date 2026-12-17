@@ -22,6 +22,10 @@ ChatGPT や Perplexity に調べものを頼む人が増えて、答えの中に
 
 当社は、この順番で自社の電子書籍ストア X-Direct Kurage Mind と、通販サイト X-Direct に対策を入れてきました。その内容を、電子書籍[『AI検索に載るサイトの作り方 ― SEO・AEO・GEO（LLMO）で ChatGPT の答えに出る』](https://www.exdirect.net/mind/ai-search#ref=vibeblog-ai-search)にまとめています。この記事では、本の第2部と第3部から、コードの形と、なぜその形にしたのか、どう確かめているのかを書きます。
 
+AI検索に載るサイトの作り方を、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「AI検索に裏技なし」。夕方の事務所でノートパソコンに向かう人の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/8e58ddb5c6f57255.jpg)](https://kurage.exbridge.jp/kuragev.php?id=8e58ddb5c6f57255#ref=vibeblog-ai-search)
+
 ## 3つの言葉と、入れる順番
 
 最初に言葉をそろえておきます。SEO は、Google や Bing の検索にページが見つけられ、索引に入り、正しい題名と説明で出るようにすることです。AEO（回答エンジン最適化）は、AI や検索の答えの中で、そのページの文が答えとして引用されやすい書き方と構造にすることです。GEO（生成エンジン最適化）と LLMO は、ChatGPT・Perplexity・Gemini などの AI 検索に、サイトが読まれ、引用元として出るようにすることで、本ではこの2つを同じものとして「GEO（LLMO）」と書いています。
