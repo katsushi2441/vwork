@@ -6,13 +6,13 @@ title_blogger: "グループウェア オンプレミス 自社サーバー 構�
 seo_title: "グループウェアをオンプレミスで構築する（自社サーバー・PHP・データベースなし）"
 head_keyword: "グループウェア オンプレミス"
 description: "月額のグループウェア（SaaS）をやめて、自社サーバーにグループウェアを構築するときの設計と確かめ方です。置き換えたい会社と自社に合う業務アプリを作りたい会社の2つの入口、データベースを使わず JSON の台帳に flock で書く作りと「確かめるのも鍵の中」、読めない台帳を空で上書きしない理由、ログインの3方式と KVGWC_HD・Microsoft 365 のテナントID、発行したパスワードを URL に載せない作り、AI の窓口（MCP）を読むだけにする理由、Claude Code で作り変えるときに守らせることまで、Kurage Vibe Groupware のコードに沿って書きました。"
-tags: [グループウェア オンプレミス, グループウェア 自社サーバー, グループウェア 構築, PHP, データベースなし, Google Workspace, Microsoft 365, MCP, Kurage Vibe Groupware, AI駆動グループウェア]
+tags: [グループウェア オンプレミス, グループウェア 自社サーバー, グループウェア 構築, PHP, データベースなし, Google Workspace, MCP, Kurage Vibe Groupware, AI駆動グループウェア]
 date: 2026-12-17
 layout: default
 permalink: /blog/2026-12-17-groupware-on-premise-jisha-server-php.html
 pickup: [業務システムの事例]
-og_stat: "グループウェア オンプレミス"
-og_stat_label: "データベースなしの PHP で、自社サーバーに置く"
+og_stat: "グループウェア"
+og_stat_label: "オンプレミスで自社サーバーに置く"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
