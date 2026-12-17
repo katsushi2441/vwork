@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:40:20 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:41:52 +0000</lastBuildDate>
+    <item>
+      <title>SmolSwarmによる自己蒸留とAI安全性の課題：最先端モデルの検証を巡る議論 12-18</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news.html</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <description>SmolSwarmによる自己蒸留を用いたAIモデルの協調スキル学習や、最先端モデルへのアクセス制限に伴う安全性テストの課題を解説します。また、カナダのBill C-22におけるプライバシーリスクについても触れています。</description>
+    </item>
     <item>
       <title>Theで読む：OpenAIとAnthropicの安全基準への疑念と、Googleの新型サイバーモデル「Titanium」の登場 12-17</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-4.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-decap-cms-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>オープンソースの Decap CMS で、静的なホームページに日本語の管理画面を付け、GitHub ログインの中継を PHP 1枚で置くまでを解説した電子書籍『Decap CMS 入門』の紹介です。当社の xb4g.com で踏んだログインの不具合2つと直し方、確かめていないことの線引きまで書いています。</description>
-    </item>
-    <item>
-      <title>NocoDB 入門｜Excel の顧客・案件・備品台帳を社内の Web データベースに移す本（日本語化・Excel 取り込み・バックアップ）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-nocodb-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-nocodb-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>NocoDB 2026.10.1 を Docker で立て、Excel の顧客・案件・備品台帳を社員がブラウザで同時に使える台帳に移すまでを書いた電子書籍の紹介です。画面の日本語を数えて80.1%から97.8%にし、Excel の日付が数字になる・行が黙って落ちる取り込みの落とし穴と直し方、復元までを実測して書きました。</description>
     </item>
   </channel>
 </rss>

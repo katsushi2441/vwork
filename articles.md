@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [SmolSwarmによる自己蒸留とAI安全性の課題：最先端モデルの検証を巡る議論 12-18](2026-12-18-ai-news.html)
 - [Theで読む：OpenAIとAnthropicの安全基準への疑念と、Googleの新型サイバーモデル「Titanium」の登場 12-17](2026-12-17-ai-news-4.html)
 - [OpenAIとAnthropicの安全基準への懸念とGoogleの新モデル「Titanium」の衝撃 12-17](2026-12-17-ai-news-3.html)
 - [MetaのAIグラスへのMuse導入と、Cognitionによるサイバーセキュリティ企業の買収 12-17](2026-12-17-ai-news-2.html)
