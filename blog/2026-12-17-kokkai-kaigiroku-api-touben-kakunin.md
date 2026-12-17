@@ -22,6 +22,10 @@ X や報道で「大臣が委員会でこう答弁した」「その法案は否
 
 その作り方と、AI に会議録を引かせて人が原文で確かめる手順を、電子書籍[『AIで国会を読む ― 会議録で答弁・法案・財源を確かめる』](https://www.exdirect.net/mind/kokkai-ai#ref=vibeblog-kokkai-ai)にまとめています。この記事では、3つのシステムのコードの中から、なぜその形にしたのかとどう確かめているのかを書きます。
 
+会議録で答弁を確かめるとはどういうことかは、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「答弁は原文で」。図書館の机に積まれた会議録の頁が光になってノートパソコンへ流れ込む背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/951fd9087c576fb0.jpg)](https://kurage.exbridge.jp/kuragev.php?id=951fd9087c576fb0#ref=vibeblog-kokkai-ai)
+
 ## 会議録の API の3つの出口
 
 会議録の API は HTTP の GET で呼び、応答は XML か JSON（recordPacking=json）で返ります。手続きは要りません。出口は3つあり、使い分けがはっきりしています。
