@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 [Brain の情報商材と何が違うのか｜買う前と買ったあとに AI で中身を確かめられる電子書籍 Mind の作り](https://exbridge.jp/vibeblog/2026-12-18-brain-johoshozai-mind-ai-de-tashikameru.html#ref=vibeblog-brain-hanbai)
 
+この記事の要点は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「Brain のコンテンツ販売」。夜の机で原稿に赤ペンを入れる背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/c0d1a517ed1e9311.jpg)](https://kurage.exbridge.jp/kuragev.php?id=c0d1a517ed1e9311#ref=vibeblog-brain-hanbai)
+
 ## Brain で売る本を、Brain に出品してきた会社が書く
 
 当社は2026年8月から、私の Brain のアカウントで記事を出品してきました。8月だけで20本を超えます。中身は、当社が実際に入れて確かめたオープンソースの業務システムの構築の手順（DocuSeal の電子契約、EspoCRM の顧客管理など）、当社の業務システムの正規販売、経営者のための AI エージェント入門、集客を実際にやってみた記録です。
