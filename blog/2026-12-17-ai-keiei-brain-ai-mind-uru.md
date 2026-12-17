@@ -76,6 +76,8 @@ AI に「この会社は何のためにあるのか」を決めてもらうこ�
 
 [X-Direct Kurage Mind](https://www.exdirect.net/mind/#ref=vibeblog-mind-uru) は、そのための場所です。本を書き上げてから売るのではなく、書いている途中の下書きの版から公開し、その考えに共感した方に、クラウドファンディングのように応援価格で購入して本づくりを支えていただきます。著者はその応援を力に書き進め、読者の声を受けて版を重ねていきます。
 
+[![X-Direct Kurage Mind｜AIが読める電子書籍。本に書いた導入の手順を、AIが説明しながら一緒に進める（MCP対応・Claude Code で読める）](https://www.exdirect.net/mind/ogp.png)](https://www.exdirect.net/mind/#ref=vibeblog-mind-uru-banner)
+
 私自身も、電子書籍[『AIシステム基盤の作り方』](https://www.exdirect.net/mind/ai-kiban#ref=vibeblog-mind-uru)を、ここで下書きの版から書き進めています。今日の 0.21版では、終章に「なんのための基幹システムなのか」と、エクスブリッジを創業した理由を書き足しました。システムの作り方の本ですが、いちばん読んでほしいのは、この Mind のところです。
 
 経営者の Mind を本にして、ファンに応援してもらう。同じ仕組みを自社で持ちたい会社には、この電子書籍のストアのシステムを [Kurage Mind-Store](https://kappstore.exbridge.jp/app.php?id=100bc9bedef07a29#ref=vibeblog-mind-uru) として、Kurage App Store でお分けしています。
