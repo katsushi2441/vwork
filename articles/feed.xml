@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 21:54:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:06:12 +0000</lastBuildDate>
+    <item>
+      <title>DatasetteとBaseで読む：Mistralの最新モデル発表とGrokを巡る倫理的訴訟：AI開発の最前線 12-18</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news-3.html</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Mistral 5 NanoやFlashの最新モデル発表に加え、xAIのGrokに対する不適切な助言を巡る訴訟とAI倫理の課題を解説します。Keycloakの脆弱性やNVIDIA Nemotron 3.5を用いた技術動向も網羅しています。</description>
+    </item>
     <item>
       <title>Mistralの新型モデル投入と、中国へのGPU輸出を阻止する技術的制裁 12-18</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-openvpm-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>動物病院向けのオープンソースの電子カルテ OpenVPM を当社が日本語にした「OpenVPM 日本語版」を、自院のサーバーに Docker で立て、紙カルテを CSV で取り込み、毎日のバックアップを回すまでを書いた電子書籍の紹介です。本番用の構成で取り込みとバックアップの復元を確かめた記録をもとにしています。</description>
-    </item>
-    <item>
-      <title>広聴AI 入門｜アンケートやパブコメの意見をAPIキーなし・完全ローカルでAI分析する本（導入・gemma4:e4b・落とし穴11個）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-kouchou-ai-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-kouchou-ai-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>アンケートの自由記述やパブリックコメントを AI でグループ分けして地図とレポートにするオープンソース「広聴AI」を、OpenAI の API キーなしで自社の機械の中だけで動かすまでを書いた電子書籍『広聴AI 入門』の紹介です。GPU なしの4コアで400件が約104分、思考を止めないとレポートが作れない理由、踏んだ11の落とし穴と直し方を、当社が測った範囲で書いています。</description>
     </item>
   </channel>
 </rss>
