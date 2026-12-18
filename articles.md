@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Qwen4のLoRAアダプターとAIベンチマークの信頼性を巡る最新動向 12-19](2026-12-19-ai-news.html)
 - [Mistralの最新モデル発表と量子コンピュータに対するBitcoinの「Waystone」構想 12-18](2026-12-18-ai-news-4.html)
 - [DatasetteとBaseで読む：Mistralの最新モデル発表とGrokを巡る倫理的訴訟：AI開発の最前線 12-18](2026-12-18-ai-news-3.html)
 - [Mistralの新型モデル投入と、中国へのGPU輸出を阻止する技術的制裁 12-18](2026-12-18-ai-news-2.html)

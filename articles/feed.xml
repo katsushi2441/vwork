@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:16:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 15:41:05 +0000</lastBuildDate>
+    <item>
+      <title>Qwen4のLoRAアダプターとAIベンチマークの信頼性を巡る最新動向 12-19</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news.html</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Qwen4向けのharnessアダプターによる効率的なLoRA調整手法や、AIベンチマークの信頼性に関する批判的分析を解説します。また、Anna&#x27;s Archiveの重要性やドイツでのISPによるIPアドレス保持義務化の動向も紹介します。</description>
+    </item>
     <item>
       <title>DatasetteとBaseで読む：Mistralの最新モデル発表とGrokを巡る倫理的訴訟：AI開発の最前線 12-18</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news-3.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-2.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>PerplexityがNvidiaからの出資を含む350億ドルの企業価値評価で資金調達に成功しました。また、GoogleのGemini Agentの地域展開やOpenAIの新インターフェースSkydiveの発表など、最新のAI動向を解説します。</description>
-    </item>
-    <item>
-      <title>Vikunja 入門｜Todoist・Trello の代わりのタスク管理を自社サーバーで日本語で使う本（導入・設計・バックアップ）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-vikunja-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-vikunja-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>タスク管理のオープンソース Vikunja を自社のサーバーに Docker で立て、日本語の画面で社員に使ってもらうまでを書いた電子書籍『Vikunja 入門』の紹介です。v2.6.0 で日本語の翻訳を数えて残る英語の消し方を2つに分けたこと、部署と案件の2階層の設計、Todoist・Trello からの移行の落とし穴、公式イメージで動くバックアップのスクリプトを、確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>
