@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、本の中で例にした作りを技術の側から書きます。売上の額や本の売れた冊数は、本にもこの記事にも書いていません。
 
+「103万円の壁」が0件で「百三万円の壁」が510件になる話と、AI が読める本の話は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「AI時代に売れる本」。夜の机でノートと紙の束から光の粒が立ちのぼる背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/9ec5ccb25e0c265a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=9ec5ccb25e0c265a#ref=vibeblog-ai-jidai-content)
+
 ## ChatGPT は、会議録の API のデータで答えられるか
 
 本を作るきっかけは、「国会の会議録を API で取ってくる仕組みを作っても、ChatGPT はそのデータを使って答えられないのではないか」という問いでした。
