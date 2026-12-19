@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:01:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:23:50 +0000</lastBuildDate>
     <item>
       <title>OpenAIのライブビデオチャット対応とAnthropicを巡るAI開発速度の論争 12-19</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-2.html</link>
@@ -27,6 +27,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news.html</guid>
       <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
       <description>Qwen4向けのharnessアダプターによる効率的なLoRA調整手法や、AIベンチマークの信頼性に関する批判的分析を解説します。また、Anna&#x27;s Archiveの重要性やドイツでのISPによるIPアドレス保持義務化の動向も紹介します。</description>
+    </item>
+    <item>
+      <title>OpenAIのビデオチャット対応とGoogleのGemini Heliumなど、進化するAI技術の最前線 12-19</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-4.html</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenAIがChatGPTにライブビデオチャット機能を追加したほか、Googleは低遅延タスク向けの新モデルGemini Heliumを発表しました。EFFによるAI機能オフ要求やAnthropicの動向など、最新のAI技術動向を解説します。</description>
     </item>
     <item>
       <title>DatasetteとBaseで読む：Mistralの最新モデル発表とGrokを巡る倫理的訴訟：AI開発の最前線 12-18</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-anythingllm-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>社内の規程やマニュアルに日本語で出典付きで答えるAIを、オープンソースの AnythingLLM と社内の Ollama で持つまでを書いた電子書籍『AnythingLLM 入門』の紹介です。1.20.0 を gemma4 につなぎ、架空の会社の文書9件と35問で、埋め込み・区切り方・作り話・権限・バックアップを確かめて書きました。</description>
-    </item>
-    <item>
-      <title>Baserow 入門｜Excel の台帳を社内の Web データベースに移す（日本語化・Excel 取り込み・運用の本）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-baserow-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-baserow-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Excel の顧客・案件・備品の台帳を、オープンソースの Baserow で社内の Web データベースに移すまでを書いた電子書籍『Baserow 入門』の紹介です。2.4.1 を立てて、画面の98.4%を日本語にした手順と、Excel の取り込みで値が黙って空になる問題、バックアップを別の場所に46秒で戻した実測をまとめています。</description>
     </item>
   </channel>
 </rss>
