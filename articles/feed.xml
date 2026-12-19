@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:23:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:34:16 +0000</lastBuildDate>
+    <item>
+      <title>Wixのドメイン管理トラブルとHyloにおける監査不備による巨額損失の教訓 12-20</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news.html</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Wixでのドメイン所有権競合やアカウントロック問題、およびHyloで発生した監査不備による990万ドルの損失事例を解説します。レジストラのセキュリティ課題やDeFiにおけるリスク管理の重要性を学びます。</description>
+    </item>
     <item>
       <title>OpenAIのライブビデオチャット対応とAnthropicを巡るAI開発速度の論争 12-19</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-dify-local-llm-rag-nihongo-dounyu-kit.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>AI アプリを画面で組み立てるオープンソース Dify（1.21.0）を Docker で自社のサーバーに立て、Ollama の gemma4 と日本語の社内規程で問い合わせに答えさせた記録です。gemma4 の考えごとが答えに混ざる問題と止め方、日本語の文書検索で埋め込みモデルの当たりが 5/10 と 10/10 に分かれたこと、バックアップで索引が抜け落ちる罠をまとめました。</description>
-    </item>
-    <item>
-      <title>AnythingLLM 入門｜社内文書に日本語で答えるAIを、自社サーバーとローカルLLM（Ollama）で持つための本</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-anythingllm-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-anythingllm-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>社内の規程やマニュアルに日本語で出典付きで答えるAIを、オープンソースの AnythingLLM と社内の Ollama で持つまでを書いた電子書籍『AnythingLLM 入門』の紹介です。1.20.0 を gemma4 につなぎ、架空の会社の文書9件と35問で、埋め込み・区切り方・作り話・権限・バックアップを確かめて書きました。</description>
     </item>
   </channel>
 </rss>

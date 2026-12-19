@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Wixのドメイン管理トラブルとHyloにおける監査不備による巨額損失の教訓 12-20](2026-12-20-ai-news.html)
 - [OpenAIのビデオチャット対応とGoogleのGemini Heliumなど、進化するAI技術の最前線 12-19](2026-12-19-ai-news-4.html)
 - [OpenAIのライブビデオチャット導入とGoogleへのAI機能制限要求など、最新AI動向まとめ 12-19](2026-12-19-ai-news-3.html)
 - [OpenAIのライブビデオチャット対応とAnthropicを巡るAI開発速度の論争 12-19](2026-12-19-ai-news-2.html)
