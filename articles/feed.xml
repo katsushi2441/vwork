@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:50:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:01:03 +0000</lastBuildDate>
     <item>
       <title>OpenAIのライブビデオチャット対応とAnthropicを巡るAI開発速度の論争 12-19</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-2.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-2.html</guid>
       <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenAIがChatGPTにライブビデオチャット機能を導入し、リアルタイムな視覚情報の共有が可能になりました。また、Qwen4向けLoRAアダプターの公開や、Anthropicとウォール街の間で生じるAI開発速度を巡る論争についても解説します。</description>
+    </item>
+    <item>
+      <title>OpenAIのライブビデオチャット導入とGoogleへのAI機能制限要求など、最新AI動向まとめ 12-19</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-3.html</guid>
+      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenAIがChatGPTにライブビデオチャット機能を追加したほか、MetaのMuse Glimmer 1.5公開やEFFによるGoogleへのAI機能制限要求など、最新のAI動向をまとめました。Anthropicの開発姿勢についても解説します。</description>
     </item>
     <item>
       <title>Qwen4のLoRAアダプターとAIベンチマークの信頼性を巡る最新動向 12-19</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-baserow-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>Excel の顧客・案件・備品の台帳を、オープンソースの Baserow で社内の Web データベースに移すまでを書いた電子書籍『Baserow 入門』の紹介です。2.4.1 を立てて、画面の98.4%を日本語にした手順と、Excel の取り込みで値が黙って空になる問題、バックアップを別の場所に46秒で戻した実測をまとめています。</description>
-    </item>
-    <item>
-      <title>Budibase 入門｜申請・承認の社内アプリを自社サーバーで作る本（日本語の画面・Excel の取り込み・落ち続けない設定）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-budibase-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-budibase-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>ローコードのオープンソース Budibase を自社のサーバーに Docker で立て、社員が日本語の画面で申請し、承認者が承認・差戻しするところまでを書いた電子書籍『Budibase 入門』の紹介です。v3.50.0 で本体が18秒ごとに落ち続ける設定の穴、11人目のログインで全員が締め出される件、Excel の取り込みで「3,000,000」が「3」になる件と直し方を、実際に確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>

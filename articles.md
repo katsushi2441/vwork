@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [OpenAIのライブビデオチャット導入とGoogleへのAI機能制限要求など、最新AI動向まとめ 12-19](2026-12-19-ai-news-3.html)
 - [OpenAIのライブビデオチャット対応とAnthropicを巡るAI開発速度の論争 12-19](2026-12-19-ai-news-2.html)
 - [Qwen4のLoRAアダプターとAIベンチマークの信頼性を巡る最新動向 12-19](2026-12-19-ai-news.html)
 - [Mistralの最新モデル発表と量子コンピュータに対するBitcoinの「Waystone」構想 12-18](2026-12-18-ai-news-4.html)
