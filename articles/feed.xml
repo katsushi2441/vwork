@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 21:44:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:55:52 +0000</lastBuildDate>
     <item>
       <title>AnthropicのClaudeとAI安全性の境界：規制か、戦略的優位性か 12-20</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news.html</guid>
       <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
       <description>Wixでのドメイン所有権競合やアカウントロック問題、およびHyloで発生した監査不備による990万ドルの損失事例を解説します。レジストラのセキュリティ課題やDeFiにおけるリスク管理の重要性を学びます。</description>
+    </item>
+    <item>
+      <title>AnthropicのOpus 5.5における制限とClaude APIコスト最適化の動向 12-20</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news-3.html</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Claude APIの高額な料金を抑えるためのコスト最適化戦略や、Opus 5.5における生物学関連コードの実行制限の実態を解説します。また、FAAでのAI導入による混乱やエンジニアと人文学者の認識の乖離についても紹介します。</description>
     </item>
     <item>
       <title>OpenAIのライブビデオチャット対応とAnthropicを巡るAI開発速度の論争 12-19</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ohif-orthanc-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>ブラウザで動く DICOM ビューア OHIF Viewer と画像サーバー Orthanc を、院内のサーバー1台に Docker Compose で立てる電子書籍『OHIF Viewer＋Orthanc 入門』の紹介です。v3.13.15 で本家の日本語が665語中63語だったこと、日本語にした仕組み、公開データの CT・MRI で3断面と長さの計測を確かめたこと、バックアップを空の Orthanc に戻して385枚が戻ったことを、当社が確かめた範囲で書いています。</description>
-    </item>
-    <item>
-      <title>paperless-ngx 入門｜日本語の請求書・契約書を自社サーバーで検索できる形に貯める本（導入・日本語OCR・自動分類）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-paperless-ngx-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-paperless-ngx-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>文書管理のオープンソース paperless-ngx を自社のサーバーに Docker で立て、日本語の請求書・契約書を検索できる形で貯めるまでを書いた電子書籍『paperless-ngx 入門』の紹介です。日本語の OCR に要る3つの設定、jpn+eng で見出しの「請求書」が「Ake」に化ける件、ページ分割6で罫線のある請求書の正答率が91.7%から60.0%に落ちる件、自動分類を正規表現で当てる書き方を、当社が実機で測った範囲で書いています。</description>
     </item>
   </channel>
 </rss>
