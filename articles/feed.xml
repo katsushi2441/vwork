@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:39:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:49:15 +0000</lastBuildDate>
     <item>
       <title>TypeScriptのContent Mapper APIとAnthropicへのアクセス制限：開発者が向き合う最新技術動向 12-21</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news.html</guid>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
       <description>TypeScriptの新機能「Content Mapper API」によるデータ構造の型安全性向上と、AnthropicなどのAIクローラーを遮断する技術的手段について解説します。複雑なデータ変換のエラー防止や著作権保護の最新動向を紹介します。</description>
+    </item>
+    <item>
+      <title>Senateで読む：米上院が新チップ輸出規制を可決、半導体業界と国際技術貿易に与える影響 12-21</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news-2.html</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+      <description>米上院で新たな半導体チップ輸出規制が可決されました。この動きは国際的なテクノロジー貿易に多大な影響を与えることが予想されます。あわせてHacker Newsで議論されている2027年に向けた技術や社会への予測についても紹介します。</description>
     </item>
     <item>
       <title>AnthropicのClaudeとAI安全性の境界：規制か、戦略的優位性か 12-20</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-planka-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>カンバンのオープンソース Planka を自社のサーバーに Docker で立て、日本語の画面で社員に使ってもらうまでを書いた電子書籍『Planka 入門』の紹介です。BASE_URL の食い違いで画面が真っ白になる落とし穴、翻訳率約88%（483項目中427）、Trello からの取り込みで入るもの・入らないもの、バックアップを別の環境に戻して確かめた手順を、当社が実際に確かめた範囲で書いています。</description>
-    </item>
-    <item>
-      <title>FixMyStreet 入門｜道路の穴・不法投棄を住民が地図で通報する仕組みを、日本語と日本の市区町村の境界で立てる本</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-fixmystreet-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-fixmystreet-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>道路の穴や不法投棄、切れた街灯を住民が地図と写真で通報するオープンソース「FixMyStreet」を、Docker で立て、日本語の画面と日本の市区町村・区の境界で受け付けられるようにするまでを解説した電子書籍『FixMyStreet 入門』の紹介です。画面の文言1,456件のうち1,409件を訳し、名古屋市の地図で通報フォームが動くところまで確かめて書いています。</description>
     </item>
   </channel>
 </rss>

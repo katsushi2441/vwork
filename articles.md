@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Senateで読む：米上院が新チップ輸出規制を可決、半導体業界と国際技術貿易に与える影響 12-21](2026-12-21-ai-news-2.html)
 - [TypeScriptのContent Mapper APIとAnthropicへのアクセス制限：開発者が向き合う最新技術動向 12-21](2026-12-21-ai-news.html)
 - [Birch-Swinnerton-Dyer予想の進展とOpus 5.5に見るAIの制約問題 12-20](2026-12-20-ai-news-4.html)
 - [AnthropicのOpus 5.5における制限とClaude APIコスト最適化の動向 12-20](2026-12-20-ai-news-3.html)
