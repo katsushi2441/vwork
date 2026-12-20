@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 なお、この記事も本も、Stray Kids・JYP エンターテインメント（以下、JYP）・ほかの事務所とは関係がなく、公認でも監修でもありません。Stray Kids は JYP の所属です（2024年7月18日 Korea Herald の記事。[Stray Kids の8人が JYP との契約を更新した記事](https://www.koreaherald.com/view.php?ud=20240718050664)）。
 
+この記事の要点は、Kurage が1分足らずで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「伸びたのは曲じゃない」。夜の自宅の音楽スタジオの背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/4ee65f9d610aaa1e.jpg)](https://kurage.exbridge.jp/kuragev.php?id=4ee65f9d610aaa1e#ref=vibeblog-kpopai)
+
 ## 2026年1月にしたこと
 
 AIRadio は、キーワードを入れるとニュースを集め、ローカルで動かしている AI がラジオの台本を書き、それを読み上げるシステムです。リポジトリの最初のコミットは2026年1月12日で、番組の記録は1月11日から残っています。1月15日にキーワード「スキズ」（日本のファンが使う Stray Kids の呼び方です）で「AI時代における Stray Kids の生存戦略」という回を作り、16日に ATEEZ、17日に aespa の回を作りました。こうした番組の一部を動画にして、YouTube のショートに上げています。
