@@ -11,8 +11,8 @@ date: 2026-12-21
 layout: default
 permalink: /blog/2026-12-21-ishiwata-jizen-chousa-houkoku-csv-jouken-shiken-php-sqlite.html
 pickup: [業務システムの事例]
-og_stat: "石綿事前調査結果報告システム"
-og_stat_label: "に入れる値を自社の台帳から作る（送信はしない）"
+og_stat: "石綿 事前調査"
+og_stat_label: "結果報告システムに入れる値を、自社の台帳から作る（送信はしない）"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
