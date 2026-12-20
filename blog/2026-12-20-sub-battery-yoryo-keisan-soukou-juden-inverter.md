@@ -135,8 +135,13 @@ W×時間だけなら 530Wh で、12V で割ると約44Ah です。効率と待�
 
 システムの開発で、要件を書いた文書を AI に渡して作業を進めるときと同じ考え方です。判断の目安と確かめ方が文書に書いてあれば、AI はその範囲で手を動かし、書いていないことは聞き返してきます。どの機器をどう組むかを決めるのは使う人で、取り付けの安全は取扱説明書と専門家に従う、という線も本の中で引いています。
 
+インバーターの入力側にスイッチを入れると壊れることがある、という話は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「手前のスイッチで故障」。夜の森に停めたキャンピングバンの、明かりのついた車内を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/59acd801b32e424d.jpg)](https://kurage.exbridge.jp/kuragev.php?id=59acd801b32e424d#ref=vibeblog-sub-battery)
+
 ## 本と商品
 
 - [電子書籍『サブバッテリーの組み方』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/sub-battery#ref=vibeblog-sub-battery)：使う電気を数える、機器を選ぶ、つないで充電する、確かめて使い続ける、の4つの段で書いた本です。下書きの版から購入（応援）して読めます。
 - [X-Direct の電菱（DENRYO）の商品](https://www.exdirect.net/maker/denryo#ref=vibeblog-sub-battery)：正弦波インバーター（GD・SP・TS）、ディープサイクルバッテリー（JC・PVX）、充電器など。
 - [X-Direct の未来舎（PowerTite）の商品](https://www.exdirect.net/maker/powertite#ref=vibeblog-sub-battery)：正弦波インバーター（FI-S・FI-SQ）、走行充電器、バッテリーアイソレーター、DC-DC コンバーター、商用電源切換器など。
+- [X-Direct ブログの本の紹介](https://www.exdirect.net/guide/sub-battery-kumikata-denshi-shoseki#ref=vibeblog-sub-battery)：車中泊・キャンピングカー・作業車でサブバッテリーを組む人に向けて、本の中身と組み合わせ例をまとめた記事です。
