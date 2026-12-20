@@ -22,6 +22,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 4つのシステムそれぞれの作りは、先に記事にしています。法令の一覧を e-Gov の条文から作った話は[化学物質管理台帳の記事](https://exbridge.jp/vibeblog/2026-12-20-kagaku-busshitsu-ichiran-egov-shougou-php-sqlite.html#ref=vibeblog-kagaku-kanri)、年間取扱量の計算は[PRTR の記事](https://exbridge.jp/vibeblog/2026-12-20-prtr-nenkan-toriatsukairyou-keisan-php-sqlite.html#ref=vibeblog-kagaku-kanri)、倍数の計算は[指定数量の記事](https://exbridge.jp/vibeblog/2026-12-20-shitei-suuryou-baisuu-keisan-php-sqlite.html#ref=vibeblog-kagaku-kanri)、機器のファイルの読み方は[分析データの記事](https://exbridge.jp/vibeblog/2026-12-17-bunseki-data-kanri-gcms-hplc-sem-eds.html#ref=vibeblog-kagaku-kanri)です。ここでは、その4つを並べたときの話をします。
 
+1枚の SDS を3つの法令がどう読むかは、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「1枚のSDSに3つの法令」。明るい事務所でバインダーを片づけてノートPCの表を見る人の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/6457fa8615741116.jpg)](https://kurage.exbridge.jp/kuragev.php?id=6457fa8615741116#ref=vibeblog-kagaku-kanri)
+
 なお、4つのシステムも本も、物質の性質や有害性の説明、GHS の分類、リスクの数値の計算は扱いません。事務・記録・届出・台帳の話に絞っています。
 
 ## 4つに分けた理由：法令ごとに問いが違う
