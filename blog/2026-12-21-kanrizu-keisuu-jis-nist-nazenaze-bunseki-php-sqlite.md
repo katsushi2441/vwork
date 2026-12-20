@@ -12,7 +12,7 @@ layout: default
 permalink: /blog/2026-12-21-kanrizu-keisuu-jis-nist-nazenaze-bunseki-php-sqlite.html
 pickup: [業務システムの事例]
 og_stat: "管理図"
-og_stat_label: "係数を JIS と突き合わせた、なぜなぜ分析の台帳システム"
+og_stat_label: "係数を JIS と突き合わせた品質の台帳システム"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
@@ -23,6 +23,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 そこで、不適合の受付から是正処置報告書の印刷までを1つの台帳で扱うシステム「Kurage 是正処置・なぜなぜ分析台帳」を作りました。この記事では、管理図の計算をどう確かめたか、異常判定のルールをどう実装したか、特性要因図をどう描いたか、そして何をシステムに入れないと決めたかを、コードに沿って書きます。なぜなぜ分析の進め方や是正処置報告書に残す項目を実務の順に知りたい方は、X-Direct ブログの[「なぜなぜ分析のやり方と是正処置報告書」](https://www.exdirect.net/guide/nazenaze-bunseki-yarikata-zesei-shochi-houkokusho-tokusei-youinzu-8d#ref=vibeblog-zesei)をご覧ください。
 
 先にお断りしておくと、このシステムは根本原因や処置の良し悪し、工程が異常かどうかを判定しません。管理図に付く印は原因を調べるきっかけで、原因を決め、処置を選ぶのは人です。
+
+管理図の係数が NIST の表と JIS Z 9020-2 の原案で1つだけ違った話を、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「係数が1つだけ違う」。明るい工場で部品を光にかざす品質の担当者の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/cc82d2ee5075ef34.jpg)](https://kurage.exbridge.jp/kuragev.php?id=cc82d2ee5075ef34#ref=vibeblog-zesei)
 
 ## 管理図の係数は、NIST の表から写して JIS の原案と突き合わせる
 
