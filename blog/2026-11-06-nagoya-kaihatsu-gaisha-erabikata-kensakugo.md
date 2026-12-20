@@ -70,7 +70,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 [システム開発 名古屋](https://exbridge.jp/system-kaihatsu-nagoya.html#ref=vibeblog-nagoya-erabikata) には、頼み方を8つ並べ、それぞれの料金を書きました。
 
-- すぐ使える業務アプリを買う（[Kurage App Store](https://kappstore.exbridge.jp/#ref=vibeblog-nagoya-erabikata)・税込55,000円から・買い切り）
+- すぐ使える業務アプリを買う（[Kurage App Store](https://kappstore.exbridge.jp/#ref=vibeblog-nagoya-erabikata)・税込99,000円から・買い切り）
 - 買ったアプリを自社仕様に変える（[バイブカスタマイズ](https://kurage.exbridge.jp/vibe-customize.html#ref=vibeblog-nagoya-erabikata)・1回 税込110,000円）
 - オープンソースを自社仕様にして入れる（[バイブOSS](https://kurage.exbridge.jp/vibe-oss.html#ref=vibeblog-nagoya-erabikata)・税込110,000円・合計10時間以内）
 - 要件を送って業務システムを作ってもらう（[業務システム開発](https://exbridge.jp/gyomu-system-kaihatsu.html#ref=vibeblog-nagoya-erabikata)・税別15〜20万円・最短4営業日）

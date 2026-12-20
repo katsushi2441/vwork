@@ -56,7 +56,7 @@ head_keyword: "コンテンツ制作 AI"
 
 ## 自社サーバーに置きたい方へ
 
-同じ仕組みを自社サーバーで動かせる買い切り版（各 税込55,000円・ソース同梱・MIT）を Kurage App Store で販売しています。不動産・建設の物件調査や、BCPの拠点リスク整理に使われる想定です。
+同じ仕組みを自社サーバーで動かせる買い切り版（各 税込110,000円・ソース同梱・MIT）を Kurage App Store で販売しています。不動産・建設の物件調査や、BCPの拠点リスク整理に使われる想定です。
 
 - [土砂災害ハザードマップ 買い切り版](https://kappstore.exbridge.jp/app.php?id=02b945f9c87c9d86&ref=vwork-3formats)
 - [津波浸水想定マップ 買い切り版](https://kappstore.exbridge.jp/app.php?id=86b85a63bc426575&ref=vwork-3formats)

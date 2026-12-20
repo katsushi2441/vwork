@@ -49,7 +49,7 @@ head_keyword: "業務システム 開発"
 
 ## 1本目は「領収書をメールで送るシステム」
 
-**[領収書メール送信システム（kinvoice）＋ VWork教材](https://kappstore.exbridge.jp/)** — 55,000円（税込）
+**[領収書メール送信システム（kinvoice）＋ VWork教材](https://kappstore.exbridge.jp/)** — 110,000円（税込）
 
 領収書をPDFで発行して、ダウンロードURLをお客様へメールで送ります。データベース不要、外部ライブラリ不要。PHPが動くレンタルサーバーがあれば、FTPで上げるだけで動きます。
 

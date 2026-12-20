@@ -10,7 +10,7 @@ head_keyword: "システム開発 売り方"
 
 今日から、当社の予約・受付システム [kreserve](https://kappstore.exbridge.jp/app.php?id=362c94ab4e1384f2&ref=vwork) の商品ページに、こういう表を置きました。
 
-1. **完成品を買う**（55,000円）——即ダウンロード、ソースコード付き
+1. **完成品を買う**（110,000円）——即ダウンロード、ソースコード付き
 2. **開発手順書を買って、自分で作る**（同じく55,000円）——[Brainで販売する完全ガイド](https://brain-market.com/u/bittensorman/a/b3MzMxYjMgoTZsNWa0JXY)。環境構築からデプロイまで、コピペで使う開発プロンプト12本付き
 3. **自社仕様に作ってもらう**（110,000円税込）——[バイブプロトタイピング](https://kurage.exbridge.jp/vibe-prototype.html?ref=vwork)で当社が開発、最短1営業日でデモ
 
@@ -52,7 +52,7 @@ Kurage App Storeの商品データに `guide_url` というフィールドを1�
 
 **関連リンク**
 
-- 完成品: [kreserve（Kurage App Store・55,000円）](https://kappstore.exbridge.jp/app.php?id=362c94ab4e1384f2&ref=vwork) ／ [無料デモ](https://proto.exbridge.jp/kreserve/?ref=vwork)
+- 完成品: [kreserve（Kurage App Store・110,000円）](https://kappstore.exbridge.jp/app.php?id=362c94ab4e1384f2&ref=vwork) ／ [無料デモ](https://proto.exbridge.jp/kreserve/?ref=vwork)
 - 手順書: [kreserve開発手順書（Brain・55,000円）](https://brain-market.com/u/bittensorman/a/b3MzMxYjMgoTZsNWa0JXY)
 - オーダーメイド: [バイブプロトタイピング（110,000円税込）](https://kurage.exbridge.jp/vibe-prototype.html?ref=vwork)
 - 予約管理の悩みから読む: [予約管理をラクにする方法7選](https://kurage.exbridge.jp/yoyaku-kanri-rakuni.php?ref=vwork)

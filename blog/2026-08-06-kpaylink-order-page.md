@@ -69,7 +69,7 @@ kpaylink は、机上で設計した商品ではありません。**当社が実
 
 - **コード**: [GitHub](https://github.com/katsushi2441/kpaylink)（MIT・無償）
 - **デモ**: <https://proto.exbridge.jp/kpaylink/>（ログイン不要・決済は行われません）
-- **有償パッケージ**: **[Kurage App Store](https://kappstore.exbridge.jp/)** で 55,000円（税込）
+- **有償パッケージ**: **[Kurage App Store](https://kappstore.exbridge.jp/)** で 110,000円（税込）
 
 有償版には、AIに渡すだけで設置が進む手順書（CLAUDE.md / AGENTS.md / INSTALL.md）、設計判断の解説、商品差し替え・複数商品展開・管理画面追加の練習問題、そしてAIと仕事を進める作法をまとめた **VWorkフレームワーク**一式を同梱しています。設置の所要は15分ほどです。
 

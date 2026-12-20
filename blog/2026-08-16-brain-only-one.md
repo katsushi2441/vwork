@@ -38,12 +38,12 @@ AIエージェントの登場で、この構造は壊せるようになりまし
 
 当社がこの1〜2週間で公開してきたものは、全部この一枚の絵の部品です。
 
-- **[Kurage App Store](https://kappstore.exbridge.jp/?ref=vwork)** — 買い切り55,000円の業務アプリを販売。**出品は誰でも無料**で、作った人の売り場になります
+- **[Kurage App Store](https://kappstore.exbridge.jp/?ref=vwork)** — 買い切り110,000円の業務アプリを販売。**出品は誰でも無料**で、作った人の売り場になります
 - **[開発手順書（Brain・完成品と同価格）](https://brain-market.com/u/bittensorman/a/b3MzMxYjMgoTZsNWa0JXY)** — 「作り方」に完成品と同じ値段を付ける実験。[klchatbot編](https://brain-market.com/u/bittensorman/a/b1EDNxYjMgoTZsNWa0JXY)も
 - **[販売代理店制度](https://kurage.exbridge.jp/reseller.html?ref=vwork)** — 作らない人は紹介で参加（成果報酬最大30%）
 - そして今回の新作、**[AIで業務アプリを作って稼ぐ副業の始め方（Brain・先行価格4,980円）](https://brain-market.com/u/bittensorman/a/b5EDNxYjMgoTZsNWa0JXY)** — 全体の地図です。何を作るか・どう作るか・どこで売るか・宣伝の実践知（投稿テンプレ付き）・作らずに紹介で始める道まで、実際に回っている仕組みの中身を公開しました
 
-エンジニアがこの教材で参入し、業務アプリを作り、ストアで売り、中小企業が55,000円でIT化する——**「エンジニアの副業」と「中小企業のIT化」を同じ仕組みで解決する**のが、この事業の設計図です。
+エンジニアがこの教材で参入し、業務アプリを作り、ストアで売り、中小企業が110,000円でIT化する——**「エンジニアの副業」と「中小企業のIT化」を同じ仕組みで解決する**のが、この事業の設計図です。
 
 ## 正直な現在地
 

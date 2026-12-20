@@ -1,6 +1,6 @@
 ---
 title: "phpMyAdminを社内に置かない——見せる表・列・操作を宣言するDB管理ツールと、その入手経路4つ"
-description: "「担当者にDBを直させたいがphpMyAdminは渡せない」「AIエージェントにDBを触らせたいが全権限は渡したくない」は同じ問題です。万能な道具に制限をかけるのではなく、最初から宣言した範囲だけの道具にしました。ブラウザ・コマンド・API・MCPの4つの入口が同じ宣言を通る設計と、無料のGitHub・5,500円の手順書・55,000円の買い切り製品・11万円の開発代行という入手経路を仕分けします。"
+description: "「担当者にDBを直させたいがphpMyAdminは渡せない」「AIエージェントにDBを触らせたいが全権限は渡したくない」は同じ問題です。万能な道具に制限をかけるのではなく、最初から宣言した範囲だけの道具にしました。ブラウザ・コマンド・API・MCPの4つの入口が同じ宣言を通る設計と、無料のGitHub・5,500円の手順書・110,000円の買い切り製品・11万円の開発代行という入手経路を仕分けします。"
 title_aixsns: "phpMyAdminを社内に置かずにDBを触らせる方法。見せる表・列・操作を宣言するDB管理ツールを作りました。人もAIエージェントも同じ制限を通ります"
 title_hatena: "phpMyAdminを社内に置かない——宣言した範囲だけを人にもAIにも触らせるDB管理ツールの設計"
 title_blogger: "DBの全権限を渡さずに担当者とAIに編集させる——宣言型DB管理ツールという解き方"
@@ -75,11 +75,11 @@ MCPサーバーの作り方そのものを知りたい方向けの教材です�
 
 - [Claude Code×MCPで業務自動化する構築手順（Brain・5,500円）](https://brain-market.com/u/bittensorman/a/bwUTMzYjMgoTZsNWa0JXY)
 
-### 経路3: 製品として買う 55,000円（買い切り）
+### 経路3: 製品として買う 110,000円（買い切り）
 
 手順書・AI用指示書・MCPサーバー同梱のzipが届きます。月額はありません。MITなので改変・商用利用・再販も自由です。
 
-- [Kurage DB Agent（Kurage App Store・55,000円）](https://kappstore.exbridge.jp/app.php?id=719429354f079793)
+- [Kurage DB Agent（Kurage App Store・110,000円）](https://kappstore.exbridge.jp/app.php?id=719429354f079793)
 - [設置と権限設計の全手順（Brain・正規販売記事）](https://brain-market.com/u/bittensorman/a/byUTMzYjMgoTZsNWa0JXY)
 
 ### 経路4: 自社の要件に合わせて作ってもらう 110,000円〜

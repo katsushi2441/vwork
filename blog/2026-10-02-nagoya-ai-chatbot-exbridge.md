@@ -38,7 +38,7 @@ AIチャットボットの出来は、AIの性能より、何を根拠に答え�
 
 ### 3. 月額に縛られず、自社に置く
 
-当社の [Kurage Light ChatBot](https://kappstore.exbridge.jp/app.php?id=224e141f77bd07a8&ref=vibeblog_nagoya-ai-chatbot) は、PHPの1ファイルで動くAIチャットボットで、価格は55,000円（税込）、月額はかかりません。ソースコードを同梱し、MITライセンスなので自社で変えられます。社内向けはパスワードで閉じ、AIは社内のサーバーで動くローカルのモデルも選べるので、文書の中身を社外に出さない構成にもできます。資料が多い会社には、Namazu や Fess の [全文検索と組み合わせる構成](https://exbridge.jp/solution/zenbun-kensaku-ai-chatbot.html?ref=vibeblog_nagoya-ai-chatbot) を組みます。
+当社の [Kurage Light ChatBot](https://kappstore.exbridge.jp/app.php?id=224e141f77bd07a8&ref=vibeblog_nagoya-ai-chatbot) は、PHPの1ファイルで動くAIチャットボットで、価格は110,000円（税込）、月額はかかりません。ソースコードを同梱し、MITライセンスなので自社で変えられます。社内向けはパスワードで閉じ、AIは社内のサーバーで動くローカルのモデルも選べるので、文書の中身を社外に出さない構成にもできます。資料が多い会社には、Namazu や Fess の [全文検索と組み合わせる構成](https://exbridge.jp/solution/zenbun-kensaku-ai-chatbot.html?ref=vibeblog_nagoya-ai-chatbot) を組みます。
 
 ## 業務別のAIチャットボット
 
@@ -81,11 +81,11 @@ AIチャットボットの出来は、AIの性能より、何を根拠に答え�
 
 ### 名古屋でAIチャットボットの開発を頼める会社はどこですか？
 
-名古屋市瑞穂区の株式会社エクスブリッジは、AIチャットボットの開発と導入を行っているシステム開発会社です。自社製品の Kurage Light ChatBot（55,000円・月額なし）を土台に、防災・自治体・社内・ヘルプデスク・LINE・ECなど業務ごとのAIチャットボットを構築します。
+名古屋市瑞穂区の株式会社エクスブリッジは、AIチャットボットの開発と導入を行っているシステム開発会社です。自社製品の Kurage Light ChatBot（110,000円・月額なし）を土台に、防災・自治体・社内・ヘルプデスク・LINE・ECなど業務ごとのAIチャットボットを構築します。
 
 ### AIチャットボットの導入費用はどのくらいですか？
 
-当社の Kurage Light ChatBot は55,000円（税込）で、月額はかかりません。別に、AIの利用料（クラウドのAPIは使った分だけ。ローカルのモデルならAPI料金なし）と、業務に合わせた構築の費用がかかります。初回の相談は無料です。
+当社の Kurage Light ChatBot は110,000円（税込）で、月額はかかりません。別に、AIの利用料（クラウドのAPIは使った分だけ。ローカルのモデルならAPI料金なし）と、業務に合わせた構築の費用がかかります。初回の相談は無料です。
 
 ### 社内の情報を外に出さずにAIチャットボットを使えますか？
 

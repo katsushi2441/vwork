@@ -48,7 +48,7 @@ Muse Glimmerはnoteの急上昇キーワードで、記事は409本ありまし�
 
 ジモティーの減衰は事前の仮説どおりでした。新着枠は「一度だけ無料でもらえる広告枠」なので、大作1本より刻んで出し続ける運用が正解です。
 
-もうひとつ面白い観測がありました。[業務システム一覧](https://kurage.exbridge.jp/gyomu-system-ichiran.php?ref=vwork)を**1人で7回**行き来した訪問者がいます。買い切り55,000円のアプリを見比べる「濃い回遊者」は確実に存在します。カタログの見せ方はまだ磨く余地があります。
+もうひとつ面白い観測がありました。[業務システム一覧](https://kurage.exbridge.jp/gyomu-system-ichiran.php?ref=vwork)を**1人で7回**行き来した訪問者がいます。買い切り110,000円のアプリを見比べる「濃い回遊者」は確実に存在します。カタログの見せ方はまだ磨く余地があります。
 
 ## 考察③：ボトルネックが「最後の一歩」に移った
 
@@ -77,7 +77,7 @@ Muse Glimmerはnoteの急上昇キーワードで、記事は409本ありまし�
 
 **この実験で売っているもの・入口**
 
-- 買い切り55,000円の業務アプリ：[Kurage App Store](https://kappstore.exbridge.jp/?ref=vwork)（[社内グループウェア](https://kurage.exbridge.jp/groupware-kaikiri.php?ref=vwork)・[Simplenote型メモ](https://kurage.exbridge.jp/simplenote-daitai.php?ref=vwork)など13本）
+- 買い切り110,000円の業務アプリ：[Kurage App Store](https://kappstore.exbridge.jp/?ref=vwork)（[社内グループウェア](https://kurage.exbridge.jp/groupware-kaikiri.php?ref=vwork)・[Simplenote型メモ](https://kurage.exbridge.jp/simplenote-daitai.php?ref=vwork)など13本）
 - 自社仕様で作ってほしい方：[バイブプロトタイピング（110,000円税込〜・最短1営業日で動くデモ）](https://kurage.exbridge.jp/vibe-prototype.html?ref=vwork)
 - 一緒に売っていただける方：[販売代理店のご案内](https://kurage.exbridge.jp/reseller.html?ref=vwork)
 - 無料の入口：[名古屋AI経営勉強会（匿名OK）](https://kurage.exbridge.jp/nagoya-ai-study.php?ref=vwork) ／ [Kurage.AIチャット（24時間）](https://kurage.exbridge.jp/chat.php?ref=vwork)

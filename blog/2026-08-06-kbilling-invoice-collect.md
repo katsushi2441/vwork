@@ -60,7 +60,7 @@ kbilling はPayPalの Orders API に直接照会し、次の**4つ全部**が揃
 
 - **コード**: [GitHub](https://github.com/katsushi2441/kbilling)（MIT・無償）
 - **デモ**: <https://proto.exbridge.jp/kbilling/>（パスワード `demo2026`・メールは送信されません）
-- **有償パッケージ**: **[Kurage App Store](https://kappstore.exbridge.jp/)** で 55,000円（税込）
+- **有償パッケージ**: **[Kurage App Store](https://kappstore.exbridge.jp/)** で 110,000円（税込）
 
 有償版には、AIに渡すだけで設置が進む手順書（CLAUDE.md / AGENTS.md / INSTALL.md）、実際に踏んだ罠の記録（「拒否できた」と読み違えた話・上の口座番号の話など6本）、見積書へ改造する練習問題、そして **VWorkフレームワーク**一式を同梱しています。
 

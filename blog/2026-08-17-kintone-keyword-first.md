@@ -18,7 +18,7 @@ head_keyword: "キーワードプランナー 使い方"
 - OSS解説ページ259本で **37,011表示 / 683クリック**（CTR 1.8%）
 - 一番強いのは OfficeCLI のページで **1,077表示 / 54クリック（CTR 5.0%）**
 
-流入はある。ただ、ここで手が止まりました。**OfficeCLIで検索する人は「自分で作る人」であって、業務システムを買う人ではありません。**開発者向けの記事にいくら人が来ても、55,000円の製品は売れない。
+流入はある。ただ、ここで手が止まりました。**OfficeCLIで検索する人は「自分で作る人」であって、業務システムを買う人ではありません。**開発者向けの記事にいくら人が来ても、110,000円の製品は売れない。
 
 では、**買う人はどんな言葉で検索しているのか。**それを推測ではなく測ることにしました。
 
@@ -103,7 +103,7 @@ kintone公式サイトの価格表をそのまま引くと、ライト1ユーザ
 ### 3. LP・記事・製品を、同じキーワードで揃えた
 
 - LP: [サイボウズ・kintoneが無くてもグループウェアは持てる](https://kurage.exbridge.jp/groupware-kaikiri.php?ref=vwork)（FAQ構造化データつき）
-- 製品: [社内グループウェア（買い切り55,000円税込）](https://kappstore.exbridge.jp/app.php?id=c1864cba4ab726b0&ref=vwork)
+- 製品: [社内グループウェア（買い切り110,000円税込）](https://kappstore.exbridge.jp/app.php?id=c1864cba4ab726b0&ref=vwork)
 - コード: [GitHub（MITライセンス・無料）](https://github.com/katsushi2441/kvgwc)
 - 手順書: [導入・運用手順書（Brain）](https://brain-market.com/u/bittensorman/a/bzEjNxYjMgoTZsNWa0JXY)
 - デモ: [実際に触れる公開デモ](https://proto.exbridge.jp/kvgwc/)

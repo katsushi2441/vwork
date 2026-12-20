@@ -28,7 +28,7 @@ head_keyword: "予約システム 集客"
 
 ## 検証の題材：予約・受付システム kreserve
 
-1本目の検証には、[予約・受付システム kreserve](https://kappstore.exbridge.jp/app.php?id=362c94ab4e1384f2&ref=vwork)（買い切り55,000円・月額なし）を選びました。「予約」はサロン・教室・クリニック・飲食店と対象が広く、悩みが具体的だからです。
+1本目の検証には、[予約・受付システム kreserve](https://kappstore.exbridge.jp/app.php?id=362c94ab4e1384f2&ref=vwork)（買い切り110,000円・月額なし）を選びました。「予約」はサロン・教室・クリニック・飲食店と対象が広く、悩みが具体的だからです。
 
 ### LP側：「予約管理をラクにする方法7選」
 
@@ -63,7 +63,7 @@ head_keyword: "予約システム 集客"
 **関連リンク**
 
 - 検証中のLP: [予約管理をラクにする方法7選](https://kurage.exbridge.jp/yoyaku-kanri-rakuni.php?ref=vwork)
-- 題材のプロダクト: [kreserve（予約・受付システム・買い切り55,000円）](https://kappstore.exbridge.jp/app.php?id=362c94ab4e1384f2&ref=vwork) ／ [無料デモ](https://proto.exbridge.jp/kreserve/?ref=vwork)
+- 題材のプロダクト: [kreserve（予約・受付システム・買い切り110,000円）](https://kappstore.exbridge.jp/app.php?id=362c94ab4e1384f2&ref=vwork) ／ [無料デモ](https://proto.exbridge.jp/kreserve/?ref=vwork)
 - システム導入・AI活用の無料相談: [Kurage.AI 相談チャット](https://kurage.exbridge.jp/chat.php?ref=vwork)
 - 経営×AIをゆるく学ぶ: [名古屋AI経営勉強会（参加無料）](https://kurage.exbridge.jp/nagoya-ai-study.php?ref=vwork)
 - 宣伝・求人を無料掲載: [Kurage BBS](https://kurage.exbridge.jp/kbbs.php?ref=vwork)

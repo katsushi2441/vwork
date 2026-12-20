@@ -127,4 +127,4 @@ Claude Code から引けるように MCP も同梱しました。ただし読み
 
 - note（作った経緯）: <https://note.com/tokoname/n/nc039550d325b>
 - 解説動画（kmontageでこの話を自動で動画化したもの）: <https://kurage.exbridge.jp/kuragev.php?id=3093d7b6a65244dd>
-- 買い切り版（55,000円税込・MIT・MCP同梱）: <https://kappstore.exbridge.jp/app.php?id=dd868beae043026b&ref=vwork-giin>
+- 買い切り版（110,000円税込・MIT・MCP同梱）: <https://kappstore.exbridge.jp/app.php?id=dd868beae043026b&ref=vwork-giin>

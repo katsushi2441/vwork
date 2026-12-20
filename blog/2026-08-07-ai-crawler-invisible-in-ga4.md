@@ -66,7 +66,7 @@ Google Analytics はボットを除外します。これ自体は正しい設計
 
 ## ktrackgeo として公開しました
 
-[Kurage App Store](https://kappstore.exbridge.jp/) で **55,000円（税込）**、MIT License です。デモも触れます（<https://proto.exbridge.jp/ktrackgeo/>）。
+[Kurage App Store](https://kappstore.exbridge.jp/) で **110,000円（税込）**、MIT License です。デモも触れます（<https://proto.exbridge.jp/ktrackgeo/>）。
 
 - **診断** — AIに読まれる状態か（8観点・生成AI不使用）
 - **実測** — 実際にAIが来たか（GPTBot / ClaudeBot / PerplexityBot などを個別に判別）

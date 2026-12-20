@@ -87,7 +87,7 @@ Whop CLIには**商品に配布ファイルを添付する機能がありませ�
 
 ## 4. 価格は市場に合わせる
 
-日本のKurage App Storeでは55,000円（約$350）で売っていますが、**Whopで実際に動いている価格帯は$25〜$90**です。英語圏の個人開発者に$350は届きません。
+日本のKurage App Storeでは110,000円（約$700）で売っていますが、**Whopで実際に動いている価格帯は$25〜$90**です。英語圏の個人開発者に$350は届きません。
 
 そこで **$79の買い切り**にしました。マーケットが違うので、日本国内の価格統一とは別問題として整理しています。Whopの現地通貨表示機能により、日本から見ると¥12,848と表示されます。
 
@@ -100,7 +100,7 @@ Whop CLIには**商品に配布ファイルを添付する機能がありませ�
 ## 買う・作ってもらう
 
 - [英語版（Whop・$79買い切り）](https://whop.com/checkout/plan_niieVCx2TMmcr)
-- [日本語版（Kurage App Store・55,000円）](https://kappstore.exbridge.jp/app.php?id=719429354f079793)
+- [日本語版（Kurage App Store・110,000円）](https://kappstore.exbridge.jp/app.php?id=719429354f079793)
 - [設置と権限設計の全手順（Brain）](https://brain-market.com/u/bittensorman/a/byUTMzYjMgoTZsNWa0JXY)
 - [バイブプロトタイピング（最短1営業日・税込110,000円〜）](https://kurage.exbridge.jp/vibe-prototype.html) — 自社システムのAIエージェント対応を作ってほしい場合
 - [無料相談（Zoom可）](https://exbridge.jp/contact.php)

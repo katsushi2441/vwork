@@ -1,6 +1,6 @@
 ---
 title: "「宣伝OK・リンクOK」の掲示板 Kurage BBS を作った理由 — 被リンク文化を取り戻したい"
-description: "被リンクはいまもSEOの土台なのに、URLを気軽に書き込める掲示板は激減しました。この矛盾を解消するため、宣伝を歓迎する1ファイルPHP掲示板『Kurage BBS（kbbs）』を開設・販売開始。X認証と同一ドメインメール確認でスパムを構造的に防ぎ、投稿されたURLにはSEO・GEO・AEOの改善提案もお返しします。買い切り55,000円でKurage App Storeにて販売中。"
+description: "被リンクはいまもSEOの土台なのに、URLを気軽に書き込める掲示板は激減しました。この矛盾を解消するため、宣伝を歓迎する1ファイルPHP掲示板『Kurage BBS（kbbs）』を開設・販売開始。X認証と同一ドメインメール確認でスパムを構造的に防ぎ、投稿されたURLにはSEO・GEO・AEOの改善提案もお返しします。買い切り110,000円でKurage App Storeにて販売中。"
 date: 2026-08-12
 layout: default
 permalink: /blog/2026-08-12-kbbs-launch.html
@@ -49,7 +49,7 @@ Googleは「他のサイトからリンクされているサイト＝誰かに�
 - **1ファイルのPHP**をFTPで置くだけ（データベース不要・レンタルサーバーでOK）
 - 管理画面には投稿した会社のURLと本人確認済みメールが一覧される＝**設置するだけで見込み客との接点リストが育つ**
 - ソースコード同梱・MITライセンスで改変自由。Claude Code / Codex 向けの設置・改変マニュアル（SETUP-AI.md）同梱
-- **買い切り55,000円（税込）**
+- **買い切り110,000円（税込）**
 
 👉 **[Kurage App Store で見る](https://kappstore.exbridge.jp/app.php?id=4bd9a6f3f99cdc05)**
 

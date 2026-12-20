@@ -1,5 +1,5 @@
 ---
-title: "入札11万円のキーワードを見つけたので、AI名刺解析を1日で作った——Sansanが君臨する市場に買い切り55,000円で入る実測記録"
+title: "入札11万円のキーワードを見つけたので、AI名刺解析を1日で作った——Sansanが君臨する市場に買い切り110,000円で入る実測記録"
 description: "キーワードプランナーで「sansan 名刺 管理 料金」の広告入札上限111,861円という当社実測の最高記録を発見。広告の正面戦は不可能でも、AIの読み取り原価は1枚1円未満の時代です。この差額に向けて、AI名刺解析・名刺台帳「Kurage AI Meishi Analysis」を1日で開発し、kappstore(55,000円)・Brain開発手順書(55,000円)・LPまで展開した記録と、AI OCRの実測でわかった4つの敵(勝手な正規化・創作・画質・自己採点)を数字ごと公開します。"
 date: 2026-08-19
 layout: default
@@ -43,13 +43,13 @@ head_keyword: "AI名刺解析"
 
 - デモ(30秒・サンプル名刺で試せます): [https://proto.exbridge.jp/kaima/](https://proto.exbridge.jp/kaima/) (パスワード: demo2026)
 - 解説ページ: [名刺管理を安く——Sansanのような月額を払わずに](https://kurage.exbridge.jp/meishi-kanri-yasuku.php?ref=vwork)
-- 完成品を買う: [Kurage App Store・買い切り55,000円税込](https://kappstore.exbridge.jp/app.php?id=4679d4cf90699580&ref=vwork)
+- 完成品を買う: [Kurage App Store・買い切り110,000円税込](https://kappstore.exbridge.jp/app.php?id=4679d4cf90699580&ref=vwork)
 - **内製化の土台にする**: [AI OCR名刺管理の注意点と開発手順書(Brain・55,000円)](https://brain-market.com/u/bittensorman/a/bwkDOxYjMgoTZsNWa0JXY)——上の実測データの全公開に加えて、設置手順・承認型設計の写経ポイント・カスタマイズ用AIプロンプト4本(項目追加/名刺の山の一括取り込み/kintone書き込み連携)を収録。Claude Code等のAIエージェントと一緒に、自社のAI OCR名刺管理システムを育てるための土台です
 - ソースコード(MIT): [github.com/katsushi2441/kaima](https://github.com/katsushi2441/kaima)
 - 自社仕様化を任せる: [バイブプロトタイピング(110,000円税込〜)](https://kurage.exbridge.jp/vibe-prototype.html?ref=vwork)——項目カスタマイズ・既存データ移行・kintoneや基幹システムへの連携まで。入力ゼロCRMと組み合わせれば「名刺→顧客台帳→日報→商談」が月額なしの一本線になります
 
 ## 考察:AIエージェント時代の製品は「完成品」と「土台」の2形態で売れる
 
-今回の売り方は2段構えにしました。完成品(kappstore)と、**内製化の土台としての開発手順書(Brain)**——同じ55,000円です。ソースコードはMITで公開しているので、価値の本体は「検証済みの手順と実測ノウハウ」の側にあります。AIエージェントで内製できる時代の製品は、モノではなく**「確実にたどり着くための地図」**が商品になる——kvgwc・kcrmagentから3回続けて、この型で手応えがあります。
+今回の売り方は2段構えにしました。完成品(kappstore)と、**内製化の土台としての開発手順書(Brain)**——同じ110,000円です。ソースコードはMITで公開しているので、価値の本体は「検証済みの手順と実測ノウハウ」の側にあります。AIエージェントで内製できる時代の製品は、モノではなく**「確実にたどり着くための地図」**が商品になる——kvgwc・kcrmagentから3回続けて、この型で手応えがあります。
 
 数字は実測しながら、このブログで報告していきます。入札11万円の市場に、広告費ゼロ・SEO/AEOと実測記事だけでどこまで食い込めるか——結果もここで報告します。

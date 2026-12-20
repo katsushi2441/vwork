@@ -63,7 +63,7 @@ kcheckit は「チェックして・判断して・保存して・知らせる�
 
 ## 販売しています
 
-[Kurage App Store](https://kappstore.exbridge.jp/app.php?id=232b3c1d11b6a730) で **55,000円（税込）** です。ソースコード一式、設置手順書、実際に踏んだ失敗の記録、そして [VWork](https://katsushi2441.github.io/vwork/) の教材が付きます。
+[Kurage App Store](https://kappstore.exbridge.jp/app.php?id=232b3c1d11b6a730) で **110,000円（税込）** です。ソースコード一式、設置手順書、実際に踏んだ失敗の記録、そして [VWork](https://katsushi2441.github.io/vwork/) の教材が付きます。
 
 ただし正直に書いておきます。**販売しているのはプロトタイプで、動作を保証していません。**設置もつまずいたときの解決も、AIエージェントに相談しながらご自身で進めていただく前提です。ノークレーム・ノーリターンでお願いしています。
 

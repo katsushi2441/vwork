@@ -26,7 +26,7 @@ head_keyword: "統一地方選挙"
 
 選挙の前に議員がいちばん困るのは、4年間の実績を短く見せることです。議会の会議録から、その議員の一般質問・執行部の答弁・その後の動きを集めて、チラシ・Webページ・短い動画にできる形に整えます。
 
-- 土台: 国会の会議録で作った [国会トラッカー](https://xb4g.com/giin/tracker?ref=vibeblog_senkyo-dx) と [議員発言ログ](https://kappstore.exbridge.jp/app.php?id=dd868beae043026b&ref=vibeblog_senkyo-dx)（55,000円）の技術を、地方議会の会議録に向ける
+- 土台: 国会の会議録で作った [国会トラッカー](https://xb4g.com/giin/tracker?ref=vibeblog_senkyo-dx) と [議員発言ログ](https://kappstore.exbridge.jp/app.php?id=dd868beae043026b&ref=vibeblog_senkyo-dx)（110,000円）の技術を、地方議会の会議録に向ける
 - 注意: 地方議会の会議録は、議会ごとに検索の仕組みや利用条件が違うので、対象の議会ごとに確かめます
 - 時期: 活動報告は、選挙が近づくほど配り方に気をつける必要があります。投票を頼まない「政治活動」として配れる年内〜年明けが勝負です
 
@@ -34,9 +34,9 @@ head_keyword: "統一地方選挙"
 
 住民からの相談を受けて、制度や窓口を案内し、対応を記録します。「何件の相談に、どう対応したか」を数えられるので、1の実績にもつながります。
 
-- [Kurage LINE CRM](https://kappstore.exbridge.jp/app.php?id=0e723e981c922df6&ref=vibeblog_senkyo-dx)（55,000円）: LINEの相談を住民ごとに記録
-- [Kurage 制度ナビ](https://kappstore.exbridge.jp/app.php?id=237974724fb41216&ref=vibeblog_senkyo-dx)（55,000円）: 困りごとから使える制度・申請先・期限
-- [Kurage 通報先ナビ](https://kappstore.exbridge.jp/app.php?id=32502ed71cea6bcf&ref=vibeblog_senkyo-dx)（55,000円）: 困りごとから「どこに言えばいいか」
+- [Kurage LINE CRM](https://kappstore.exbridge.jp/app.php?id=0e723e981c922df6&ref=vibeblog_senkyo-dx)（110,000円）: LINEの相談を住民ごとに記録
+- [Kurage 制度ナビ](https://kappstore.exbridge.jp/app.php?id=237974724fb41216&ref=vibeblog_senkyo-dx)（110,000円）: 困りごとから使える制度・申請先・期限
+- [Kurage 通報先ナビ](https://kappstore.exbridge.jp/app.php?id=32502ed71cea6bcf&ref=vibeblog_senkyo-dx)（110,000円）: 困りごとから「どこに言えばいいか」
 - [Kurage 陳情ナビ](https://kappstore.exbridge.jp/app.php?id=f09c91eaf0a60a2b&ref=vibeblog_senkyo-dx)（110,000円）: 陳情の書き方と出し方
 
 どれも出品済みなので、いちばん早く使い始められます。相談の記録は、寄附や後援会の管理とは分けておきます。
@@ -60,7 +60,7 @@ head_keyword: "統一地方選挙"
 
 議員の政策や公約の資料を根拠に、住民の質問に答えるチャットを置きます。根拠の範囲だけで答え、出典を示す作りです。東京都の「AIゆりこ」のように、本人の分身が話す動画も、声の合成と口の動きを合わせる技術で作れます。
 
-- 土台: [Kurage Light ChatBot](https://kappstore.exbridge.jp/app.php?id=224e141f77bd07a8&ref=vibeblog_senkyo-dx)（55,000円・月額なし）
+- 土台: [Kurage Light ChatBot](https://kappstore.exbridge.jp/app.php?id=224e141f77bd07a8&ref=vibeblog_senkyo-dx)（110,000円・月額なし）
 - 注意: 分身の動画は、本人の同意、「AIで作った」ことの表示、なりすましへの対策が前提です
 
 ## 作らないほうがよいもの
@@ -78,7 +78,7 @@ head_keyword: "統一地方選挙"
 
 ## 費用の目安と進め方
 
-- 出品済みのシステムは、1本55,000円〜（税込）で、月額はかかりません
+- 出品済みのシステムは、1本110,000円〜（税込）で、月額はかかりません
 - 事務所に合わせた変更は、バイブカスタマイズ（110,000円・税込）。近いものが無い場合は、設計書から作るバイブプロトタイプ制作（330,000円・税込）
 - 名古屋市内の事務所なら、月16時間・税別160,000円の [AI-IT顧問契約](https://exbridge.jp/ai-it-komon.html?ref=vibeblog_senkyo-dx) で、期間中に構築できる当社の販売商品は商品代金なしで構築します（キャンペーン・期限未定）
 

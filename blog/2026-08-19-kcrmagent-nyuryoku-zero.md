@@ -1,6 +1,6 @@
 ---
 title: "CRMが空っぽになるのは料金のせいじゃない——「入力ゼロCRM」を1日で作って出品するまでの実測記録"
-description: "スター8,600の海外エージェント型CRMの設計原則「AIに自己採点させない」を、1ファイルPHP+SQLite・レンタルサーバー・買い切り55,000円という日本の中小企業サイズに翻訳しました。キーワード実測(日報 自動化=月210回)から製品化・kappstore出品までを1日でやった記録と、AIに台帳を触らせない宣言関門の設計を、数字ごと公開します。"
+description: "スター8,600の海外エージェント型CRMの設計原則「AIに自己採点させない」を、1ファイルPHP+SQLite・レンタルサーバー・買い切り110,000円という日本の中小企業サイズに翻訳しました。キーワード実測(日報 自動化=月210回)から製品化・kappstore出品までを1日でやった記録と、AIに台帳を触らせない宣言関門の設計を、数字ごと公開します。"
 date: 2026-08-19
 layout: default
 permalink: /blog/2026-08-19-kcrmagent-nyuryoku-zero.html
@@ -53,7 +53,7 @@ AIの起票(下書き)は6件——新規会社2・新規商談2・活動2。「
 
 - 解説ページ: [日報の自動化——本当に自動化すべきは「転記」だった](https://kurage.exbridge.jp/nippo-jidoka.php?ref=vwork)
 - デモ(30秒で試せます): [https://proto.exbridge.jp/kcrmagent/](https://proto.exbridge.jp/kcrmagent/) (パスワード: demo2026)
-- 購入(買い切り55,000円税込・ソース納品): [Kurage App Store](https://kappstore.exbridge.jp/app.php?id=f6fab083d826739f&ref=vwork)
+- 購入(買い切り110,000円税込・ソース納品): [Kurage App Store](https://kappstore.exbridge.jp/app.php?id=f6fab083d826739f&ref=vwork)
 - ソースの設計を読む: [github.com/katsushi2441/kcrmagent](https://github.com/katsushi2441/kcrmagent)
 - 御社仕様化(メール転送・LINE配線・項目カスタム): [バイブプロトタイピング](https://kurage.exbridge.jp/vibe-prototype.html?ref=vwork)
 

@@ -1,6 +1,6 @@
 ---
 title: "アプリを入れずに、ブラウザで予定を読み書き — 1ファイルのカレンダー kcaldav に WEB画面を付けました"
-description: "先日出した1ファイルのCalDAVサーバー kcaldav を大きく更新しました。ブラウザで予定を一覧・追加・編集・削除できるWEBカレンダー画面を同梱。アプリを入れなくても、スマホのブラウザから予定を書き込めます。iPhone標準カレンダー・AndroidのKashCal・PCのThunderbirdとも同じ予定表で同期。Kurage App Storeで税込55,000円・MIT・デモあり。"
+description: "先日出した1ファイルのCalDAVサーバー kcaldav を大きく更新しました。ブラウザで予定を一覧・追加・編集・削除できるWEBカレンダー画面を同梱。アプリを入れなくても、スマホのブラウザから予定を書き込めます。iPhone標準カレンダー・AndroidのKashCal・PCのThunderbirdとも同じ予定表で同期。Kurage App Storeで税込110,000円・MIT・デモあり。"
 date: 2026-08-10
 layout: default
 permalink: /blog/2026-08-10-kcaldav-web.html
@@ -14,7 +14,7 @@ head_keyword: "CalDAV"
 
 そこで大きく更新しました。**ブラウザだけで予定を読み書きできるWEBカレンダー画面**を同梱しています。
 
-▶ [デモを触る](https://proto.exbridge.jp/kcaldav/kcaldav.php)（demo / demo） ／ [kappstoreで見る（税込55,000円）](https://kappstore.exbridge.jp/app.php?id=43950141618ddb02) ／ [GitHub（MIT）](https://github.com/katsushi2441/kcaldav)
+▶ [デモを触る](https://proto.exbridge.jp/kcaldav/kcaldav.php)（demo / demo） ／ [kappstoreで見る（税込110,000円）](https://kappstore.exbridge.jp/app.php?id=43950141618ddb02) ／ [GitHub（MIT）](https://github.com/katsushi2441/kcaldav)
 
 ## ブラウザを開くだけ、アプリは要らない
 
@@ -58,4 +58,4 @@ sabre/davやNextcloudのような巨大フレームワークは使っていま�
 
 やりたいことが小さいなら、道具も小さくていい。前回そう書きましたが、今回はさらに「そもそもアプリを入れなくていい」ところまで削りました。
 
-▶ [kappstoreで見る（税込55,000円）](https://kappstore.exbridge.jp/app.php?id=43950141618ddb02) ／ [Kurage App Store](https://kappstore.exbridge.jp/) — AIエージェントが見つけて、導入し、AIエージェントで育てる業務システムのお店
+▶ [kappstoreで見る（税込110,000円）](https://kappstore.exbridge.jp/app.php?id=43950141618ddb02) ／ [Kurage App Store](https://kappstore.exbridge.jp/) — AIエージェントが見つけて、導入し、AIエージェントで育てる業務システムのお店

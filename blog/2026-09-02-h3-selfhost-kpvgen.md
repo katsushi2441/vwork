@@ -14,7 +14,7 @@ head_keyword: "MiniMax H3 セルフホスト"
 名古屋でAIシステム開発の会社をやっています。[前回の記事](2026-09-02-kpvgen-launch.html)で、仕様ファイル1枚から製品PVを自動生成する「kpvgen」を紹介しました。今回はその続きで、**PVの実写風カットまで自社サーバーで作れるようにした**話です。
 
 - 完成した30秒PV(商品ページで公開中): [Kurage 商圏分析 PV](https://kurage.exbridge.jp/pv/kshoken-pv-30s.mp4)
-- 商品ページ: [Kurage 商圏分析(買い切り55,000円)](https://kappstore.exbridge.jp/app.php?id=a5ac4b9f1fdb6d19)
+- 商品ページ: [Kurage 商圏分析(買い切り110,000円)](https://kappstore.exbridge.jp/app.php?id=a5ac4b9f1fdb6d19)
 - kpvgen(公開): [github.com/katsushi2441/kpvgen](https://github.com/katsushi2441/kpvgen)
 
 ## 何が変わったか

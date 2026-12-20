@@ -114,14 +114,14 @@ def main():
     from collections import Counter
     yen = lambda t: int(re.sub(r'[^0-9]', '', t)) if t.startswith('税込') else None
     cnt = Counter(yen(p['tail']) for p in items if yen(p['tail']))
-    cheap = sum(v for k, v in cnt.items() if k <= 55000)
+    cheap = sum(v for k, v in cnt.items() if k <= 110000)
     ptable = '\n'.join(f'| {k:,}円 | {v}商品 |' for k, v in sorted(cnt.items()))
     dev = sum(1 for p in items if p['tail'].startswith('開発中'))
     if dev:
         ptable += f'\n| 開発中（価格はお問い合わせ） | {dev}商品 |'
     head = f'''---
-title: "業務システムを買い切りで安く｜保守契約なし・月額なしで税込55,000円から。全{n}商品の一覧（オンプレミス）"
-title_aixsns: "業務システムを、安く・保守契約なし・買い切りで。業務システムは税込55,000円から。全{n}商品を分野ごとにまとめました（Kurage App Store）"
+title: "業務システムを買い切りで安く｜保守契約なし・月額なしで税込99,000円から。全{n}商品の一覧（オンプレミス）"
+title_aixsns: "業務システムを、安く・保守契約なし・買い切りで。業務システムは税込99,000円から。全{n}商品を分野ごとにまとめました（Kurage App Store）"
 title_hatena: "自社のサーバーに置ける業務システム{n}本を、分野ごとに並べてみた"
 title_blogger: "月額の固定費も保守契約も要らない業務システムを、業務ごとに探せる一覧"
 date: {date}
@@ -132,7 +132,7 @@ description: "株式会社エクスブリッジの Kurage App Store で販売し
 seo_title: "業務システムを買い切りで｜保守契約なし・月額なしの{n}商品一覧"
 head_keyword: "業務システム 一覧"
 og_stat: "業務システムを買い切りで"
-og_stat_label: "保守契約なし・月額なし・業務システムは税込55,000円から"
+og_stat_label: "保守契約なし・月額なし・業務システムは税込99,000円から"
 og_stat_note: "Kurage App Store（株式会社エクスブリッジ）"
 ---
 
@@ -140,9 +140,9 @@ og_stat_note: "Kurage App Store（株式会社エクスブリッジ）"
 
 業務システムは、高いもの・毎月お金がかかり続けるもの、と思われがちです。一から作ってもらえば開発の費用が大きく、クラウドの月額サービスなら人数と年数に比例して料金が積み上がり、どちらも保守の費用が毎月ついて回ります。
 
-当社の [Kurage App Store](https://kappstore.exbridge.jp/{REF}) は、そうではない買い方ができる場所です。**業務システムを、安く、保守契約なしで、買い切りで買えます。** いま{n}の商品があり、業務システムは税込55,000円からで、いちばん多い価格もこの55,000円です。
+当社の [Kurage App Store](https://kappstore.exbridge.jp/{REF}) は、そうではない買い方ができる場所です。**業務システムを、安く、保守契約なしで、買い切りで買えます。** いま{n}の商品があり、業務システムは税込99,000円からで、いちばん多い価格もこの110,000円です。
 
-- **安い**：{n}商品のうち{cheap}商品が税込55,000円以下です（内訳は下の表）
+- **安い**：{n}商品のうち{cheap}商品が税込110,000円以下です（内訳は下の表）
 - **買い切り**：価格はソフトウェア一式の代金です。毎月の利用料やライセンス料はかかりません
 - **保守契約なし**：保守契約を結ばなくても使い続けられます。契約が切れたら使えなくなる、という作りではありません
 - **自社のサーバーに置ける**：オンプレミス版なので、データを外部のクラウドサービスに預けません

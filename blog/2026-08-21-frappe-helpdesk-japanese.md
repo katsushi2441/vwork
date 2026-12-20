@@ -109,7 +109,7 @@ frappe-helpdeskはAGPL-3.0なので、当社が「完成品」として買い切
 料金比較とOSS比較、移行判断のチェックリストは解説ページにまとめました。
 [Zendeskの月額をやめたい会社へ](https://kurage.exbridge.jp/zendesk-helpdesk.php?ref=vwork)
 
-問合せの**一次対応をAIに任せて、残りをチケット管理**に落とす組み合わせも効きます。買い切りのAIチャットボット（55,000円税込）を用意しています。
+問合せの**一次対応をAIに任せて、残りをチケット管理**に落とす組み合わせも効きます。買い切りのAIチャットボット（110,000円税込）を用意しています。
 [AIチャットボット（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=224e141f77bd07a8&ref=vwork)
 
 ## 考察: 日本語の空白は「翻訳」ではなく「実装」にある
