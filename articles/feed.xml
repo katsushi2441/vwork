@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:55:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:15:47 +0000</lastBuildDate>
     <item>
       <title>AnthropicのClaudeとAI安全性の境界：規制か、戦略的優位性か 12-20</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news.html</guid>
       <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
       <description>Wixでのドメイン所有権競合やアカウントロック問題、およびHyloで発生した監査不備による990万ドルの損失事例を解説します。レジストラのセキュリティ課題やDeFiにおけるリスク管理の重要性を学びます。</description>
+    </item>
+    <item>
+      <title>Birch-Swinnerton-Dyer予想の進展とOpus 5.5に見るAIの制約問題 12-20</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news-4.html</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+      <description>数論におけるBirch-Swinnerton-Dyer予想の最新研究と、Opus 5.5が生物科学関連のコード処理を拒否する制約問題を解説します。DeepSeek v4.1 FlashやFAAへのAI導入など、技術動向を網羅します。</description>
     </item>
     <item>
       <title>AnthropicのOpus 5.5における制限とClaude APIコスト最適化の動向 12-20</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-vaultwarden-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>Bitwarden 互換のパスワード管理 Vaultwarden を自社のサーバーに Docker で立て、社員のパスワードと部署で共有しているアカウントを部署ごとに分けて管理するまでを書いた電子書籍『Vaultwarden 入門』の紹介です。閲覧のみでもパスワードは取り出せること、2段階認証の必須化で未設定の社員がその場で外れること、Shift_JIS の CSV が黙って文字化けすることを、架空の会社のデータで確かめて書いています。</description>
-    </item>
-    <item>
-      <title>OHIF Viewer＋Orthanc 入門｜DICOM ビューアを院内サーバーに立て、日本語の画面で CT・MRI を開く本</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ohif-orthanc-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ohif-orthanc-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>ブラウザで動く DICOM ビューア OHIF Viewer と画像サーバー Orthanc を、院内のサーバー1台に Docker Compose で立てる電子書籍『OHIF Viewer＋Orthanc 入門』の紹介です。v3.13.15 で本家の日本語が665語中63語だったこと、日本語にした仕組み、公開データの CT・MRI で3断面と長さの計測を確かめたこと、バックアップを空の Orthanc に戻して385枚が戻ったことを、当社が確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>

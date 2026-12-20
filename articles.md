@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Birch-Swinnerton-Dyer予想の進展とOpus 5.5に見るAIの制約問題 12-20](2026-12-20-ai-news-4.html)
 - [AnthropicのOpus 5.5における制限とClaude APIコスト最適化の動向 12-20](2026-12-20-ai-news-3.html)
 - [AnthropicのClaudeとAI安全性の境界：規制か、戦略的優位性か 12-20](2026-12-20-ai-news-2.html)
 - [Wixのドメイン管理トラブルとHyloにおける監査不備による巨額損失の教訓 12-20](2026-12-20-ai-news.html)
