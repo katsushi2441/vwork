@@ -109,6 +109,10 @@ kseccheck では、設定の見本のファイルも直しました。顧問契�
 
 社内から指摘されても、外から代表に伝わっても、受け取って直す仕組みが無ければ防げない。これが二つの事件から本が引き出した結論です。診断の結果や知らせを受け取る人、直す人、期限、直ったことを確かめる人が決まっていなければ、二つのシステムも役に立ちません。その仕組みの作り方は本の第9章に書きました。二つのシステムは、その仕組みの入口として使っていただけたらと思います。
 
+GMO も国民民主党も、穴は事前に指摘されていたという話は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「穴は指摘されていた」。夜のサーバールームの通路に、外れた南京錠が落ちている背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/03e67b70ddb90540.jpg)](https://kurage.exbridge.jp/kuragev.php?id=03e67b70ddb90540#ref=vibeblog-kseccheck-ksecwatch)
+
 ## キットと本
 
 - [Kurage Security Check（GitHub）](https://github.com/katsushi2441/kseccheck)：外から見える守りを測り、直すことを重い順に並べて点数を付けるシステムです。MIT ライセンスです。
@@ -117,3 +121,4 @@ kseccheck では、設定の見本のファイルも直しました。顧問契�
 - [Kurage Security Watch のデモ](https://proto.exbridge.jp/ksecwatch/#ref=vibeblog-kseccheck-ksecwatch)：架空の会社のサイトの14日分の記録で、画像のフォルダに PHP が置かれた想定の画面を見られます。
 - [電子書籍『GMOと国民民主党の情報漏えいから学ぶ情報セキュリティ』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/joho-roei-security#ref=vibeblog-kseccheck-ksecwatch)：二つの事件の経緯と、指摘を受け取って直す仕組みの作り方、この記事の試験に基づく付録までを書いた本です。下書きの版から購入（応援）して読めます。
 - [国民民主党の個人情報漏えい｜1か月前に党サポマイページの本人確認を指摘していた経緯](https://exbridge.jp/vibeblog/2026-12-10-kokumin-minshuto-kojin-joho-roei-keii.html#ref=vibeblog-kseccheck-ksecwatch)：本の第2章のもとになった、12月10日の記事です。
+- [X-Direct ブログの本の紹介](https://www.exdirect.net/guide/joho-roei-security-denshi-shoseki#ref=vibeblog-kseccheck-ksecwatch)：経営者の方に向けて、二つの事件と本で手に入るものを短くまとめた記事です。
