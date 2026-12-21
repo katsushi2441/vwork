@@ -133,6 +133,12 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 保守が要るときは、[X-Direct Kurage 保守サービス](https://kappstore.exbridge.jp/helpdesk/#ref=vibeblog-lockin-taisaku)の10時間チケット（税別10万円）で、頼んだときだけ時間を使います。当社の製品だけでなく、他社が作ったシステムでも、ソースコードがあれば受けています。
 
+## いまのシステムを見て、乗り換えられるか見立てます
+
+ソースコードを渡してもらえない、データを読ませてもらえない、ベンダーを替えたくても替えられない。そうしたシステムをお使いでしたら、当社が見て、ソースコードとデータを手元に取り戻す道と、乗り換えられるかを見立てます。契約書や作業報告があれば、それも一緒に見ます。
+
+- [乗り換えの相談をする（株式会社エクスブリッジ）](https://exbridge.jp/contact.php?topic=norikae#ref=vibeblog-lockin-taisaku-norikae&from=https%3A%2F%2Fexbridge.jp%2Fvibeblog%2F2026-12-19-vendor-lockin-taisaku-odbc-source-code.html)
+
 ## キットと本
 
 - [電子書籍『ITベンダーへの不満と交渉術』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/it-vendor-fuman#ref=vibeblog-lockin-taisaku)：ネットに並ぶ不満の声、SaaS と会計パッケージの値上げ、公取委の報告書と判決から始めて、この記事の技術の話、契約の前・見直し・乗り換えの交渉のしかた、決まり文句への返し方と言い方の見本までを書いた本です。税込3,300円で、下書きの版から購入（応援）して読めます。
