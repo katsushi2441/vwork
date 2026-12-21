@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 [在庫管理表（エクセル・zaiko-kanri-hyo.xlsx）をダウンロード](https://exbridge.jp/vibeblog/assets/2026-12-22-zaiko-excel/zaiko-kanri-hyo.xlsx)
 
+表の作りの要点を、Kurage が40秒ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「在庫の数は書かない」。明るい倉庫の棚の前でタブレットを持って部品を数える担当者の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/b272dcf13900f84e.jpg)](https://kurage.exbridge.jp/kuragev.php?id=b272dcf13900f84e#ref=vibeblog-zaiko-excel-short)
+
 ## いちばん大事なこと：在庫の数を手で書き換えない
 
 よくある在庫表は、品目ごとに「在庫数」の欄があり、入ったら足し、出たら引いて、その欄を書き換えていく作りです。この作りだと、書き換えた瞬間に前の数が消えます。数が合わなくなっても、どこで間違えたのかを後から追えません。
