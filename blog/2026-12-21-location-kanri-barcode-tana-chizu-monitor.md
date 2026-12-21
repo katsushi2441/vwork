@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、倉庫の棚の地図を出す画面と、基幹システムの在庫・注残から「優先して移すもの」を出す仕組みを足しました。この記事では、何を足したかと、作るときに決めたことを書きます。画面は、架空の会社「くらげ製作所」の見本データで撮ったものです。
 
+足した機能のあらましは、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![【驚き】倉庫のどこに何があるか、モニターの地図に出る？バーコードで棚と箱を撮るだけ](https://kurage.exbridge.jp/thumbs/5e9611099df885c8.jpg)](https://kurage.exbridge.jp/kuragev.php?id=5e9611099df885c8#ref=vibeblog-kbarcode-chizu)
+
 ## 棚の並びのまま、いまある品を出す
 
 新しい「地図」の画面です。棚・平置き・入荷待ち・出荷場を倉庫の並びのとおりに置き、それぞれに、いまある品名とケースの数を出します。5秒ごとにサーバーに聞き直すので、だれかがスマホで移動を記録すると、地図にもすぐ出ます。
@@ -112,5 +116,6 @@ define('KB_STOCK_TO', '出荷場');     // 優先して移す先の置き場所�
 - ソースコード（MIT）: [GitHub katsushi2441/kbarcode](https://github.com/katsushi2441/kbarcode)
 - 照合のデモ: [proto.exbridge.jp/kbarcode/](https://proto.exbridge.jp/kbarcode/#ref=vibeblog-kbarcode-chizu)
 - 説明書つきの導入版と導入のご相談: [Kurage App Store の Kurage バーコード照合](https://kappstore.exbridge.jp/app.php?id=f2b31a618a2b66d9#ref=vibeblog-kbarcode-chizu)
+- どんな現場に向くかのご紹介（X-Direct ブログ）: [倉庫で部品を探し回らない｜スマホでバーコードを撮るだけの置き場所管理](https://www.exdirect.net/guide/okiba-kanri-smartphone-barcode-kurage-barcode-shougou#ref=vibeblog-kbarcode-chizu)
 
 スマホのブラウザでバーコードや QRコードを読む業務システムの作り方は、電子書籍[『AI駆動 QRコード業務システムの始め方』](https://www.exdirect.net/mind/qr-system#ref=vibeblog-kbarcode-chizu)にまとめています。
