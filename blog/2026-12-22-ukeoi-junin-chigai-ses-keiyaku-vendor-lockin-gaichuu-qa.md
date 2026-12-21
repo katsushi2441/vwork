@@ -131,4 +131,5 @@ OGP の画像は問いごとに作り、問いの文をそのまま大きく出�
 
 - [電子書籍『ITベンダーへの不満と交渉術』](https://www.exdirect.net/mind/it-vendor-fuman#ref=vibeblog-vendorqa)：ネットに並ぶ不満の声、公取委の報告書と判決から始めて、契約の前・見直し・乗り換えの交渉のしかたと、言い方の見本までを書いた本です
 - [電子書籍『高いシステム保守料金を下げる方法』](https://www.exdirect.net/mind/hoshu-cost-down#ref=vibeblog-vendorqa)：保守料の中身の分け方と、使う時間だけ買う保守への切り替えの手順を書いた本です
+- [X-Direct Kurage 保守サービス](https://kappstore.exbridge.jp/helpdesk/#ref=vibeblog-vendorqa)：他社が作ったシステムでもソースコードがあれば、使った時間の分だけ買うシステム保守で直します
 - [IT担当を外に持つ方法（情シス代行・IT顧問・開発外注の違いと選び方）](https://exbridge.jp/helpdesk/#ref=vibeblog-vendorqa)：社内に IT 担当がいない会社が、外へ任せる形の違いと、保守契約・スポット対応などの考え方をまとめた当社のページです
