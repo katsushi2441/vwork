@@ -21,6 +21,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 それでも、14冊を発売の年と題名で並べ直してみると、情シスの方がどこで困ってきたのか、そしてこれから何が変わりそうなのかが、かなりはっきり見えてきました。この記事では、その並びから読み取れたことと、当社が自社とお客様の会社でしてきた「AI と一緒に、社内のシステムを自社で入れて育てる」やり方を書きます。14冊の一覧と、情シスの方がどの順に読むとよいかは、X-Direct ブログの[「情シス・社内SE向けの本 人気順14冊と読み方」](https://www.exdirect.net/guide/jyoshis-shanai-se-hon-ninki-14satsu-yomikata#ref=vibeblog-jyoshisbook)にまとめました。
 
+情シス向けの本の人気順から見えたことを、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「9冊は2022年まで」。明るい事務所で本棚から本を取り、小さなサーバーの横のノートPCに向かう情シスの担当者の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/837071d678d9ad0a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=837071d678d9ad0a#ref=vibeblog-jyoshisbook)
+
 ## 14冊を、発売の年で並べ直す
 
 順位と発売の年を並べると、次のようになります（年は SELECTORY のページの発売日によります）。
