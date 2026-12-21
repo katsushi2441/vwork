@@ -294,6 +294,8 @@ def wait_for_vibeblog(url: str, title: str, tries: int = 6) -> None:
                 return
         except urllib.error.HTTPError as e:
             print(f"  反映待ち: HTTP {e.code}")
+        except (urllib.error.URLError, OSError) as e:   # 2026-12-22: heteml が一時応答せず TimeoutError で落ち、IndexNow と告知が抜けた
+            print(f"  反映待ち: {str(e)[:80]}")
         time.sleep(10)
     raise SystemExit(f"/vibeblog/ で公開を確認できませんでした: {url}（AIxSNS には告知していません）")
 
