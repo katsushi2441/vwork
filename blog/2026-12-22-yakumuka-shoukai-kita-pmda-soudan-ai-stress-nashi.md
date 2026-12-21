@@ -61,6 +61,10 @@ PMDA からの回答は、まだ来ていません。当社は医療機器には
 - [電子書籍『プログラム医療機器（SaMD）か、と問われたら』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/samd-gaitousei#ref=vibeblog-yakumuka-column)
 - [プログラム医療機器（SaMD）か？ 薬務課の照会から PMDA に該当性相談を申し込むまで（バイブコーディング的仕事ブログ）](https://exbridge.jp/vibeblog/2026-12-22-samd-gaitousei-yakumuka-shoukai-pmda-soudan.html#ref=vibeblog-yakumuka-column)
 
+このコラムの話は、Kurage が1分あまりで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「売れていないキットに照会」。朝の事務所の机にノートPCと書類、クラゲのぬいぐるみの背景に大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/67583c0ba32d3393.jpg)](https://kurage.exbridge.jp/kuragev.php?id=67583c0ba32d3393#ref=vibeblog-yakumuka-column)
+
 ## 医療のソフトには、薬機法の線引きがつきもの
 
 医療のオープンソースを紹介していると、ライセンスや薬機法について、いろいろなご意見をいただくこともあります。今回あらためて、医療のソフトには、作る側にも紹介する側にも、薬機法の線引きがつきものだと分かりました。分からないところは窓口に聞けばいい、というのも、今回分かったことのひとつです。
