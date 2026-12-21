@@ -38,11 +38,11 @@ for t, name, extra in (("web", "検索", {}), ("image", "画像検索", {}), ("w
 
 試して分かった制限もあります。順位（position）は返ってきません。検索語句（query）や検索での見え方（searchAppearance）で分けようとすると 400 が返り、「どの言葉で AI による概要に出たか」までは分かりません。`type` も `web` だけで、画像やニュースを指定すると 400 でした。それらしい名前の `type=aiOverview` なども試しましたが、これも 400 です。分かるのは「サイトごと・日ごとに、AI の機能で何回出て、何回クリックされたか」までですが、ゼロクリックを見張るにはそれで足ります。
 
-自社の6サイト（exbridge.jp・kurage.exbridge.jp・www.exdirect.net・kappstore・xb4g.com・proto.exbridge.jp）を毎日取り込み、週ごとに、ふつうの検索と AI の機能の表示・クリック・クリック率を並べる集計を作りました。社内では「ゼロクリックの見張り」と呼んでいます。12月14日〜20日の週の主なサイトはこうなりました（日付は Search Console の区切りの米国太平洋時間です）。
+自社の6サイト（exbridge.jp、kurage.exbridge.jp、X-Direct の exdirect.net、kappstore、xb4g.com、proto.exbridge.jp）を毎日取り込み、週ごとに、ふつうの検索と AI の機能の表示・クリック・クリック率を並べる集計を作りました。社内では「ゼロクリックの見張り」と呼んでいます。12月14日〜20日の週の主なサイトはこうなりました（日付は Search Console の区切りの米国太平洋時間です）。
 
 - kurage.exbridge.jp：検索の表示 201,200 回・クリック率 1.76%。そのうち AI の機能の表示 9,299 回・クリック率 4.8%
 - exbridge.jp：検索の表示 18,187 回・クリック率 2.94%。AI の機能の表示 1,228 回・クリック率 4.0%
-- www.exdirect.net：検索の表示 15,906 回・クリック率 3.27%。AI の機能の表示 3,188 回・クリック率 3.5%
+- X-Direct（exdirect.net）：検索の表示 15,906 回・クリック率 3.27%。AI の機能の表示 3,188 回・クリック率 3.5%
 
 AI の機能の数字は、ふつうの検索の数字の内数です。足し合わせてはいけません。
 
@@ -69,7 +69,7 @@ AI が答えを作るときに引用しやすいのは、何について、い�
 
 直している途中で、構造化データの間違いも見つかりました。FAQPage（よくある質問）の構造化データが、本文に質問と答えが書かれていないページにまで入っていたのです。Google の決まりでは、FAQPage は、ページに見えている質問と答えにだけ付けることになっています。本文に無い質問を構造化データにだけ書くのは決まり違反なので、本文に質問があるページにだけ出すように直しました。
 
-あわせて、AI のクローラーを止めていないかも12月21日に確かめました。GPTBot・OAI-SearchBot（ChatGPT の検索）・ClaudeBot・PerplexityBot・Google-Extended は、どのサイトの robots.txt でも止めていませんでした。AI にサイトの中身を案内する llms.txt も、exbridge.jp・kurage.exbridge.jp・www.exdirect.net・kappstore の4サイトとも置いてありました。
+あわせて、AI のクローラーを止めていないかも12月21日に確かめました。GPTBot・OAI-SearchBot（ChatGPT の検索）・ClaudeBot・PerplexityBot・Google-Extended は、どのサイトの robots.txt でも止めていませんでした。AI にサイトの中身を案内する llms.txt も、exbridge.jp、kurage.exbridge.jp、X-Direct（exdirect.net）、kappstore の4サイトとも置いてありました。
 
 ## Google に頼る割合を減らす：Bing にもきちんと出す
 
@@ -82,7 +82,7 @@ Bing Webmaster の API で数字を取ってみると、Bing から来ている�
 - exbridge.jp：Bing 16,771 回。同じ期間の Google の検索は 4,109 回
 - kurage.exbridge.jp：Bing 12,178 回。同じ期間の Google の検索は 26,930 回
 
-exbridge.jp では、Bing からのクリックが Google の約4倍ありました。X-Direct（www.exdirect.net）でも、12月14日の週に Bing の検索から来た人は 349 人いて、Google から来た人（検索のほか、商品の無料掲載の印が付いたクリックを含めて 737 人）の半分ほどになります。Google の数字だけを見て一喜一憂していると、この人たちを見落とします。
+exbridge.jp では、Bing からのクリックが Google の約4倍ありました。X-Direct（exdirect.net）でも、12月14日の週に Bing の検索から来た人は 349 人いて、Google から来た人（検索のほか、商品の無料掲載の印が付いたクリックを含めて 737 人）の半分ほどになります。Google の数字だけを見て一喜一憂していると、この人たちを見落とします。
 
 ## やってみて分かったこと
 
