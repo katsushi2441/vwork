@@ -101,5 +101,7 @@ OpenVPM は2026年3月に始まった新しいプロジェクトで、開発が�
 - 日本語版のソースコード: [katsushi2441/openvpm-jp](https://github.com/katsushi2441/openvpm-jp)
 - 向いている病院・向いていない病院の整理と、紙カルテ移行の進め方: [動物病院の電子カルテをオープンソースで（エクスブリッジ）](https://exbridge.jp/solution/doubutsu.html?ref=vwork-openvpm)
 - サーバーの用意から移行・バックアップまでの手順書と設定ファイル一式: [動物病院の電子カルテ OpenVPM 日本語版 導入キット（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=302ada8100bb954f&ref=vwork-openvpm)
+- 架空の動物病院の見本で画面を触れる公開デモ: [OpenVPM 日本語版 公開デモ](https://proto.exbridge.jp/openvpm/#ref=vibeblog-openvpm-0929)
+- 導入の流れを AI と一緒に進められる本: [『OpenVPM 日本語版 入門』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/openvpm#ref=vibeblog-openvpm-0929)
 
 本家 OpenVPM とは提携していない、非公式の日本語版です。医療機器ではないので、診断や投薬の判断は獣医師が行ってください。

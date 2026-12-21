@@ -65,6 +65,7 @@ AI に任せるのはコマンドの部分までで、病院の登録や取り�
 ## 本を読む・キットを見る
 
 - 本の紹介ページ（目次と、AI に読ませる方法）: [『OpenVPM 日本語版 入門』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/openvpm#ref=vibeblog-openvpm)
+- 架空の動物病院の見本で画面を触れる公開デモ: [OpenVPM 日本語版 公開デモ](https://proto.exbridge.jp/openvpm/#ref=vibeblog-openvpm-1215)
 - 手順書と設定ファイルの一式: [動物病院の電子カルテ OpenVPM 日本語版 導入キット（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=302ada8100bb954f#ref=vibeblog-openvpm)
 - 機能と自院サーバーでの動かし方を書いた記事: [動物病院の電子カルテ OpenVPM とは](https://exbridge.jp/vibeblog/2026-11-12-openvpm-dobutsu-byoin-denshi-karte.html)
 

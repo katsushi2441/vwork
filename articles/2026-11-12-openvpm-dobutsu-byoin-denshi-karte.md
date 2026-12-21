@@ -137,6 +137,10 @@ OpenVPM の決済は、どの通貨も「100分の1の単位」で金額を扱�
 
 当社のサーバーで本番と同じ構成を動かしたときのメモリは、画面のプログラムが約170MB、データベースが約60MB、ファイルの保存が約120MB でした。メモリだけを見れば、院内の小型のサーバー1台に収まる大きさです。
 
+## 公開デモ
+
+架空の「みほん動物病院」の見本で、日本語版の画面をブラウザで触れる[公開デモ](https://proto.exbridge.jp/openvpm/#ref=vibeblog-openvpm-1112)を置いています。ログインの画面の「獣医師として入る」「受付として入る」を押すだけで入れ、見本は毎朝もとに戻ります。導入の流れは本『[OpenVPM 日本語版 入門](https://www.exdirect.net/mind/openvpm#ref=vibeblog-openvpm-1112)』にまとめました。
+
 ## 導入キット
 
 日本語版を自院のサーバーで動かすための手順をまとめた、[動物病院の電子カルテ OpenVPM 日本語版 導入キット](https://kappstore.exbridge.jp/app.php?id=302ada8100bb954f#ref=vwork-openvpm)を Kurage App Store に出しています。税込5,500円です。
