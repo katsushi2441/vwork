@@ -96,4 +96,6 @@ Webアプリなら、必要なのはサーバーと、ブラウザで開くペ�
 - QRコードを撮る業務アプリを、御社の設備に合わせて2日で一緒に作る形もあります: [QRコードのスマホアプリ開発を2日で](https://exbridge.jp/vibeblog/2026-12-09-qr-code-sumaho-app-kaihatsu-2days-kurage-tenken.html#ref=vibeblog-web-app)
 - スマホのブラウザでバーコードや QRコードを読む業務システムの作り方は、電子書籍[『AI駆動 QRコード業務システムの始め方』](https://www.exdirect.net/mind/qr-system#ref=vibeblog-web-app)にまとめています。
 
+技術の話を抜きにして、どんな業務に向くか・ご相談の進め方をまとめた記事は、X-Direct ブログの[スマホアプリ開発を頼む前に｜業務で使うなら、アプリを作らずブラウザで動く形にできます](https://www.exdirect.net/guide/sumaho-app-kaihatsu-mae-ni-browser-gyoumu-system#ref=vibeblog-web-app)です。
+
 スマホで使う業務の仕組みのご相談は、[お問い合わせ](https://exbridge.jp/contact.php#ref=vibeblog-web-app)からどうぞ。
