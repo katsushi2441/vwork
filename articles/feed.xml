@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:49:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:58:53 +0000</lastBuildDate>
     <item>
       <title>TypeScriptのContent Mapper APIとAnthropicへのアクセス制限：開発者が向き合う最新技術動向 12-21</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news.html</guid>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
       <description>TypeScriptの新機能「Content Mapper API」によるデータ構造の型安全性向上と、AnthropicなどのAIクローラーを遮断する技術的手段について解説します。複雑なデータ変換のエラー防止や著作権保護の最新動向を紹介します。</description>
+    </item>
+    <item>
+      <title>TheとSECで読む：米上院による半導体輸出規制とAnthropicを巡るAI安全性の動向 12-21</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news-3.html</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
+      <description>米上院で半導体の輸出規制案が可決されたことや、SECおよびCFTCの暗号資産規制担当候補者の承認など、最新の技術動向を解説します。またGeminiの脆弱性やdatasette-liteのリリース情報も網羅しています。</description>
     </item>
     <item>
       <title>Senateで読む：米上院が新チップ輸出規制を可決、半導体業界と国際技術貿易に与える影響 12-21</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-excalidraw-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>手書き風のホワイトボード「Excalidraw」を自社のサーバーに Docker で立て、会議や設計の図を社外のクラウドに出さずに、共同編集と共有リンクを社内で使えるようにするまでを解説した電子書籍『Excalidraw 入門』の紹介です。通信193件のうち社外へ届くものを0件にし、日本語の訳を598項目すべてにした手順を確かめて書いています。</description>
-    </item>
-    <item>
-      <title>Planka 入門｜Trello の代わりのカンバンを自社サーバーで日本語で使う本（導入・白画面の直し方・ライセンス）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-planka-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-planka-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>カンバンのオープンソース Planka を自社のサーバーに Docker で立て、日本語の画面で社員に使ってもらうまでを書いた電子書籍『Planka 入門』の紹介です。BASE_URL の食い違いで画面が真っ白になる落とし穴、翻訳率約88%（483項目中427）、Trello からの取り込みで入るもの・入らないもの、バックアップを別の環境に戻して確かめた手順を、当社が実際に確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>
