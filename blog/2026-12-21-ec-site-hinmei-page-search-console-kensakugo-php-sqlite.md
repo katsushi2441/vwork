@@ -22,6 +22,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、なぜ品名でページを作ったのか、どの品名を選んだのか、商品名から品名をどう当てたのか、当てすぎと少なすぎをどう防いだのかを、コードに沿って書きます。買う側から見た使い方は、X-Direct ブログの[「ダイヤフラムポンプ・油圧シリンダー・エアードライヤーを品名から探す」](https://www.exdirect.net/guide/diaphragm-pump-yuatsu-cylinder-air-dryer-hinmei-kara-sagasu#ref=vibeblog-hinmei)に書きました。
 
+「バイス」で商品名を集めると平バイス付きのバンドソーが混ざる話を、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「バイスにバンドソー」。明るい倉庫の棚に機械が並ぶ背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/e8a7725c41256e2f.jpg)](https://kurage.exbridge.jp/kuragev.php?id=e8a7725c41256e2f#ref=vibeblog-hinmei)
+
 ## 検索語は品名なのに、受けていたのは商品ページ1枚だった
 
 きっかけは Search Console の検索語です。X-Direct に来る検索語を90日ぶん並べると、「ベルトグラインダー」「コンターマシン」「背圧弁」「エアードライヤー」のように、型番もメーカー名も付かない品名だけの語がたくさんありました。
