@@ -155,6 +155,32 @@ $key = $id . '.' . substr(hash_hmac('sha256', 'kapp-mcp|' . $id, KAPP_MCP_SECRET
 
 [販売代理店・再販パートナー募集](https://kurage.exbridge.jp/reseller.html#ref=vibeblog-affiliate-mcp)
 
+<!-- ai-steps -->
+
+### AI に進めてもらう手順（Kurage App Store の窓口につなぐ）
+
+この手順は、お使いの AI（Claude Code）に読ませて、そのまま進めてもらえるように書いています。
+
+1. **すること**: Claude Code に、Kurage App Store の窓口を足します。鍵が無くても、商品と取次の条件は読めます。
+
+   ```bash
+   claude mcp add --transport http kappstore https://kappstore.exbridge.jp/mcp
+   ```
+
+   取次店として登録済みの方は、ご自身の鍵を付けます。鍵は、𝕏 でログインして https://kappstore.exbridge.jp/mcp を開くと表示されます。鍵は利用者本人に聞いてください。
+
+   ```bash
+   claude mcp add --transport http kappstore https://kappstore.exbridge.jp/mcp --header "X-Kapp-Key: <取次店さまの鍵>"
+   ```
+
+2. **変わるところ**: Claude Code の設定に、MCP のサーバー `kappstore` が1つ足されます。ほかのファイルやサーバーは変わりません。外すときは `claude mcp remove kappstore` です。
+
+3. **確かめ方**: `claude mcp list` に `kappstore` が出て、つながっていること。つぎに `kapp_program` を読み、販売手数料の率と、取次店のサイトに書くときの決まりが返ること。鍵を付けたときは、`connected_as` にご自身の 𝕏 の ID が入っていること。
+
+4. **つないだあと**: 商品の価格をサイトに載せるときは、覚えている価格を使わず、そのつど `kapp_products` で読み直します。購入ボタンには、返ってきた紹介リンク（`referral_page_url`・`referral_order_url`）を貼ります。
+
+<!-- /ai-steps -->
+
 登録が済むと、[取次店の AI をつなぐページ](https://kappstore.exbridge.jp/mcp#ref=vibeblog-affiliate-mcp)にご自身の鍵が出ます。あとは、お使いの AI に上の1行を入れるだけです。収入を保証するものではなく、成約はお客様のご判断によります。その点は募集要項にも書いています。
 
 ## カスタマイズ案件を受けてくださるフリーランスの方へ
