@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [OpenAIの「Perplexity」指標とEthereum・Bitcoinにおける量子耐性など最新の技術動向 12-22](2026-12-22-ai-news.html)
 - [SenateとExport Controlsで読む：米上院が半導体輸出規制を強化：地政学リスクとチップ供給への影響 12-21](2026-12-21-ai-news-4.html)
 - [TheとSECで読む：米上院による半導体輸出規制とAnthropicを巡るAI安全性の動向 12-21](2026-12-21-ai-news-3.html)
 - [Senateで読む：米上院が新チップ輸出規制を可決、半導体業界と国際技術貿易に与える影響 12-21](2026-12-21-ai-news-2.html)
