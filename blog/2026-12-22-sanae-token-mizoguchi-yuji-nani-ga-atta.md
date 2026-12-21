@@ -22,6 +22,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 調べたことは、溝口勇児氏がトレーナーから FiNC を創業し、WEIN、BreakingDown、REAL VALUE（リアルバリュー）、NoBorder へと進んだ歩みとあわせて、電子書籍にまとめました。この記事では、サナエトークンの経緯と、調べ方、書かないと決めたことを書きます。
 
+約1分の動画にもまとめました。人物の写真は使わず、出どころで確かめたことだけを話しています。
+
+[![Kurage の驚きのショート動画「サナエトークンとは」。夜の机に広げた新聞と年表の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/57560b4b26d6f757.jpg)](https://kurage.exbridge.jp/kuragev.php?id=57560b4b26d6f757#ref=vibeblog-mizoguchi-yuji)
+
 ## サナエトークンの経緯
 
 日付は日本時間です。出どころは、報道、本人と会社の X、金融庁の大臣記者会見の概要、衆議院の会議録です。
