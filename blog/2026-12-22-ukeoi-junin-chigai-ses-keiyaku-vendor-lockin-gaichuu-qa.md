@@ -12,7 +12,7 @@ layout: default
 permalink: /blog/2026-12-22-ukeoi-junin-chigai-ses-keiyaku-vendor-lockin-gaichuu-qa.html
 pickup: [AI経営]
 og_stat: "請負と準委任の違い"
-og_stat_label: "SES 契約・ベンダーロックイン・EOL 対応を1問1ページで"
+og_stat_label: "SES 契約・ベンダーロックインも1問1ページで"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
@@ -23,6 +23,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 たとえば[「請負と準委任の違いは？システム開発の契約はどちらで結ぶべきか」](https://exbridge.jp/vendor-qa/q/ukeoi-junin-chigai.html#ref=vibeblog-vendorqa)のページを開くと、最初に2〜3文の短い答えがあり、そのあとに民法の条文と判例の根拠、担当者がまずやること、ベンダーへ送る文の例が続きます。
 
 この記事では、なぜ不満の言い方ではなく用語を入口にしたのか、1ページに何を載せたのか、根拠をどう付けたのかを書きます。
+
+「ITベンダー 不満」が月0件だった話と、Q&A の作りを、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「「不満」は検索ゼロ」。明るい事務所で契約書のバインダーとノートパソコンを見比べる担当者の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/1f400bb2d547b2e3.jpg)](https://kurage.exbridge.jp/kuragev.php?id=1f400bb2d547b2e3#ref=vibeblog-vendorqa)
 
 ## 「ITベンダー 不満」は、ほとんど検索されていない
 
