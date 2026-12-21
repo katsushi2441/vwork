@@ -138,6 +138,12 @@ ODBC は、どのデータベースにも同じ方法でつなぐための共通
 
 ソースコードがあれば、ほかの会社が作ったシステムでも、使った時間だけの精算で当社がシステム保守をお受けします。詳しくは [X-Direct Kurage 保守サービス](https://kappstore.exbridge.jp/helpdesk/#ref=vibeblog-vendor-lockin) をご覧ください。
 
+## いまのシステムを見て、乗り換えられるか見立てます
+
+ソースコードを渡してもらえない、データを読ませてもらえない、ベンダーを替えたくても替えられない。そうしたシステムをお使いでしたら、当社が見て、ソースコードとデータを手元に取り戻す道と、乗り換えられるかを見立てます。契約書や作業報告があれば、それも一緒に見ます。
+
+- [乗り換えの相談をする（株式会社エクスブリッジ）](https://exbridge.jp/contact.php?topic=norikae#ref=vibeblog-vendor-lockin-norikae&from=https%3A%2F%2Fexbridge.jp%2Fvibeblog%2F2026-12-17-vendor-lockin-kikan-system-data-seigen.html)
+
 ## この考えを本にしています
 
 ここに書いたベンダーロックインの話と、エクスブリッジを創業した理由は、電子書籍『AIシステム基盤の作り方』の終章と第15章にも書きました。本は、書いている途中の下書きの版から X-Direct Kurage Mind で公開しています。
