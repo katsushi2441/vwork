@@ -5,3 +5,4 @@ __pycache__/
 config.yml
 
 storage/easy_vibe_stage1_progress.json
+outputs/zaiko_excel_check/
