@@ -12,7 +12,7 @@ layout: default
 permalink: /blog/2026-12-23-moneynotora-nambara-keireki-dareno-kotoba.html
 pickup: [業務システムの事例]
 og_stat: "南原竜樹"
-og_stat_label: "マネーの虎の経歴・誰の言葉かを分けて AI に"
+og_stat_label: "マネーの虎の経歴・誰の言葉かを分ける"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
