@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 16:23:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:42:56 +0000</lastBuildDate>
     <item>
       <title>MetaのAIエージェント「Muse」が変えるSNSの未来と、Apple Silicon向けLinuxの進化 12-23</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news.html</guid>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
       <description>MetaのAIエージェント「Muse」によるSNSの自動化や、Apple Silicon向け新Linux「Aurora Silicon」の登場など、最新技術ニュースを解説します。BoschのAPI公開や医療への技術活用も網羅しています。</description>
+    </item>
+    <item>
+      <title>Agentsで読む：Mistralの科学研究支援とCognition社のDevinがモバイルへ：AIエージェントの進化 12-23</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news-2.html</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Mistralが科学研究支援プログラムを発表し、Cognition社のAIコーディングエージェントDevinがiPhoneやiPadに対応しました。MetaのSNS進化やSpaceXのStarship Flight 16の成功など最新動向を解説します。</description>
     </item>
     <item>
       <title>OpenAIのGPT-AdaとAnthropicの新モデルが示す次世代AIの進化 12-22</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docuseal-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>電子契約のオープンソース「DocuSeal」を自社のサーバーに Docker で立て、日本語の管理画面で契約書を送り、相手に入力と手書きの署名をしてもらうまでを解説した電子書籍『DocuSeal 入門』の紹介です。v3.3.5 で管理画面の日本語が10%しかないこと、完成 PDF で人名の「﨑」が空白になることを確かめ、直し方を書いています。</description>
-    </item>
-    <item>
-      <title>Perplexityの350億ドル評価とOracle、NVIDIAが牽引するAIインフラ投資の最前線 12-15</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-4.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>PerplexityがNvidiaからの出資を含む資金調達を行い、企業価値350億ドルを達成しました。また、OracleのAI投資計画やダイヤモンドを用いたチップ冷却技術、DeepSeekの新モデルなど最新動向を解説します。</description>
     </item>
   </channel>
 </rss>
