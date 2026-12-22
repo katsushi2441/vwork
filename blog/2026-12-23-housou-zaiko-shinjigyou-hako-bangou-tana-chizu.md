@@ -11,8 +11,8 @@ date: 2026-12-23
 layout: default
 permalink: /blog/2026-12-23-housou-zaiko-shinjigyou-hako-bangou-tana-chizu.html
 pickup: [業務システムの事例]
-og_stat: "包装会社 × 在庫・ロケーション管理"
-og_stat_label: "箱の番号から棚の地図まで"
+og_stat: "ロケーション管理"
+og_stat_label: "段ボール会社の新規事業"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
