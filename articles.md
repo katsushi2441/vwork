@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Securityで読む：OpenAIのセキュリティ緩和とClaudeの監査制限：AIセキュリティの現状 12-22](2026-12-22-ai-news-4.html)
 - [Anthropicの新型モデル登場とOpenAIによるサイバーセキュリティ規制緩和の動向 12-22](2026-12-22-ai-news-3.html)
 - [OpenAIのGPT-AdaとAnthropicの新モデルが示す次世代AIの進化 12-22](2026-12-22-ai-news-2.html)
 - [OpenAIの「Perplexity」指標とEthereum・Bitcoinにおける量子耐性など最新の技術動向 12-22](2026-12-22-ai-news.html)

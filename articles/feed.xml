@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 04:11:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 10:25:02 +0000</lastBuildDate>
     <item>
       <title>OpenAIのGPT-AdaとAnthropicの新モデルが示す次世代AIの進化 12-22</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-22-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-22-ai-news.html</guid>
       <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenAIがAI進歩の制御指標として検討するPerplexityの課題や、Ethereumにおける量子コンピューティング攻撃への対策、Bitcoinのセキュリティを維持した新手法など、最新の技術動向を解説します。</description>
+    </item>
+    <item>
+      <title>Securityで読む：OpenAIのセキュリティ緩和とClaudeの監査制限：AIセキュリティの現状 12-22</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-22-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-22-ai-news-4.html</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenAIがセキュリティ専門家向けにモデル制限を緩和した最新動向や、ClaudeによるXSS監査での権限不足の問題、Google AI部門の離職ニュース、Kimi AIの新モデル「K3.2 Flash」のリリース情報を解説します。</description>
     </item>
     <item>
       <title>Anthropicの新型モデル登場とOpenAIによるサイバーセキュリティ規制緩和の動向 12-22</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-guacamole-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>ブラウザだけで社内の PC・サーバーに SSH・RDP・VNC でつなぐオープンソース Apache Guacamole を、自社のサーバーに Docker で立てて社員に使ってもらうまでを書いた電子書籍『Apache Guacamole 入門』の紹介です。画面の日本語は本体の64.1%、SSH はフォントを指定しないと日本語が崩れること、中継の IP を書かないと偽の X-Forwarded-For で総当たり対策をすり抜けられることを、1.6.0 で実際に確かめて書いています。</description>
-    </item>
-    <item>
-      <title>LibreDesk 入門｜メールとチャットの問い合わせを1つの受信トレイで受けるヘルプデスクを自社の VPS に日本語で立てる本（導入・日本語化・使い方）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-libredesk-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-libredesk-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>メールとサイトのチャットを1つの受信トレイにまとめるオープンソースのヘルプデスク LibreDesk を、自社の VPS に日本語で立てて使い始めるまでを書いた電子書籍『LibreDesk 入門』の紹介です。公式のイメージでは日本語にならない理由、本家の訳で画面に記号が出ていた25か所の直し方、http の IP で開くとログインが残らない落とし穴を、当社が実際にビルドして確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>
