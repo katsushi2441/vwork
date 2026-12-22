@@ -22,7 +22,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 先に断っておくと、当社は卸売会社ではありません。工具と機械のネット通販 X-Direct（エックスダイレクト）を運営していて、そこでは Vibe-Cart・Price Book・Order Desk を毎日使っていますが、Web Order と OCR Work は自社の業務では使っておらず、動きはデモと手元の試験で確かめています。この記事も、ソースコードと README で確かめたことだけを書きます。
 
-<!-- SHORT -->
+卸売会社が受発注とネット通販の代行を新しい事業にできる理由は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「卸が事務も売る時代」。卸の事務所で FAX から出る紙と、棚と端末へ光の線がつながる背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/c5b4f252b23b2086.jpg)](https://kurage.exbridge.jp/kuragev.php?id=c5b4f252b23b2086#ref=vibeblog-oroshi-juhatchu-shinjigyou)
 
 ## サービスの形と、5つのシステムの受け持ち
 
