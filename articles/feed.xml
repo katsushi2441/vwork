@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:25:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 16:23:25 +0000</lastBuildDate>
+    <item>
+      <title>MetaのAIエージェント「Muse」が変えるSNSの未来と、Apple Silicon向けLinuxの進化 12-23</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news.html</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <description>MetaのAIエージェント「Muse」によるSNSの自動化や、Apple Silicon向け新Linux「Aurora Silicon」の登場など、最新技術ニュースを解説します。BoschのAPI公開や医療への技術活用も網羅しています。</description>
+    </item>
     <item>
       <title>OpenAIのGPT-AdaとAnthropicの新モデルが示す次世代AIの進化 12-22</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-22-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-4.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>PerplexityがNvidiaからの出資を含む資金調達を行い、企業価値350億ドルを達成しました。また、OracleのAI投資計画やダイヤモンドを用いたチップ冷却技術、DeepSeekの新モデルなど最新動向を解説します。</description>
-    </item>
-    <item>
-      <title>Apache Guacamole 入門｜VPN を配らずにブラウザから社内の PC・サーバーへ SSH・RDP・VNC でつなぐ本（日本語・2段階認証・総当たり対策）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-guacamole-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-guacamole-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>ブラウザだけで社内の PC・サーバーに SSH・RDP・VNC でつなぐオープンソース Apache Guacamole を、自社のサーバーに Docker で立てて社員に使ってもらうまでを書いた電子書籍『Apache Guacamole 入門』の紹介です。画面の日本語は本体の64.1%、SSH はフォントを指定しないと日本語が崩れること、中継の IP を書かないと偽の X-Forwarded-For で総当たり対策をすり抜けられることを、1.6.0 で実際に確かめて書いています。</description>
     </item>
   </channel>
 </rss>
