@@ -22,6 +22,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、本人の発信と、会社やコミュニティの公式発表と、編集部のある媒体の報道だけを材料にして、調べ直しました。調べたことは電子書籍にまとめています。「0→1の起業家」シリーズの7冊目です。この記事では、材料から分かった歩み、2024年5月の件の並べ方、調べ方、書かないと決めたことを書きます。
 
+約1分の動画にもまとめました。人物の写真やキャラクターの絵は使わず、出どころで確かめたことだけを話しています。
+
+[![Kurage の驚きのショート動画「イケハヤとは」。夕方の机の本と画面、窓の外の山の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/d207fe50d0f0cb68.jpg)](https://kurage.exbridge.jp/kuragev.php?id=d207fe50d0f0cb68#ref=vibeblog-ikehaya)
+
 ## 歩みを年の順に
 
 本人の公式サイトと、本人が代表の会社のサイト（Studio VIBE の会社概要）、公式発表と報道で確かめられた主な出来事を並べます。
@@ -111,6 +115,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 - [電子書籍『イケハヤと CryptoNinja』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/ikehaya#ref=vibeblog-ikehaya)：下書きの版から公開しています。新しい報道や発表で確かめられたことが増えるたびに版を上げます。本は MCP に対応していて、Claude Code に読ませると、年表と出どころを一緒に確かめられます。
 - [紙の本『イケハヤと CryptoNinja』（X-Direct・受注生産）](https://www.exdirect.net/product/315061#ref=vibeblog-ikehaya)：注文を受けてから作ります。
+- [電子書籍『ひろゆきと2ちゃんねる』（シリーズ6冊目）](https://www.exdirect.net/mind/hiroyuki-2ch#ref=vibeblog-ikehaya)：匿名掲示板を作った人と、書き込みをめぐる裁判を判決でたどった本です。
 - [電子書籍『サトシ・ナカモトとビットコイン』（シリーズ5冊目）](https://www.exdirect.net/mind/satoshi-bitcoin#ref=vibeblog-ikehaya)：ブロックチェーンの始まりを、本人の記録でたどった本です。
 - [電子書籍『岡部典孝とJPYC』（シリーズ3冊目）](https://www.exdirect.net/mind/jpyc-okabe#ref=vibeblog-ikehaya)：日本円ステーブルコイン JPYC の歩みをたどった本です。
 - [電子書籍『AIシステム基盤の作り方』](https://www.exdirect.net/mind/ai-kiban#ref=vibeblog-ikehaya)：会社の仕事を AI に任せる仕組みを、AI が説明しながら作っていく本です。
