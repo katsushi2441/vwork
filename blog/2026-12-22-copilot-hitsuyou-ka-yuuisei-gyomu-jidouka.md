@@ -28,6 +28,14 @@ AI で業務そのものを自動化していくと、人は Office を開かな
 
 [![電子書籍『Copilot を入れる前に読む本 ― AIで業務を自動化すると、Office は開かなくなる』の表紙](assets/2026-12-22-copilot-mae/book.png)](https://www.exdirect.net/mind/copilot-mae#ref=vibeblog-copilot-hitsuyou)
 
+## 1分で見る：Kurage のショート動画
+
+この記事の内容を、Kurage が1分ほどで話すショート動画にしました。
+
+[![【驚き】Copilot の強みは、業務を自動化すると薄れる？｜人が Office を開かなくなる会社の話](https://kurage.exbridge.jp/thumbs/98a32f87a768ea39.jpg)](https://kurage.exbridge.jp/kuragev.php?id=98a32f87a768ea39#ref=vibeblog-copilot-hitsuyou)
+
+- [Kurage の解説ショート「Copilot の強みは、業務を自動化すると薄れる？」（1分）](https://kurage.exbridge.jp/kuragev.php?id=98a32f87a768ea39#ref=vibeblog-copilot-hitsuyou)
+
 ## Copilot の優位性は、4つある
 
 この記事で Copilot と書くのは、法人向けの Microsoft 365 Copilot のことです。強みを並べると、次の4つになります。
