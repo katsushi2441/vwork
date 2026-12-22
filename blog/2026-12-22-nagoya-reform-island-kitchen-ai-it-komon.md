@@ -94,3 +94,6 @@ https://exbridge.jp/contact.php?subject=事務所リフォームについて#ref
 
 ・AI-IT顧問契約の中身と料金
 https://exbridge.jp/ai-it-komon.html
+
+・同じ件を X-Direct のブログにも書きました
+https://www.exdirect.net/guide/nagoya-reform-kaisha-boshu-island-kitchen#ref=vibeblog-reform
