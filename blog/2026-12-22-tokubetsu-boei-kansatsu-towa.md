@@ -24,7 +24,7 @@ og_stat_note: "国会の答弁と過去の4件で読む"
 
 要点は、Kurage が話す1分ほどのショート動画にもしています。
 
-<!-- kosatsu-short -->
+[![Kurage の驚きのショート動画「大臣は対象外」。朝の記録保管室の机に綴じた書類と虫眼鏡が置かれた背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/55ecf19488144e86.jpg)](https://kurage.exbridge.jp/kuragev.php?id=55ecf19488144e86#ref=vibeblog-kansatsu-towa)
 
 ## 特別防衛監察とは：答弁で述べられた定義
 
