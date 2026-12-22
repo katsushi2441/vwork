@@ -11,8 +11,8 @@ date: 2026-12-22
 layout: default
 permalink: /blog/2026-12-22-gmo-kumagai-keireki-techoujutsu-memo-ai.html
 pickup: [業務システムの事例]
-og_stat: "GMO熊谷社長の経歴と手帳術"
-og_stat_label: "書いて見返す習慣を、メモと AI で"
+og_stat: "GMO熊谷社長"
+og_stat_label: "経歴と手帳術・書いて見返す習慣を AI で"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
