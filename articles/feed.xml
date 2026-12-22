@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:43:02 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 04:11:35 +0000</lastBuildDate>
     <item>
       <title>OpenAIのGPT-AdaとAnthropicの新モデルが示す次世代AIの進化 12-22</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-22-ai-news-2.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-22-ai-news.html</guid>
       <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenAIがAI進歩の制御指標として検討するPerplexityの課題や、Ethereumにおける量子コンピューティング攻撃への対策、Bitcoinのセキュリティを維持した新手法など、最新の技術動向を解説します。</description>
+    </item>
+    <item>
+      <title>Anthropicの新型モデル登場とOpenAIによるサイバーセキュリティ規制緩和の動向 12-22</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-22-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-22-ai-news-3.html</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Anthropicが3Dスキルを強化したSonnetおよびOpusの新モデルを発表しました。またOpenAIはサイバーセキュリティ専門家向けにモデル制限を緩和し、Googleでは開発速度への懸念から従業員の離職が発生しています。</description>
     </item>
     <item>
       <title>TypeScriptのContent Mapper APIとAnthropicへのアクセス制限：開発者が向き合う最新技術動向 12-21</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-libredesk-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>メールとサイトのチャットを1つの受信トレイにまとめるオープンソースのヘルプデスク LibreDesk を、自社の VPS に日本語で立てて使い始めるまでを書いた電子書籍『LibreDesk 入門』の紹介です。公式のイメージでは日本語にならない理由、本家の訳で画面に記号が出ていた25か所の直し方、http の IP で開くとログインが残らない落とし穴を、当社が実際にビルドして確かめた範囲で書いています。</description>
-    </item>
-    <item>
-      <title>EspoCRM 入門｜顧客管理とテレアポの通話記録を、共有レンタルサーバーに日本語で立てる本</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-espocrm-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-espocrm-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>オープンソースの顧客管理システム「EspoCRM」を、共有レンタルサーバーに日本語で立てて、テレアポの通話記録と商談の管理に使い始めるまでを解説した電子書籍『EspoCRM 入門』の紹介です。EspoCRM 10.0.6 で、同梱の .htaccess が 500 エラーになる原因3つ、FTP だけの環境の壁、Lead が「鉛」と訳される誤訳の直し方を確かめて書いています。</description>
     </item>
   </channel>
 </rss>
