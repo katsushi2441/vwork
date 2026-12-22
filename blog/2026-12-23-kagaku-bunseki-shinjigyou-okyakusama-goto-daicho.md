@@ -11,8 +11,8 @@ date: 2026-12-23
 layout: default
 permalink: /blog/2026-12-23-kagaku-bunseki-shinjigyou-okyakusama-goto-daicho.html
 pickup: [業務システムの事例]
-og_stat: "化学分析会社 × 化学物質管理の支援"
-og_stat_label: "お客様ごとに台帳を置く設計"
+og_stat: "化学物質管理"
+og_stat_label: "化学分析会社が始める支援サービス"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
@@ -21,6 +21,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 電子書籍[『化学分析会社が始める化学物質管理の支援サービス ― AI時代に挑戦すべき新規事業、事業計画からシステム導入まで』](https://www.exdirect.net/mind/kagaku-bunseki-shinjigyou#ref=vibeblog-kagaku-bunseki-shinjigyou)を書きました。シリーズ「AI時代に挑戦すべき新規事業」の2冊目で、中小の化学分析会社の経営者や新規事業の担当の方に向けて、分析を頼んでくるお客様の化学物質の法令対応の事務を、台帳のシステムを使って一緒に回すサービスを始めるための計画と、システムの導入の手順をまとめた本です。
 
 土台にするのは、当社が作った5つの台帳（化学物質管理台帳・危険物 指定数量台帳・PRTR・WDS 台帳・特殊健診・作業環境測定台帳・分析データ台帳）です。
+
+化学分析会社がこの事業を始められる理由は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「分析の先にある仕事」。分析室の窓の外に工場の灯りが並ぶ背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/42e45f4111ef6290.jpg)](https://kurage.exbridge.jp/kuragev.php?id=42e45f4111ef6290#ref=vibeblog-kagaku-bunseki-shinjigyou)
 
 本を書きながらいちばん考えたのは、1つの会社が自分で使う前提で作った台帳を、分析会社が多くのお客様のために動かすとき、どう置いてどう分けるかでした。この記事では、その部分を技術の側から書きます。内容はコードと手順書で確かめたことだけです。
 
@@ -96,6 +100,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 - [電子書籍『化学分析会社が始める化学物質管理の支援サービス』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/kagaku-bunseki-shinjigyou#ref=vibeblog-kagaku-bunseki-shinjigyou)：シリーズ「AI時代に挑戦すべき新規事業」の2冊目です。事業計画と、5つの台帳の導入から運用・保守までをまとめました。AI（MCP）にこの本を読ませて、事業計画の下書きやカスタマイズを一緒に進められます。
 - [前の本『AI駆動 化学物質管理の始め方』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/kagaku-kanri#ref=vibeblog-kagaku-bunseki-shinjigyou)：台帳を自社に置いて使う人に向けて、設置と日々の操作を書いた本です。
+- [シリーズ1冊目『印刷会社が始めるNFT真贋証明』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/insatsu-nft-shingan#ref=vibeblog-kagaku-bunseki-shinjigyou)：同じシリーズ「AI時代に挑戦すべき新規事業」の、印刷会社の本です。
 - Kurage 化学物質管理台帳：[商品ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=ed5566c3e6973f3f#ref=vibeblog-kagaku-bunseki-shinjigyou)・[デモ](https://proto.exbridge.jp/kkagaku/#ref=vibeblog-kagaku-bunseki-shinjigyou)・[ソースコード（GitHub）](https://github.com/katsushi2441/kkagaku)
 - Kurage 危険物 指定数量台帳：[商品ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=f5b6e025d5205bc7#ref=vibeblog-kagaku-bunseki-shinjigyou)・[デモ](https://proto.exbridge.jp/kkikenbutsu/#ref=vibeblog-kagaku-bunseki-shinjigyou)・[ソースコード（GitHub）](https://github.com/katsushi2441/kkikenbutsu)
 - Kurage PRTR・WDS 台帳：[商品ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=c2125a1850107084#ref=vibeblog-kagaku-bunseki-shinjigyou)・[デモ](https://proto.exbridge.jp/kprtr/#ref=vibeblog-kagaku-bunseki-shinjigyou)・[ソースコード（GitHub）](https://github.com/katsushi2441/kprtr)
