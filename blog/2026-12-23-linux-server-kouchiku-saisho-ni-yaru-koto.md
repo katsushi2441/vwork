@@ -21,6 +21,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 Ubuntu が入って、別のPCの VSCode から SSH でつながったところで、「次は何を入れればいいのか」という話になりました。その場で答えた内容を、順番どおりに書いておきます。デスクトップ版の Ubuntu をサーバーとして使う前提です。
 
+なぜ最初にスリープを止めるのか、ufw の順番で何が起きるのかは、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「デスクトップ版は寝る」。夜の机の上で小型PCが緑のランプを灯して目を覚ます背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/3b9b3ff618102535.jpg)](https://kurage.exbridge.jp/kuragev.php?id=3b9b3ff618102535#ref=vibeblog-linux-server-kouchiku)
+
 ## まず SSH を入れて、別のPCからつなぐ
 
 デスクトップ版の Ubuntu には、SSH のサーバーが最初から入っていません。サーバーの画面で端末を開いて、入れます。
