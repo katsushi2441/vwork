@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:48:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:57:36 +0000</lastBuildDate>
     <item>
       <title>Hacker Newsの隠れた機能を解明する：高度なデータ抽出のための技術的アプローチ 12-24</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news.html</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
       <description>Hacker Newsの未ドキュメントな隠れた機能を網羅したリポジトリを紹介します。公式には公開されていない難解な挙動や高度なデータ抽出のための技術的アプローチを解説しており、開発者にとって非常に有用な資料です。</description>
+    </item>
+    <item>
+      <title>AnthropicのAIエージェント化とCloudflareが警鐘を鳴らすAIハッキングの急増 12-24</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-2.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AnthropicでAIエージェントが主導権を握る体制への移行や、Cloudflareが報告したAI悪用によるサイバー攻撃依頼の3,000%急増など、最新のAI動向とセキュリティリスクを解説します。</description>
     </item>
     <item>
       <title>CognitionのDevinがiPhoneへ展開、MetaのAIエージェント「Muse」による自動連携など最新動向 12-23</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-theyworkforyou-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>英国 mySociety のオープンソース TheyWorkForYou を日本の国会会議録で動かし、議員の発言を日本語で全文検索できるサイトを自前で立てるまでを書いた電子書籍『TheyWorkForYou 入門』の紹介です。2026年6月の25会議・1,397発言を取り込み、素のままでは日本語が1件も引けない原因を5つの修正で直した記録、郵便番号から選挙区を引く画面、参議院の賛否の取り込みを、確かめた範囲で書いています。</description>
-    </item>
-    <item>
-      <title>BillionMail 入門｜メルマガ配信を自社の VPS で始める（SPF・DKIM・DMARC・OP25B まで日本語で解説した電子書籍）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-billionmail-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-billionmail-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>オープンソースのメール配信システム BillionMail を自社の VPS に立て、自社のドメインからメルマガを送れるようにするまでを解説した電子書籍『BillionMail 入門』の紹介です。v4.9.0 を実際に入れて確かめたことと、SPF・DKIM・DMARC、逆引き、25番ポート、IP ウォームアップという届けるための実務を、確かめた範囲と確かめていない範囲を分けて書いています。</description>
     </item>
   </channel>
 </rss>
