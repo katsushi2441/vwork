@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:58:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:48:03 +0000</lastBuildDate>
+    <item>
+      <title>Hacker Newsの隠れた機能を解明する：高度なデータ抽出のための技術的アプローチ 12-24</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Hacker Newsの未ドキュメントな隠れた機能を網羅したリポジトリを紹介します。公式には公開されていない難解な挙動や高度なデータ抽出のための技術的アプローチを解説しており、開発者にとって非常に有用な資料です。</description>
+    </item>
     <item>
       <title>CognitionのDevinがiPhoneへ展開、MetaのAIエージェント「Muse」による自動連携など最新動向 12-23</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news-3.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-billionmail-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>オープンソースのメール配信システム BillionMail を自社の VPS に立て、自社のドメインからメルマガを送れるようにするまでを解説した電子書籍『BillionMail 入門』の紹介です。v4.9.0 を実際に入れて確かめたことと、SPF・DKIM・DMARC、逆引き、25番ポート、IP ウォームアップという届けるための実務を、確かめた範囲と確かめていない範囲を分けて書いています。</description>
-    </item>
-    <item>
-      <title>Perplexityの350億ドル評価とOracleのAI投資、そしてDeepSeekの衝撃 12-15</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-3.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>PerplexityがNVIDIAの出資を含む350億ドルの評価で資金調達を実施したほか、OracleのAIインフラ投資やDeepSeekの新モデル発表など、最新のAI動向を網羅します。ダイヤモンド冷却技術やWASMの再評価についても解説します。</description>
     </item>
   </channel>
 </rss>

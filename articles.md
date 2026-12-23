@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Hacker Newsの隠れた機能を解明する：高度なデータ抽出のための技術的アプローチ 12-24](2026-12-24-ai-news.html)
 - [ETHとClaudeで読む：CognitionのDevinやMetaのAIエージェントが変える次世代の技術動向 12-23](2026-12-23-ai-news-4.html)
 - [CognitionのDevinがiPhoneへ展開、MetaのAIエージェント「Muse」による自動連携など最新動向 12-23](2026-12-23-ai-news-3.html)
 - [Agentsで読む：Mistralの科学研究支援とCognition社のDevinがモバイルへ：AIエージェントの進化 12-23](2026-12-23-ai-news-2.html)
