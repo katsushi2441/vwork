@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:42:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:34:42 +0000</lastBuildDate>
+    <item>
+      <title>CognitionのDevinがiPhoneへ展開、MetaのAIエージェント「Muse」による自動連携など最新動向 12-23</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news-3.html</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Cognition社のAIコーディングエージェント「Devin」がiPhoneやiPadに対応した最新動向を解説します。MetaのAIエージェント「Muse」による自動スケジューリングや、OpenTelemetryを用いたSQLクエリ最適化の手法も紹介します。</description>
+    </item>
     <item>
       <title>MetaのAIエージェント「Muse」が変えるSNSの未来と、Apple Silicon向けLinuxの進化 12-23</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-sculta-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>部品の形を文章で書いて3Dにするオープンソースの AI CAD「Sculta」を、Claude Code に日本語で頼んで使い、社内の CAD で開ける STEP にするまでを書いた電子書籍『Sculta 入門』の紹介です。面取りを穴のあとにすると STEP が平面1,264枚に崩れる実測、日本語の刻印の入れ方、AI が書ける場所を作業フォルダに閉じる設定を、v0.4.6 で確かめた範囲で書いています。</description>
-    </item>
-    <item>
-      <title>DocuSeal 入門｜電子契約を自社サーバーで。日本語の管理画面と「﨑」が消える PDF の直し方まで確かめた本</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docuseal-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docuseal-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>電子契約のオープンソース「DocuSeal」を自社のサーバーに Docker で立て、日本語の管理画面で契約書を送り、相手に入力と手書きの署名をしてもらうまでを解説した電子書籍『DocuSeal 入門』の紹介です。v3.3.5 で管理画面の日本語が10%しかないこと、完成 PDF で人名の「﨑」が空白になることを確かめ、直し方を書いています。</description>
     </item>
   </channel>
 </rss>
