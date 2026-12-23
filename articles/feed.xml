@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:34:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:58:31 +0000</lastBuildDate>
     <item>
       <title>CognitionのDevinがiPhoneへ展開、MetaのAIエージェント「Muse」による自動連携など最新動向 12-23</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news-3.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news.html</guid>
       <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
       <description>MetaのAIエージェント「Muse」によるSNSの自動化や、Apple Silicon向け新Linux「Aurora Silicon」の登場など、最新技術ニュースを解説します。BoschのAPI公開や医療への技術活用も網羅しています。</description>
+    </item>
+    <item>
+      <title>ETHとClaudeで読む：CognitionのDevinやMetaのAIエージェントが変える次世代の技術動向 12-23</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-23-ai-news-4.html</guid>
+      <pubDate>Wed, 23 Dec 2026 09:00:00 +0000</pubDate>
+      <description>CognitionのAIコーディングエージェントDevinがiOS対応を開始したほか、MetaによるAIエージェント間の相互通信やClaudeを用いたビットコインの量子耐性分析など、最新の技術動向を詳しく解説します。</description>
     </item>
     <item>
       <title>Agentsで読む：Mistralの科学研究支援とCognition社のDevinがモバイルへ：AIエージェントの進化 12-23</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-ai-news-3.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>PerplexityがNVIDIAの出資を含む350億ドルの評価で資金調達を実施したほか、OracleのAIインフラ投資やDeepSeekの新モデル発表など、最新のAI動向を網羅します。ダイヤモンド冷却技術やWASMの再評価についても解説します。</description>
-    </item>
-    <item>
-      <title>Sculta 入門｜AI に日本語で頼んで部品の3D CADデータを作る本（導入・使い方・STEP書き出し）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-sculta-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-sculta-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>部品の形を文章で書いて3Dにするオープンソースの AI CAD「Sculta」を、Claude Code に日本語で頼んで使い、社内の CAD で開ける STEP にするまでを書いた電子書籍『Sculta 入門』の紹介です。面取りを穴のあとにすると STEP が平面1,264枚に崩れる実測、日本語の刻印の入れ方、AI が書ける場所を作業フォルダに閉じる設定を、v0.4.6 で確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>
