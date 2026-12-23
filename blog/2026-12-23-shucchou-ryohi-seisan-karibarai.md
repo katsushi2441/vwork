@@ -21,6 +21,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 最初の版は、旅費交通費や立て替えた経費を、申請から承認、経理の確認、支払い、仕訳の CSV まで進めるものでした。そのときの記事は[経費精算システムをオンプレミスで](https://exbridge.jp/vibeblog/2026-12-10-keihi-seisan-system-on-premise-kurage-keihi-seisan.html#ref=vibeblog-shucchou-ryohi)に書いています。そこでは「まだ無いもの」に日当と仮払いを挙げていました。この記事では、その2つを足すときに決めたことを書きます。
 
+決めたことのうち「上限を超えても止めない」は、Kurage が1分ほどで話すショート動画にもしました。
+
+[![Kurage の驚きのショート動画「上限超えでも止めない」。出張のかばんと領収書、精算の札が光る机の背景に大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/02867551274dbbf2.jpg)](https://kurage.exbridge.jp/kuragev.php?id=02867551274dbbf2#ref=vibeblog-shucchou-ryohi)
+
 ## 足したものの流れ
 
 出張は、経費の申請とは別の「出張の申請」から始まります。
