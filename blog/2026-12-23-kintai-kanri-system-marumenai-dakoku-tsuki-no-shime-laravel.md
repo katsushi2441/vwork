@@ -22,6 +22,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、作りながら決めたこと（どこで線を引いたか）と、デモを見直していて見つけた夜勤の失敗を書きます。
 
+どんなシステムかは、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「打刻を丸めない」。朝の事務所の背景に大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/ddfeee58e856d0dc.jpg)](https://kurage.exbridge.jp/kuragev.php?id=ddfeee58e856d0dc#ref=vibeblog-kattend)
+
 ## 土台は Laravel 13 と Filament 5
 
 画面は Filament 5 の管理画面の部品で組み、データは SQLite に入れています。PHP 8.3 が動くレンタルサーバーに置けるように、composer の platform を PHP 8.3 に固定しました。手元の PHP は 8.1 なので、開発と試験は Docker の中で動かしています。
