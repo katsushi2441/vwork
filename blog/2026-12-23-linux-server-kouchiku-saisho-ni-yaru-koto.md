@@ -5,7 +5,7 @@ title_hatena: "Linuxサーバー構築で最初にやること｜Ubuntu 22.04・
 title_blogger: "Linuxサーバー 構築 最初にやること Ubuntu 22.04 SSH Docker ufw スリープ 無効 unattended-upgrades Claude Code 小型PC"
 seo_title: "Linuxサーバー構築で最初にやること｜Ubuntu 22.04・SSHの次"
 head_keyword: "Linuxサーバー構築"
-description: "小型PCに Ubuntu 22.04 を入れて社内のサーバーにするとき、最初にやることを順番に書きました。SSH を入れて別のPCからつなぐところから始め、git・Docker・Python、Claude Code のための Node.js、スリープを止める設定と日本時間、ufw と自動のセキュリティ更新、htop と tmux までのコマンドです。"
+description: "小型PCに Ubuntu 22.04 を入れて社内のサーバーにするとき、最初にやることを順番に書きました。SSH を入れて別のPCからつなぐところから始め、git・Docker・Python、Claude Code のための Node.js、スリープを止める設定と日本時間、ufw と自動のセキュリティ更新、htop と tmux までのコマンドです。業務システムを置くときの Apache・PHP・SQLite と、社内で https にするときに Windows の側で要る設定（Claude Code が書く cmd ファイル）も書きました。"
 tags: [Linux, Ubuntu, サーバー構築, SSH, Docker, ufw, Claude Code, VSCode]
 date: 2026-12-23
 layout: default
@@ -100,9 +100,56 @@ sudo apt -y install htop tmux
 - **htop**: 動いているものと、メモリや CPU の使い方を見ます。
 - **tmux**: SSH が切れても、作業を続けたまま残せます。長いインストールのときに助かります。
 
+## 業務システムを置くなら、Web サーバー・PHP・SQLite
+
+社内で使う業務システムを PHP で作るなら、Web サーバーと PHP、データを入れる SQLite を入れます。Ubuntu 22.04 なら、次のコマンドで PHP 8.1 が入ります。
+
+```bash
+sudo apt -y install apache2 php libapache2-mod-php php-sqlite3 php-mbstring php-xml php-curl sqlite3
+sudo ufw allow 'Apache Full'
+```
+
+- **Apache**: Web サーバーです。作ったページは `/var/www/` の下に置きます。
+- **PHP と php-sqlite3**: PHP から SQLite のファイルを読み書きするのに使います。
+- **SQLite**: データベースのサーバーを別に立てずに、1つのファイルにデータを入れられます。社内の少人数で使う業務システムなら、これで足ります。
+- **ufw**: `Apache Full` で、80番（http）と443番（https）の入口を開けます。
+
+`sudo apt -y install apache2` まで終わったら、作業するPCのブラウザで `http://サーバーのIPアドレス/` を開き、Apache の最初のページが出るかを確かめます。
+
+PHP が SQLite のファイルに書き込むときは、そのファイルと、ファイルを置いたフォルダの持ち主を Apache（`www-data`）にしておきます。ここを忘れると、画面は開くのに保存だけ失敗します。
+
+```bash
+sudo chown -R www-data:www-data /var/www/data
+```
+
+## 社内で https にするなら、Windows の側にも設定が要る
+
+社内だけで使うサーバーでも、ログインの画面があるなら https にします。ただし、社内の名前（例 `gyomu.lan`）には、インターネットで使う公開の証明書が出ません。そこで、社内用の証明書を自分で作ってサーバーに入れます。
+
+ここで、Windows の側にも設定が要ります。自分で作った証明書は、そのままでは Windows に「信頼できない」と判断され、ブラウザに警告が出ます。社内の名前でサーバーを開くには、その名前がサーバーの IP アドレスを指すようにもしておかなければなりません。
+
+当社は、この Windows 側の設定を、Claude Code に cmd ファイルとして書いてもらい、それを Windows で実行する流れで進めています。Claude Code はサーバーの側で証明書を作り、同じ流れで Windows に入れる cmd ファイルも書きます。cmd ファイルの中身は、だいたい次のとおりです。
+
+```bat
+@echo off
+rem 管理者として実行する
+certutil -addstore -f Root "%~dp0gyomu-ca.crt"
+findstr /c:"gyomu.lan" %SystemRoot%\System32\drivers\etc\hosts >nul || echo 192.168.1.50 gyomu.lan>>%SystemRoot%\System32\drivers\etc\hosts
+ipconfig /flushdns
+pause
+```
+
+- `certutil -addstore -f Root` で、社内用の証明書を「信頼されたルート証明機関」に入れます。
+- `hosts` に1行足して、`gyomu.lan` がサーバーの IP アドレスを指すようにします。
+- 右クリックの「管理者として実行」で動かします。普通に実行すると、どちらも書き込めずに失敗します。
+
+IP アドレスと名前は、それぞれの会社のものに置き換えます。社内のルーターや DNS で名前を引けるなら、`hosts` の行は要りません。
+
+cmd ファイルにしておくと、2台目、3台目のPCにも同じものを実行するだけで済みます。Windows の画面を1つずつ開いて設定するより、間違いが少なく済みます。何を書き換えるかが cmd ファイルに残るので、あとから見て確かめることもできます。
+
 ## 入れる順番
 
-上から、SSH → 必ず入れるもの → 止まらないようにする → 守りを固める、の順がおすすめです。そのあと VSCode の Remote - SSH からサーバーに入り、Claude Code を入れれば、続けて業務システムの作業に入れます。
+上から、SSH → 必ず入れるもの → 止まらないようにする → 守りを固める、の順がおすすめです。業務システムを置くなら、そのあとに Web サーバー・PHP・SQLite と https の設定を足します。そのあと VSCode の Remote - SSH からサーバーに入り、Claude Code を入れれば、続けて業務システムの作業に入れます。
 
 サーバーの準備ができたら、次は AI に守らせる決まり（CLAUDE.md）を書くことと、毎日のバックアップです。どの業務から始めるか、どこに何を置くかの決め方は、『AIシステム基盤の作り方』の「進め方」の章に書いています。
 
@@ -159,5 +206,18 @@ sudo apt -y install htop tmux
    ```
 
    **確かめ方**: `htop --version` と `tmux -V` が返ること。
+
+6. **すること**（業務システムを置くときだけ）: Apache・PHP・SQLite を入れ、80番と443番を開けます。
+
+   ```bash
+   sudo apt -y install apache2 php libapache2-mod-php php-sqlite3 php-mbstring php-xml php-curl sqlite3
+   sudo ufw allow 'Apache Full'
+   ```
+
+   **確かめ方**: `php -m` に `pdo_sqlite` があり、作業するPCのブラウザで `http://サーバーのIPアドレス/` が開くこと。
+
+7. **すること**（社内で https にするときだけ）: 社内用の証明書を作ってサーバーに入れ、Windows に入れる cmd ファイル（証明書を「信頼されたルート証明機関」に入れる・必要なら hosts に1行足す）を書いて、利用者に渡します。名前と IP アドレスは利用者に聞きます。cmd ファイルは利用者が「管理者として実行」します。
+
+   **確かめ方**: cmd ファイルを実行した Windows のブラウザで `https://社内の名前/` を開き、証明書の警告が出ないこと。
 
 <!-- /ai-steps -->
