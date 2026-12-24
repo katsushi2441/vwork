@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Jensen Huangが語るNVIDIAの戦略転換とMetaスマートグラスへの規制動向 12-25](2026-12-25-ai-news.html)
 - [Sam Altmanが提唱する新連邦機関と、急増するAIサイバー攻撃への対策 12-24](2026-12-24-ai-news-4.html)
 - [Sam Altmanが提言する新連邦機関とPalo Alto NetworksによるAIセキュリティ強化の動向 12-24](2026-12-24-ai-news-3.html)
 - [AnthropicのAIエージェント化とCloudflareが警鐘を鳴らすAIハッキングの急増 12-24](2026-12-24-ai-news-2.html)
