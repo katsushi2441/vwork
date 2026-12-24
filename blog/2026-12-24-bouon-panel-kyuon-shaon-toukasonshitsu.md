@@ -140,6 +140,7 @@ AI に頼むときに守ってほしいことも、本に書いています。�
 ## キットと本
 
 - [電子書籍『防音パネルの選び方』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/bouon-panel#ref=vibeblog-bouon-panel)：吸音と遮音の違いから、試験結果の読み方、形の選び方、音の出どころの探し方、頼み方までを、4つの段に分けて書きました。AI（MCP）にこの本を読ませて、測った値の整理や見積り依頼の文の下書きを一緒に進められます。
+- [三佳テックの防音パネル・防音材の一覧（X-Direct）](https://www.exdirect.net/product-group/100049#ref=vibeblog-bouon-panel)：本で例にした三佳テックの製品を、当社の通販サイト X-Direct で取り扱っています。直張り用のパネル、軟質吸音遮音シート、卓上の防音カバー、アルミ軽量防音パネル、衝立などです。どれも受注製作のため、商品のページからお問い合わせいただく形です。
 - [紙の本（受注生産）](https://www.exdirect.net/product/315580#ref=vibeblog-bouon-panel)：同じ中身を紙で手元に置きたい方に向けたものです。
 - [Kurage 出版について](https://www.exdirect.net/mind/kurage-press#ref=vibeblog-bouon-panel)：Mind のすべての本の出版社です。
 - 本の中身の紹介は X-Direct のブログに：[防音パネルの選び方の本を出しました（X-Direct ブログ）](https://www.exdirect.net/guide/bouon-panel#ref=vibeblog-bouon-panel)
