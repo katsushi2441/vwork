@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、つながないまま置く理由と、それぞれの中で守っている作りを、技術の側から書きます。
 
+美容ディーラーが美容室の予約とお客様の声を支えられる理由は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「美容室の予約を支える」。明るい美容室の受付に箱を届ける美容ディーラーの担当者と、タブレットを持つ店の女性を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/fbc6bb7b42f08b90.jpg)](https://kurage.exbridge.jp/kuragev.php?id=fbc6bb7b42f08b90#ref=vibeblog-biyou-dealer-salon)
+
 ## 3つは、データの持ち方も違う
 
 | システム | 記録の持ち方 |
