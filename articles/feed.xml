@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:32:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:41:34 +0000</lastBuildDate>
     <item>
       <title>Jensen Huangが語るNVIDIAの戦略転換とMetaスマートグラスへの規制動向 12-25</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news.html</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
       <description>NVIDIAのジェンスン・ファンCEOが、ハードウェア販売から最先端AIモデル企業への戦略転換を発表しました。また、オランダではプライバシー侵害を懸念しMeta社のスマートグラス販売禁止判決が出るなど、最新技術の規制動向も解説します。</description>
+    </item>
+    <item>
+      <title>ArmアーキテクチャとAMD RDNA3 GPUで実現する「Hackintosh」の衝撃 12-25</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-2.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <description>ArmアーキテクチャとAMD RDNA3 GPU、さらにMetalドライバを組み合わせたHackintoshの構築に成功した事例を紹介します。Appleハードウェアのエミュレーションにおける最新技術や動向について詳しく解説します。</description>
     </item>
     <item>
       <title>Hacker Newsの隠れた機能を解明する：高度なデータ抽出のための技術的アプローチ 12-24</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-4.html</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
       <description>AppleのiOSにおけるゼロデイ脆弱性の公開や、コーディングエージェントへのサイバー攻撃など最新のセキュリティ動向を解説します。また、NVIDIA Kumo-Labsによる表形式データの予測モデルやWeb3のトークン化ETF市場の展望も紹介します。</description>
-    </item>
-    <item>
-      <title>Nvidiaの対中輸出停止報道とNeuralwattによるAI推論効率の革新 12-16</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news.html</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Nvidiaが中国向けAIチップ出荷を自主規制する報道や、Neuralwattによる推論容量を倍増させる新技術の発表を解説します。さらに英国CMAによるWhatsAppへの規制措置など、最新のAI動向を網羅しています。</description>
     </item>
   </channel>
 </rss>
