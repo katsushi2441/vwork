@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:08:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:28:02 +0000</lastBuildDate>
     <item>
       <title>Hacker Newsの隠れた機能を解明する：高度なデータ抽出のための技術的アプローチ 12-24</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news.html</link>
@@ -27,6 +27,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-3.html</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
       <description>Sam Altman氏がAI安全性のための新連邦機関設立を提言したほか、Palo Alto NetworksによるTerra Security買収など最新の動向を解説します。また、Cloudflareの報告にあるサイバー攻撃3,000%急増の現状も紹介します。</description>
+    </item>
+    <item>
+      <title>Sam Altmanが提唱する新連邦機関と、急増するAIサイバー攻撃への対策 12-24</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-4.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Sam Altman氏がAI安全性のための新連邦機関設立を提唱したほか、CloudflareはAI悪用によるサイバー攻撃が前年比3,000%急増したと報告しました。最新の軽量LLMや企業のセキュリティ対策動向を解説します。</description>
     </item>
     <item>
       <title>CognitionのDevinがiPhoneへ展開、MetaのAIエージェント「Muse」による自動連携など最新動向 12-23</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-onlyoffice-nihongo-font-dounyu-kit.html</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
       <description>Word・Excel・PowerPoint をブラウザで編集できるオープンソース ONLYOFFICE Docs（10.0）を自社のサーバーに立てて確かめた記録です。游明朝・メイリオ・ＭＳ 明朝の文書が韓国語や中国語のフォントで描かれ、フォントを入れても直らない理由と直し方、自社のシステムに編集画面を組み込んで保存する手順、同じ key で古い版が出る罠、社内の生成AI（gemma4）に文書を読ませる方法をまとめました。</description>
-    </item>
-    <item>
-      <title>Docspell 入門｜スキャン書類とメール添付を自動で取り込む書類管理を、日本語の画面で自社サーバーに</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-docspell-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docspell-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>書類管理のオープンソース「Docspell」を自社のサーバーに Docker で立て、日本語の画面で社員に使ってもらうまでを解説した電子書籍『Docspell 入門』の紹介です。当社が訳して本家に取り込まれた日本語の画面を v0.43.0 に当てる方法、日本語の書類が検索に出ない原因、バックアップの戻し方まで確かめて書いています。</description>
     </item>
   </channel>
 </rss>
