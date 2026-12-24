@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 計算の中身は、前の記事と本（[『AI駆動 出店・商圏分析の始め方』](https://www.exdirect.net/mind/shoken#ref=vibeblog-posting-shouken)）にあるので、ここでは繰り返しません。
 
+チラシを配る町を国の公開データで選ぶ話は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「配る町を数字で選ぶ」。住宅街の家の郵便受けに、何も書かれていない白い紙を入れる女性を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/937a00089e629c65.jpg)](https://kurage.exbridge.jp/kuragev.php?id=937a00089e629c65#ref=vibeblog-posting-shouken)
+
 ## 3つのシステムの受け持ち
 
 | システム | 受け持つ所 |
