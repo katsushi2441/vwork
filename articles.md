@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Sam Altmanが提言する新連邦機関とPalo Alto NetworksによるAIセキュリティ強化の動向 12-24](2026-12-24-ai-news-3.html)
 - [AnthropicのAIエージェント化とCloudflareが警鐘を鳴らすAIハッキングの急増 12-24](2026-12-24-ai-news-2.html)
 - [Hacker Newsの隠れた機能を解明する：高度なデータ抽出のための技術的アプローチ 12-24](2026-12-24-ai-news.html)
 - [ETHとClaudeで読む：CognitionのDevinやMetaのAIエージェントが変える次世代の技術動向 12-23](2026-12-23-ai-news-4.html)

@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:57:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:08:23 +0000</lastBuildDate>
     <item>
       <title>Hacker Newsの隠れた機能を解明する：高度なデータ抽出のための技術的アプローチ 12-24</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-2.html</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
       <description>AnthropicでAIエージェントが主導権を握る体制への移行や、Cloudflareが報告したAI悪用によるサイバー攻撃依頼の3,000%急増など、最新のAI動向とセキュリティリスクを解説します。</description>
+    </item>
+    <item>
+      <title>Sam Altmanが提言する新連邦機関とPalo Alto NetworksによるAIセキュリティ強化の動向 12-24</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-3.html</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Sam Altman氏がAI安全性のための新連邦機関設立を提言したほか、Palo Alto NetworksによるTerra Security買収など最新の動向を解説します。また、Cloudflareの報告にあるサイバー攻撃3,000%急増の現状も紹介します。</description>
     </item>
     <item>
       <title>CognitionのDevinがiPhoneへ展開、MetaのAIエージェント「Muse」による自動連携など最新動向 12-23</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-docspell-nyumon-ebook.html</guid>
       <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
       <description>書類管理のオープンソース「Docspell」を自社のサーバーに Docker で立て、日本語の画面で社員に使ってもらうまでを解説した電子書籍『Docspell 入門』の紹介です。当社が訳して本家に取り込まれた日本語の画面を v0.43.0 に当てる方法、日本語の書類が検索に出ない原因、バックアップの戻し方まで確かめて書いています。</description>
-    </item>
-    <item>
-      <title>TheyWorkForYou 入門｜国会会議録を日本語で全文検索できるサイトを自前で立てる本（取り込み・郵便番号から議員・参議院の賛否）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-15-theyworkforyou-nyumon-ebook.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-15-theyworkforyou-nyumon-ebook.html</guid>
-      <pubDate>Tue, 15 Dec 2026 09:00:00 +0000</pubDate>
-      <description>英国 mySociety のオープンソース TheyWorkForYou を日本の国会会議録で動かし、議員の発言を日本語で全文検索できるサイトを自前で立てるまでを書いた電子書籍『TheyWorkForYou 入門』の紹介です。2026年6月の25会議・1,397発言を取り込み、素のままでは日本語が1件も引けない原因を5つの修正で直した記録、郵便番号から選挙区を引く画面、参議院の賛否の取り込みを、確かめた範囲で書いています。</description>
     </item>
   </channel>
 </rss>
