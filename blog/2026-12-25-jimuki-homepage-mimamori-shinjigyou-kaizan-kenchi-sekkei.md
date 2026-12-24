@@ -22,6 +22,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 土台にしたのは、当社が Claude Code と一緒に作った Kurage Security Check と Kurage Security Watch の2つです。どちらも、もとは自分の会社のサイトを見るつもりで使える形をしています。これを「よその会社のホームページを預かって見る」仕事に使うと、考えることが増えます。この記事では、その増えた分を技術の側から書きます。1つの会社で使うときの仕組みは、前の記事（[レンタルサーバーの改ざん検知](https://exbridge.jp/vibeblog/2026-10-28-kaizan-kenchi-rental-server.html#ref=vibeblog-jimuki-homepage-mimamori)・[URLを入れるだけの診断](https://exbridge.jp/vibeblog/2026-10-24-website-zeijakusei-shindan-url.html#ref=vibeblog-jimuki-homepage-mimamori)）にあります。
 
+複合機の会社がホームページの見張りを始められる理由は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「複合機の会社が見張る」。明るい事務所で複合機の点検をする担当者と、ノートパソコンに向かう会社の女性を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/1da8b2f6e62edf9b.jpg)](https://kurage.exbridge.jp/kuragev.php?id=1da8b2f6e62edf9b#ref=vibeblog-jimuki-homepage-mimamori)
+
 ## システムの前に、書面の了承がある
 
 設計の話の前に、順番を1つ決めました。**診断も見張りも、サイトの持ち主の書面の了承を得てから行う**、という順番です。
