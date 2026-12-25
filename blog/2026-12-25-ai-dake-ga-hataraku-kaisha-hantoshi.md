@@ -52,7 +52,15 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 11月には、ネット通販のシステムを新しくしました。工具や機械を扱う通販サイト X-Direct は、15年ほど当社の売上の中心でした。これもバイブコーディングで作り直し、切り替えました。
 
+このとき作ったネット通販のシステムは、「Kurage Vibe-Cart」という製品にして販売しています。PHPだけで動くので、レンタルサーバーに置けます。商品の登録、価格の変更、注文の処理をAIに頼めます。
+
+- [Kurage Vibe-Cart（AIで運用するネット通販システム）](https://kappstore.exbridge.jp/app.php?id=754c7ddb5f1c8f26#ref=vibeblog-hantoshi)
+
 これで、開発、基幹業務、ネット通販、総務、メール対応などの雑務まで、ほとんどの業務がAIで動くようになりました。Fable 5 が出てから、およそ半年です。
+
+メールの仕事は、届いたメールをAIが読み、手順書どおりに進めて、返信の下書きまで作ります。このやり方は、電子書籍『AI駆動メールの始め方』にまとめました。
+
+- [電子書籍『AI駆動メールの始め方 ― メールで来た仕事を、手順書どおりに AI が進める』](https://www.exdirect.net/mind/kaimail#ref=vibeblog-hantoshi)
 
 「AIだけが働く」と書きましたが、私の仕事がなくなったわけではありません。何を作るかを決め、AIの仕事を確かめ、お客様へのメールは読んでから「送って」と言います。手を動かすのがAI、決めるのが私、という分担です。
 
@@ -67,6 +75,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 これで、会社に行かなくても、すべての業務をAIに頼めるようになりました。出張先でもリゾートでも、スマホが1台あれば仕事ができます。
 
 一方で、FAXで注文を受けている会社の側から見ると、もったいないとも思います。届いた注文書を読んで、システムに打ち直す。その営業事務の人件費が、毎日かかり続けます。AIを使えば、Webで注文を受けるシステムは、数万円から十数万円で開発できる時代です。
+
+当社でも、Webで注文を受けるシステムを「Kurage Web Order」として、税込110,000円で販売しています。取引先が画面で品番を選んで注文し、出荷予定日や送り状番号まで1つの画面で追えます。FAXをやめられない取引先の分は、代わりに入力して同じ一覧で管理できます。
+
+- [Kurage Web Order（FAX・電話の注文をWeb受注に変える受発注システム）](https://kappstore.exbridge.jp/app.php?id=88acc4be142bd444#ref=vibeblog-hantoshi)
 
 ## 半年でできたもの
 
@@ -105,6 +117,26 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 - [2日(8時間)でエンジニアと一緒につくる AI業務システム](https://kappstore.exbridge.jp/ai-2days#ref=vibeblog-hantoshi)
 - [開発した業務システムの一覧（Kurage App Store）](https://kappstore.exbridge.jp/#ref=vibeblog-hantoshi)
 - [電子書籍の一覧（X-Direct Kurage Mind）](https://www.exdirect.net/mind/#ref=vibeblog-hantoshi)
+
+### この記事に出てきた業務の製品と本
+
+**注文を受ける**
+
+- [Kurage Web Order（取引先からのWeb受注・出荷の管理）](https://kappstore.exbridge.jp/app.php?id=88acc4be142bd444#ref=vibeblog-hantoshi)
+- [Kurage OCR Work（注文書や手書きのFAXをAI-OCRで読んで受注登録）](https://kappstore.exbridge.jp/app.php?id=ef52a62e1c6bbe7a#ref=vibeblog-hantoshi)
+- [電子書籍『AI駆動BtoB受注の始め方』](https://www.exdirect.net/mind/b2b-order#ref=vibeblog-hantoshi)
+
+**ネット通販**
+
+- [Kurage Vibe-Cart（AIで運用するネット通販システム）](https://kappstore.exbridge.jp/app.php?id=754c7ddb5f1c8f26#ref=vibeblog-hantoshi)
+- [Kurage Price Book（メーカーの価格表で売価を点検）](https://kappstore.exbridge.jp/app.php?id=c0afc3190603bc2e#ref=vibeblog-hantoshi)
+- [電子書籍『AI駆動ネット通販の始め方』](https://www.exdirect.net/mind/ai-ec#ref=vibeblog-hantoshi)
+
+**メールと手順書**
+
+- [Kurage AI Mail（メールとタスク管理とAIを1つに）](https://kappstore.exbridge.jp/app.php?id=aab2d76b795ae2f3#ref=vibeblog-hantoshi)
+- [Kurage AI 手順書（業務の手順をAIが読んで、1行ずつ記録）](https://kappstore.exbridge.jp/app.php?id=cf0922731d0f12f3#ref=vibeblog-hantoshi)
+- [電子書籍『AI駆動メールの始め方』](https://www.exdirect.net/mind/kaimail#ref=vibeblog-hantoshi)
 
 毎日の仕事が実際にどう動いているかは、次の記事に書いています。
 
