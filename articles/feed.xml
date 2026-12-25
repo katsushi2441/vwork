@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:43:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:10:57 +0000</lastBuildDate>
     <item>
       <title>anacronのバックドア発見とdbshare.townによるSQLiteデータベース共有の新手法 12-25</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-3.html</link>
@@ -20,6 +20,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news.html</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
       <description>NVIDIAのジェンスン・ファンCEOが、ハードウェア販売から最先端AIモデル企業への戦略転換を発表しました。また、オランダではプライバシー侵害を懸念しMeta社のスマートグラス販売禁止判決が出るなど、最新技術の規制動向も解説します。</description>
+    </item>
+    <item>
+      <title>AnthropicのOpusにおけるデータ整合性の問題と中国によるビットコイン採掘規制の動向 12-25</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-4.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AnthropicのOpusモデルからタンパク質配列が消失するデータ整合性の問題や、中国によるビットコイン採掘機器の製造・販売禁止などの規制動向を解説します。dbshare.townでのSQLite共有イベントについても紹介します。</description>
     </item>
     <item>
       <title>ArmアーキテクチャとAMD RDNA3 GPUで実現する「Hackintosh」の衝撃 12-25</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-3.html</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
       <description>iOSのゼロデイ脆弱性が公開された背景や、コーディングエージェントを標的とした新種のサイバー攻撃について解説します。また、WisdomTreeによるSECからの緩和措置やOpenPilot 1.0のリリースなど最新技術動向を網羅します。</description>
-    </item>
-    <item>
-      <title>Nvidiaの対中輸出停止とWisdomTreeによるトークン化ETF市場の拡大 12-16</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-2.html</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Nvidiaが中国へのAIチップ出荷を一時停止する報道や、WisdomTreeによるトークン化ETF市場の拡大など、最新のテックニュースをまとめました。iOSの脆弱性公開やComma.aiの自動運転システムに関する議論も紹介します。</description>
     </item>
   </channel>
 </rss>
