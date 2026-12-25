@@ -11,7 +11,7 @@ date: 2026-12-26
 updated: 2026-12-26
 layout: default
 permalink: /blog/2026-12-26-jitsuzai-no-kata-no-hon-hansei.html
-og_stat: "反省と、加えた修正、これからの対応"
+og_stat: "反省と、修正と対応"
 og_stat_label: "実在の方の本と、ご本人の了承"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
