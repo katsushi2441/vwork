@@ -115,3 +115,7 @@ https://exbridge.jp/contact.php?subject=営業メールの自動返信につい�
 当社が毎日の仕事をどう AI に任せているかは、こちらに書いています。
 
 https://exbridge.jp/vibeblog/2026-12-06-ai-dake-ga-shigoto-suru-kaisha.html#ref=vibeblog-eigyou-dm
+
+町工場や販売店の方に向けて、同じ話を X-Direct のブログにも書きました。
+
+https://www.exdirect.net/guide/eigyou-mail-henshin-ai-jidou#ref=vibeblog-eigyou-dm
