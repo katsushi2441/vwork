@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:41:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:50:33 +0000</lastBuildDate>
+    <item>
+      <title>anacronのバックドア発見とdbshare.townによるSQLiteデータベース共有の新手法 12-25</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-3.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Linuxシステムに影響を与えるanacronのバックドア発見と、dbshare.townを用いたSQLiteデータベース共有の新手法を解説します。2025年12月以降に遡る脆弱性の影響範囲や、サーバーレスでのデータ公開方法について紹介します。</description>
+    </item>
     <item>
       <title>Jensen Huangが語るNVIDIAの戦略転換とMetaスマートグラスへの規制動向 12-25</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-2.html</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
       <description>Nvidiaが中国へのAIチップ出荷を一時停止する報道や、WisdomTreeによるトークン化ETF市場の拡大など、最新のテックニュースをまとめました。iOSの脆弱性公開やComma.aiの自動運転システムに関する議論も紹介します。</description>
-    </item>
-    <item>
-      <title>Appleのゼロデイ脆弱性とNVIDIAのオープンウェイトモデルが示す最新技術動向 12-16</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-4.html</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-      <description>AppleのiOSにおけるゼロデイ脆弱性の公開や、コーディングエージェントへのサイバー攻撃など最新のセキュリティ動向を解説します。また、NVIDIA Kumo-Labsによる表形式データの予測モデルやWeb3のトークン化ETF市場の展望も紹介します。</description>
     </item>
   </channel>
 </rss>
