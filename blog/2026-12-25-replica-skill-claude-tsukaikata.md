@@ -22,6 +22,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 結果を先に書くと、手本を調べてから試験が通るまで23分で進みました。ただし、そのまま仕事に使えるものではなく、付属の確認用のプログラムは、日本語の名前を見落とすことがあります。この記事では、入れ方と順番、動かした結果、日本語で使うときの注意を書きます。
 
+[![予約システムを23分で作ったら名前の漢字が消えた Kurage の1分動画](https://kurage.exbridge.jp/thumbs/f3a8e80ecd5edaa3.jpg)](https://kurage.exbridge.jp/kuragev.php?id=f3a8e80ecd5edaa3#ref=vibeblog-replica-skill)
+
+1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## Replica Skill とは
 
 [Replica Skill](https://github.com/Jakeschincariol/replica-skill) は、いまあるアプリを手本にして、自分のシステムを作るための Claude 用のスキル集です。スキルというのは、Claude に読ませる作業の手順書のことです。作者は Jake Schincariol で、2026年10月3日に GitHub で公開されました。MITライセンスで、商用でも使えます。当社と作者に関係はありません。
