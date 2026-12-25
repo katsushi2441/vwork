@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 先にお断りします。この記事も本も、JPYSC や JPYC、SBI の株を勧めるものではありません。どちらのコインが優れているかも書きません。また、当社は JPYC で払えるお店を作るシステムと、その本を出している会社です。SBI グループとも JPYC 社とも、提携や推薦の関係はありません。
 
+[![Kurage の驚きのショート動画「円のコインが2つ」。夜の会議室の机に銀色のコインの山が2つ並び、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/a51a93ad4a75b84e.jpg)](https://kurage.exbridge.jp/kuragev.php?id=a51a93ad4a75b84e#ref=vibeblog-kitao-jpysc)
+
+1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## JPYSC と JPYC の違い
 
 2026年12月25日時点で確かめられたことを、項目ごとに並べます。
