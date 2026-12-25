@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 10:10:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:01:00 +0000</lastBuildDate>
     <item>
       <title>anacronのバックドア発見とdbshare.townによるSQLiteデータベース共有の新手法 12-25</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-3.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-3.html</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
       <description>Linuxシステムに影響を与えるanacronのバックドア発見と、dbshare.townを用いたSQLiteデータベース共有の新手法を解説します。2025年12月以降に遡る脆弱性の影響範囲や、サーバーレスでのデータ公開方法について紹介します。</description>
+    </item>
+    <item>
+      <title>Sveltia CMS を日本語のサイトで使う｜日付が1日ずれる原因と直し方・GitHub ログインの中継・Decap CMS からの移行を実測</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-sveltia-cms-nihongo-dounyu-kit.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-sveltia-cms-nihongo-dounyu-kit.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Netlify CMS・Decap CMS の後継にあたるオープンソース Sveltia CMS（5.22.0）を、日本語のサイトで使えるかを確かめた記録です。画面は初めから日本語。ただし朝の記事はファイル名が前日に、夜の記事は公開ページで翌日になります。原因と設定、GitHub ログインの中継を PHP で置く方法、Decap CMS の記事を開いたときの差分をまとめました。</description>
     </item>
     <item>
       <title>Jensen Huangが語るNVIDIAの戦略転換とMetaスマートグラスへの規制動向 12-25</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-2.html</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
       <description>MetaのAIグラスでMuseが利用可能になり、デバイス間でのシームレスな会話が可能になります。また、Cognition社によるZellic買収やCyera社の10億ドル資金調達など、最新のAI・サイバーセキュリティ動向を解説します。</description>
-    </item>
-    <item>
-      <title>SECとSecurityで読む：iOSのゼロデイ公開やコーディングエージェントを標的とした新サイバー攻撃の脅威 12-16</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-16-ai-news-3.html</guid>
-      <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
-      <description>iOSのゼロデイ脆弱性が公開された背景や、コーディングエージェントを標的とした新種のサイバー攻撃について解説します。また、WisdomTreeによるSECからの緩和措置やOpenPilot 1.0のリリースなど最新技術動向を網羅します。</description>
     </item>
   </channel>
 </rss>

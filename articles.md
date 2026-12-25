@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Sveltia CMS を日本語のサイトで使う｜日付が1日ずれる原因と直し方・GitHub ログインの中継・Decap CMS からの移行を実測](2026-12-25-sveltia-cms-nihongo-dounyu-kit.html)
 - [AnthropicのOpusにおけるデータ整合性の問題と中国によるビットコイン採掘規制の動向 12-25](2026-12-25-ai-news-4.html)
 - [anacronのバックドア発見とdbshare.townによるSQLiteデータベース共有の新手法 12-25](2026-12-25-ai-news-3.html)
 - [ArmアーキテクチャとAMD RDNA3 GPUで実現する「Hackintosh」の衝撃 12-25](2026-12-25-ai-news-2.html)
