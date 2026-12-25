@@ -24,6 +24,8 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、その台帳の中の作りを書きます。点検の期限を出すだけなら簡単そうに見えますが、法令の数え方に合わせ、分からないものを分からないまま扱おうとすると、決めることがいくつも出てきました。
 
+[![Kurage の驚きのショート動画「店の空調にも点検義務」。朝の屋上で室外機の配管を確かめる空調設備会社の技術者と、横で見守る店長の背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/91fdb33dab9ee80c.jpg)](https://kurage.exbridge.jp/kuragev.php?id=91fdb33dab9ee80c#ref=vibeblog-kuuchou-furon-tenken-shinjigyou)
+
 ## 点検は2つあり、対象も間隔も違う
 
 最初に、決まりを整理します。
