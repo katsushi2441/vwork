@@ -1,10 +1,10 @@
 ---
-title: "OHIF Viewer＋Orthanc 入門｜DICOM ビューアを院内サーバーに立て、日本語の画面で CT・MRI を開く本"
+title: "OHIF Viewer＋Orthanc 入門｜研究・教育用の DICOM ビューアを自社サーバーに立て、日本語の画面で CT・MRI を開く本"
 emoji: "📘"
 type: "tech"
 topics: ["ohif", "電子書籍", "oss", "医療画像", "mcp"]
-description: "ブラウザで動く DICOM ビューア OHIF Viewer と画像サーバー Orthanc を、院内のサーバー1台に Docker Compose で立てる電子書籍『OHIF Viewer＋Orthanc 入門』の紹介です。v3.13.15 で本家の日本語が665語中63語だったこと、日本語にした仕組み、公開データの CT・MRI で3断面と長さの計測を確かめたこと、バックアップを空の Orthanc に戻して385枚が戻ったことを、当社が確かめた範囲で書いています。"
-seo_title: "OHIF Viewer 入門｜DICOM ビューアを院内サーバーに日本語で"
+description: "ブラウザで動く DICOM ビューア OHIF Viewer と画像サーバー Orthanc を、自社のサーバー1台に Docker Compose で立てる電子書籍『OHIF Viewer＋Orthanc 入門』の紹介です。v3.13.15 で本家の日本語が665語中63語だったこと、日本語にした仕組み、公開データの CT・MRI で3断面と長さの計測を確かめたこと、バックアップを空の Orthanc に戻して385枚が戻ったことを、当社が確かめた範囲で書いています。"
+seo_title: "OHIF Viewer 入門｜研究・教育用の DICOM ビューアを日本語で"
 head_keyword: "ohif viewer 入門"
 og_stat: "OHIF Viewer＋Orthanc 入門"
 og_stat_label: "665語の訳・CTとMRIで確認"
@@ -12,7 +12,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 published: true
 ---
 
-名古屋でAIシステムの開発をしている小嶋です。ブラウザで動く医療画像（DICOM）のビューア OHIF Viewer と、画像をためておくサーバー Orthanc を、院内や研究室のサーバー1台に入れて、日本語の画面で CT・MRI を開けるようにするまでを書いた『OHIF Viewer＋Orthanc 入門』を、当社の電子書籍の販売サイト X-Direct Kurage Mind で出版しました。画像を見るソフトが決まったパソコンにしか入っておらず、別の部屋から画像を見たいときに困っている医療機関・研究室の情報システムの担当の方や、導入を頼まれたシステム会社の方に向けた本です。
+名古屋でAIシステムの開発をしている小嶋です。ブラウザで動く医療画像（DICOM）のビューア OHIF Viewer と、画像をためておくサーバー Orthanc を、研究室や社内のサーバー1台に入れて、日本語の画面で CT・MRI を開けるようにするまでを書いた『OHIF Viewer＋Orthanc 入門』を、当社の電子書籍の販売サイト X-Direct Kurage Mind で出版しました。研究や教育で使う公開データや匿名化した画像を見るソフトが決まったパソコンにしか入っておらず、別の部屋から画像を見たいときに困っている研究室・教育機関・医療機関の研究や教育の部門の情報システムの担当の方や、導入を頼まれたシステム会社の方に向けた本です。
 
 [![『OHIF Viewer＋Orthanc 入門』の表紙](https://www.exdirect.net/mind/pub/ohif-orthanc/cover.jpg)](https://www.exdirect.net/mind/ohif-orthanc#ref=vibeblog-ohif-orthanc)
 
@@ -22,11 +22,11 @@ OHIF Viewer は、パソコンにソフトを入れずに、Chrome や Edge で�
 
 本で使っているのは、当社が2026年11月23日に Ubuntu 22.04・Docker 28.4.0 のサーバーで立てて確かめた、OHIF Viewer v3.13.15 と Orthanc（Docker イメージ 26.11.1、Orthanc 1.13.1）の組み合わせです。
 
-本の「はじめに」に書いたとおり、このキットとこの本は、参考閲覧用の環境を作るためのものです。診断（読影）には使わないでください。キットの手順書は、診断に使う場合はプログラム医療機器としての承認が必要になる場合がある、と書いています。本の著者紹介にも書いたとおり、当社は診断に使えるかどうかや、医療機器としての扱いについては判断していません。CT・MRI の装置（モダリティ）や、すでに院内にある PACS との本番の接続の設計、患者の個人情報を扱う運用（医療情報の安全管理のガイドラインへの対応、アクセスの記録、バックアップの方針など）も、キットの範囲の外です。
+本の「はじめに」に書いたとおり、このキットとこの本は、参考閲覧用の環境を作るためのものです。診断（読影）には使わないでください。キットの手順書は、診断に使う場合はプログラム医療機器としての承認が必要になる場合がある、と書いています。本の著者紹介にも書いたとおり、当社は診断に使えるかどうかや、医療機器としての扱いについては判断していません。キットは、公開データや匿名化した画像を、研究・教育・操作の練習のために見る環境を作るもので、実際の患者の画像を診療に使うことは想定していません。CT・MRI の装置（モダリティ）や既存の PACS とつなぐこと、実際の患者の画像を登録・保管・転送する運用も、キットの範囲の外です。
 
 ## この本で書いたこと
 
-本は、2つのオープンソースが何をするもので何ができないかの説明から始まり、第2章でサーバー、番号（ポート）、誰がどこから見るか、患者の画像の扱いを先に決めます。第3章で Docker Compose で起動してサンプルを入れ、第4章で日本語にした仕組みと訳の直し方、第5章で CT と MRI を開くところ、第6章で入口の認証やバックアップなどの運用を説明し、困ったときの逆引きと AI に頼む文の例を最後に載せています。
+本は、2つのオープンソースが何をするもので何ができないかの説明から始まり、第2章でサーバー、番号（ポート）、誰がどこから見るか、入れる画像の扱いを先に決めます。第3章で Docker Compose で起動してサンプルを入れ、第4章で日本語にした仕組みと訳の直し方、第5章で CT と MRI を開くところ、第6章で入口の認証やバックアップなどの運用を説明し、困ったときの逆引きと AI に頼む文の例を最後に載せています。
 
 本の中で、当社が実際に確かめて書いたことをいくつか挙げます。
 
@@ -36,11 +36,11 @@ OHIF Viewer は、パソコンにソフトを入れずに、Chrome や Edge で�
 
 3つ目は、画面での確かめです。米国 NCI の TCIA が公開している胸部CT 133枚と頭部MRI 192枚・60枚を入れ、検査一覧の見出しが「患者」「患者ID」「検査日」と日本語で出ること、CT を3断面に切り替えられること、長さを測ると「54.1 mm」のように出ることを画面写真で確かめています。サンプルの MRI の T1 造影は頭の外の真っ黒な断面から表示されるので、断面を送ってください、ということも書きました。
 
-4つ目は、院内で使うための守りです。OHIF の画面には既定で認証がないので、入口に ID とパスワードをかけ、認証なしで 401、正しい組で 200 になることを確かめました。Orthanc への中継は読むだけにし、画像の登録（POST）が 403 で断られることも確かめています。
+4つ目は、使い続けるための守りです。OHIF の画面には既定で認証がないので、入口に ID とパスワードをかけ、認証なしで 401、正しい組で 200 になることを確かめました。Orthanc への中継は読むだけにし、画像の登録（POST）が 403 で断られることも確かめています。
 
 5つ目は、バックアップと戻し方です。2026年12月15日に、サンプル385枚を入れた Orthanc のバックアップを、ボリュームごと消して立て直した空の Orthanc に戻したところ、検査3・シリーズ3・画像385枚に戻り、DICOMweb の検査の検索も 200 で返りました。
 
-HTTPS をかけて外に出す形、装置や他の PACS から受ける形、Ubuntu 22.04 以外の OS、別の版への更新は、本の中で「確かめていない」と書いています。
+HTTPS をかけて外に出す形、Ubuntu 22.04 以外の OS、別の版への更新は、本の中で「確かめていない」と書いています。
 
 ## AI に読ませて、一緒に導入する
 
@@ -60,13 +60,13 @@ claude mcp add --transport http ohif-orthanc-book <あなた専用の URL>
 
 キットの商品説明にも「参考閲覧用です。診断には使わないでください。」と書いています。利用の範囲は、商品説明では「本キットは手順書・訳文・設定一式の購入です。購入者の社内利用に限ります（再配布不可）」、本の第1章と第6章では「キットそのもの（手順書・訳文・設定一式）は、購入した会社の社内での利用に限られ、再配布はできません」と書いています。
 
-キットの中身は [DICOM ビューアを院内サーバーに — OHIF Viewer＋Orthanc 日本語導入キット（CT・MRI のサンプル付き）](https://kappstore.exbridge.jp/app.php?id=0bb3640c5a9b243d#ref=vibeblog-ohif-orthanc) のページで見られます。キットを作ったときの記録は [DICOM ビューアを院内サーバーに（OHIF Viewer＋Orthanc を日本語にして、CT・MRI の3断面と計測まで確かめた記録）](https://exbridge.jp/vibeblog/2026-11-23-ohif-viewer-orthanc-nihongo-dounyu-kit.html) という記事に、院内の呼び方に合わせて手を入れる進め方は [OHIF Viewer を日本語で導入・カスタマイズ（院内のサーバーに2日で使える形に）](https://exbridge.jp/vibeblog/2026-12-06-ohif-nihongo-customize-2days.html) という記事に書いています。
+キットの中身は [研究・教育用の DICOM ビューアを自社サーバーに — OHIF Viewer＋Orthanc 日本語導入キット（公開データの CT・MRI のサンプル付き）](https://kappstore.exbridge.jp/app.php?id=0bb3640c5a9b243d#ref=vibeblog-ohif-orthanc) のページで見られます。キットを作ったときの記録は [研究・教育用の DICOM ビューアを自社サーバーに（OHIF Viewer＋Orthanc を日本語にして、CT・MRI の3断面と計測まで確かめた記録）](https://exbridge.jp/vibeblog/2026-11-23-ohif-viewer-orthanc-nihongo-dounyu-kit.html) という記事に、エンジニアと一緒に2日で設置と設定を進める案内は [OHIF Viewer を日本語で導入（研究・教育用に、自社のサーバーに2日で）](https://exbridge.jp/vibeblog/2026-12-06-ohif-nihongo-customize-2days.html) という記事に書いています。
 
 ## 本を読む・キットを見る
 
 - 本の紹介ページ（X-Direct Kurage Mind）: [『OHIF Viewer＋Orthanc 入門』](https://www.exdirect.net/mind/ohif-orthanc#ref=vibeblog-ohif-orthanc)
-- 導入キット（Kurage App Store）: [DICOM ビューアを院内サーバーに — OHIF Viewer＋Orthanc 日本語導入キット（CT・MRI のサンプル付き）](https://kappstore.exbridge.jp/app.php?id=0bb3640c5a9b243d#ref=vibeblog-ohif-orthanc)
-- キットを作ったときの記録（記事）: [DICOM ビューアを院内サーバーに（OHIF Viewer＋Orthanc を日本語にして、CT・MRI の3断面と計測まで確かめた記録）](https://exbridge.jp/vibeblog/2026-11-23-ohif-viewer-orthanc-nihongo-dounyu-kit.html)
+- 導入キット（Kurage App Store）: [研究・教育用の DICOM ビューアを自社サーバーに — OHIF Viewer＋Orthanc 日本語導入キット（公開データの CT・MRI のサンプル付き）](https://kappstore.exbridge.jp/app.php?id=0bb3640c5a9b243d#ref=vibeblog-ohif-orthanc)
+- キットを作ったときの記録（記事）: [研究・教育用の DICOM ビューアを自社サーバーに（OHIF Viewer＋Orthanc を日本語にして、CT・MRI の3断面と計測まで確かめた記録）](https://exbridge.jp/vibeblog/2026-11-23-ohif-viewer-orthanc-nihongo-dounyu-kit.html)
 
 ## 『AIシステム基盤の作り方』も出版しています
 

@@ -90,7 +90,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 - [listmonk 入門｜メルマガ・お知らせ配信を自社サーバーで日本語で（導入・特定電子メール法の表示・配信停止）](2026-12-15-listmonk-nyumon-ebook.html)
 - [NocoDB 入門｜Excel の顧客・案件・備品台帳を社内の Web データベースに移す本（日本語化・Excel 取り込み・バックアップ）](2026-12-15-nocodb-nyumon-ebook.html)
 - [OCRmyPDF 入門｜スキャンした請求書・契約書・FAX・縦書きを、日本語で検索できる PDF にする本](2026-12-15-ocrmypdf-nyumon-ebook.html)
-- [OHIF Viewer＋Orthanc 入門｜DICOM ビューアを院内サーバーに立て、日本語の画面で CT・MRI を開く本](2026-12-15-ohif-orthanc-nyumon-ebook.html)
+- [OHIF Viewer＋Orthanc 入門｜研究・教育用の DICOM ビューアを自社サーバーに立て、日本語の画面で CT・MRI を開く本](2026-12-15-ohif-orthanc-nyumon-ebook.html)
 - [OpenVPM 日本語版 入門｜動物病院の電子カルテを自院のサーバーで動かす本（紙カルテの移行・バックアップ・AI と導入）](2026-12-15-openvpm-nyumon-ebook.html)
 - [paperless-ngx 入門｜日本語の請求書・契約書を自社サーバーで検索できる形に貯める本（導入・日本語OCR・自動分類）](2026-12-15-paperless-ngx-nyumon-ebook.html)
 - [PDFMathTranslate 入門｜英語の論文・仕様書の PDF を数式と図表を保ったまま、社外に出さず日本語にする本](2026-12-15-pdfmathtranslate-nyumon-ebook.html)
