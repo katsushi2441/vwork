@@ -20,6 +20,10 @@ published: true
 
 Sveltia CMS はその1つで、Netlify CMS と Decap CMS の後継として作られています。ライセンスは MIT。5.22.0 が昨日（2026年12月24日）公開されたばかりです。これを日本語のサイトで使えるか、手元で動かして確かめました。
 
+[![朝書いたお知らせが前の日の日付に？ Kurage の1分動画](https://kurage.exbridge.jp/thumbs/aab748eaf1d3bf91.jpg)](https://kurage.exbridge.jp/kuragev.php?id=aab748eaf1d3bf91#ref=vibeblog-sveltia-kit)
+
+1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## 結論：画面は初めから日本語。直すのは日付と改行
 
 | 確かめたこと | 結果 |
@@ -117,6 +121,7 @@ GitHub Pages と同じ Jekyll 3.10.0 でビルドし、朝8時30分と夜8時の
 [![電子書籍『Sveltia CMS 入門』の表紙](https://www.exdirect.net/mind/pub/sveltia-cms/cover.jpg)](https://www.exdirect.net/mind/sveltia-cms#ref=vibeblog-sveltia-kit)
 
 - [『Sveltia CMS 入門』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/sveltia-cms#ref=vibeblog-sveltia-kit)
+- [ホームページのお知らせを自分で更新したい会社へ（X-Direct ブログ）](https://www.exdirect.net/guide/homepage-oshirase-jibun-de-koushin-sveltia-cms#ref=vibeblog-sveltia-kit)
 
 Sveltia CMS は Kohei Yoshino さんが開発しているオープンソースで、キットも本も公式の製品ではありません。
 
