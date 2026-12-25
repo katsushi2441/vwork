@@ -63,7 +63,7 @@ Kurage App Store の商品は、考え方が違います。
 予約・勤怠・請求書・受発注・CRM・AI-OCR・AI議事録など、毎日の仕事を回すシステムです。分野のページは [こちら](https://kappstore.exbridge.jp/c-gyomu#ref=vibeblog-kappstore-all) です。
 
 - **[Kurage 通話AI分析 kcallai](https://kappstore.exbridge.jp/app.php?id=040964c27c153ec2#ref=vibeblog-kappstore-all)**（税込220,000円）
-  トビラフォン Cloud の着信通知メールと PLAUD の文字起こしを毎朝取り込み、規則で分析して日報にする買い切りシステム。
+  トビラフォン Cloud の不在着信と留守番電話を毎朝取り込み、折り返し漏れを日報にする買い切りシステム。人が出た電話は、録音の文字を取り込むと失注の理由も分かります。
 - **[Kurage お客様アンケート](https://kappstore.exbridge.jp/app.php?id=0ef9191df8969b56#ref=vibeblog-kappstore-all)**（税込110,000円）
   飲食店・美容室・クリニック・宿の来店アンケートを、席やレジのQRコードから1分で。
 - **[Kurage 建設業許可 期限管理](https://kappstore.exbridge.jp/app.php?id=c8a24775df796de6#ref=vibeblog-kappstore-all)**（税込110,000円）
