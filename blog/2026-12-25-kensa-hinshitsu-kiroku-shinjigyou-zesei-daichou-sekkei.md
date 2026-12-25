@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 管理図の係数や、異常判定のルールの話は、前の記事（[管理図の係数を確かめて PHP で描く](https://exbridge.jp/vibeblog/2026-12-21-kanrizu-keisuu-jis-nist-nazenaze-bunseki-php-sqlite.html#ref=vibeblog-kensa-hinshitsu-kiroku)）にまとめてあるので、ここでは繰り返しません。
 
+検査会社の仕事が「測った後」にもある理由は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「検査の後が大変だった」。町工場で軸の寸法を測る検査の女性と、横で見守る社長を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/24ef72fb0f5167d4.jpg)](https://kurage.exbridge.jp/kuragev.php?id=24ef72fb0f5167d4#ref=vibeblog-kensa-hinshitsu-kiroku)
+
 ## だれが決めるかを、データの形で決める
 
 支援の仕事では、原因を決め、処置を選ぶのは町工場の人です。検査会社とシステムと AI は、候補の下書きと記録までを受け持ちます。契約書にもそう書きますが、画面がその線を越えていたら、契約書は守られません。
