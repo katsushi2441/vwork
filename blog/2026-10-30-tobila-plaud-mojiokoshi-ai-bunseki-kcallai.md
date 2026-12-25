@@ -4,6 +4,7 @@ title_aixsns: "トビラフォン Cloud の不在着信と PLAUD の現場の会
 title_hatena: "トビラフォン Cloud の録音データと PLAUD の文字起こしで、失注の理由を数える"
 title_blogger: "トビラフォン Cloud と PLAUD を Zapier なしでつなぐ、電話分析の小さなシステム"
 date: 2026-10-30
+updated: 2026-12-25
 layout: default
 permalink: /blog/2026-10-30-tobila-plaud-mojiokoshi-ai-bunseki-kcallai.html
 tags: [トビラフォン, PLAUD, 文字起こし, 電話応対, 失注分析, Kurage, kcallai]
