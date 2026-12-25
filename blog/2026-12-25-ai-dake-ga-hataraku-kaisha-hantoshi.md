@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 年の終わりに、ここまでの経過を書いておきます。
 
+1分ほどで話すショート動画もあります。
+
+[![Kurage の驚きのショート動画「20年分を半年で超えた」。海辺のテラスの机に置いたスマホから、光る画面がいくつも空へ浮かび上がる背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/9a3c39b4a6cd954a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=9a3c39b4a6cd954a#ref=vibeblog-hantoshi)
+
 ## 2025年：ChatGPTの答えに驚いて、夢を見た
 
 始まりは2025年の初めです。ChatGPTに質問してみたら、予想していたよりずっと良い答えが返ってきました。そこからAIを調べることにはまりました。
