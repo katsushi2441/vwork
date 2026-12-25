@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 当社は、この記事に出てくる2つのシステムを販売しています。メールのシステム（Kurage AI Mail）は毎日の受発注で使っていますが、Web受注のシステム（Kurage Web Order）は自社では使っていません。使った感想ではなく、コードで確かめたことを書きます。
 
+[![FAXの注文を打ち直すと年120万円？ Kurage の1分動画](https://kurage.exbridge.jp/thumbs/daee97ab97f45a22.jpg)](https://kurage.exbridge.jp/kuragev.php?id=daee97ab97f45a22#ref=vibeblog-fax-juchu)
+
+1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## FAXの注文にかかる人件費の計算
 
 式は1つです。
