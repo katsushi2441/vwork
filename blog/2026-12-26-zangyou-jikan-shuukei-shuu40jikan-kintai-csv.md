@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 打刻を丸めない作りや、申請と承認の流れは、[前に書いた記事](https://exbridge.jp/vibeblog/2026-12-23-kintai-kanri-system-marumenai-dakoku-tsuki-no-shime-laravel.html#ref=vibeblog-week40)にあります。
 
+この話の要点は、Kurage が1分あまりで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「【驚き】残業17時間が、数え直すと41時間｜社労士事務所が始める勤怠と有給の管理支援」。見本の会社の残業を週40時間で数え直す話](https://kurage.exbridge.jp/thumbs/67f87c499d24117c.jpg)](https://kurage.exbridge.jp/kuragev.php?id=67f87c499d24117c#ref=vibeblog-week40)
+
 ## 24時間は、土曜日から出てくる
 
 見本の会社の製造部に、月曜から土曜まで、7時から16時（休憩1時間）で働く人がいます。日曜が法定休日です。
