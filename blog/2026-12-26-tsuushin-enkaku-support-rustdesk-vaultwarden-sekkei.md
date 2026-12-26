@@ -31,6 +31,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 「大丈夫です」と答える前に、動かして確かめました。試験は、外に出られない閉じたネットワークの中で、Linux の RustDesk（クライアント 1.5.3・サーバー 1.1.16）と、Vaultwarden（1.37.5 と 1.38.0）で行っています。Windows・Mac・スマートフォン、本物のインターネット越しは確かめていません。
 
+遠隔サポートの窓を閉じたのに、まだつながっていた。Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「閉じても切れてない？」。ガラスのドアの前で待つ作業服の人を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/4d2d04ff1b3a81fb.jpg)](https://kurage.exbridge.jp/kuragev.php?id=4d2d04ff1b3a81fb#ref=vibeblog-tsuushin-enkaku)
+
 ## 承諾を押すまで、映らない
 
 ![RustDesk の承諾の窓。つなごうとしている名前「Koujigaisha」と、操作・クリップボード・音などの許可、承諾とキャンセルのボタンが並ぶ。架空の見本](assets/2026-12-26-tsuushin-rustdesk-shoudaku.png)
