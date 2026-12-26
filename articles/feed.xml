@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:36:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:45:56 +0000</lastBuildDate>
+    <item>
+      <title>pace-quittingで読む：Erik Voorheesの10億ドル規模のプライベートAI企業「Venice」と、加速するAI開発… 12-26</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news-3.html</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AI開発の速度抑制を目的とした「ペース・クィッティング」の動向や、Erik Voorhees氏による10億ドル規模のプライベートAI企業「Venice」の内幕を解説します。Freenet 1.0や推論協同組合の最新情報も網羅しています。</description>
+    </item>
     <item>
       <title>Coinbaseの脆弱性被害とErik Voorhees氏による10億ドルのAI企業「Venice」への投資 12-26</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news-2.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-3.html</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenAIとAnthropicが市場競争のために安全基準を妥協したとの疑惑や、Googleの新モデル「Titanium」によるサイバー防衛への活用など、最新のAI動向を解説します。またカナダのBill C-22等のニュースも網羅しています。</description>
-    </item>
-    <item>
-      <title>n8n で CSV が文字化けする｜Shift_JIS の CSV を読む・書き出す Code ノードの見本（n8n 3.5.6 で実測）</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-n8n-csv-mojibake-shift-jis.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-n8n-csv-mojibake-shift-jis.html</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-      <description>業務の自動化の n8n（3.5.6）で、基幹システムや会計ソフトの Shift_JIS の CSV を扱うと、読むと文字化けし、Shift_JIS を指定して書き出しても BOM 付きの UTF-8 で出ます。髙・﨑・㈱・①・～ と引用符の中のカンマを含む CSV で4つのやり方を確かめた結果と、テキストとして読み書きして Code ノードで行と列を扱う見本をまとめました。電子書籍『n8n 入門』の第6章から抜き出した内容です。</description>
     </item>
   </channel>
 </rss>

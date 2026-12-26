@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [pace-quittingで読む：Erik Voorheesの10億ドル規模のプライベートAI企業「Venice」と、加速するAI開発… 12-26](2026-12-26-ai-news-3.html)
 - [Coinbaseの脆弱性被害とErik Voorhees氏による10億ドルのAI企業「Venice」への投資 12-26](2026-12-26-ai-news-2.html)
 - [Coinbaseの脆弱性とSECによる暗号資産の金融統合加速 12-26](2026-12-26-ai-news.html)
 - [Sveltia CMS を日本語のサイトで使う｜日付が1日ずれる原因と直し方・GitHub ログインの中継・Decap CMS からの移行を実測](2026-12-25-sveltia-cms-nihongo-dounyu-kit.html)
