@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Studyで読む：AIチャットボットの安全性とオープンモデルの進化、そしてソフトウェア開発の現状 12-27](2026-12-27-ai-news.html)
 - [Plane を日本語で自社サーバーに入れる｜v1.5.3 の導入・招待制の設定・時刻のずれ・復元を実測](2026-12-27-plane-nihongo-self-host.html)
 - [Anthropicの動向とビットコイン先駆者による10億ドルのプライベートAI企業「Venice」の衝撃 12-26](2026-12-26-ai-news-4.html)
 - [pace-quittingで読む：Erik Voorheesの10億ドル規模のプライベートAI企業「Venice」と、加速するAI開発… 12-26](2026-12-26-ai-news-3.html)

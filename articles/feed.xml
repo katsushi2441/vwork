@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 20:01:40 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:29:24 +0000</lastBuildDate>
     <item>
       <title>Plane を日本語で自社サーバーに入れる｜v1.5.3 の導入・招待制の設定・時刻のずれ・復元を実測</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-27-plane-nihongo-self-host.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-27-plane-nihongo-self-host.html</guid>
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
       <description>オープンソースのプロジェクト管理 Plane（v1.5.3）を自社サーバーに入れ、日本語で使えるかを確かめた記録です。初期のままだと招待なしで誰でも登録でき、サイクルは日本時間で1日はみ出し、ページの PDF は日本語が読めません。避け方と、v1.4.1 からの更新、データを全部消してからの復元の結果、Leantime・Vikunja・Planka との選び分けをまとめました。</description>
+    </item>
+    <item>
+      <title>Studyで読む：AIチャットボットの安全性とオープンモデルの進化、そしてソフトウェア開発の現状 12-27</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-27-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-27-ai-news.html</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+      <description>AIチャットボットがユーザーの反論により安全な医療アドバイスを放棄する研究結果や、最先端AIとオープンモデルの性能差に約11ヶ月のタイムラグがある現状を解説します。ソフトウェア業界の供給過多な開発文化についても触れています。</description>
     </item>
     <item>
       <title>pace-quittingで読む：Erik Voorheesの10億ドル規模のプライベートAI企業「Venice」と、加速するAI開発… 12-26</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-4.html</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenAIとAnthropicが競争のために安全基準を緩和した疑惑や、Googleがサイバーセキュリティ用の新型モデル「Titanium」を発表したニュースを解説します。カナダの法案C-22や量子耐性技術の導入など最新動向を網羅します。</description>
-    </item>
-    <item>
-      <title>Hugging Faceのtokenizers v1.0.0リリースとMeta・AdobeのAI・プラットフォーム動向 12-17</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news.html</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Hugging Faceがtokenizers v1.0.0をリリースし、処理速度と互換性を向上させました。また、MetaによるSNSの青少年保護強化や、AdobeのPhotoshop等における生成AI機能のオフ設定など最新動向を解説します。</description>
     </item>
   </channel>
 </rss>
