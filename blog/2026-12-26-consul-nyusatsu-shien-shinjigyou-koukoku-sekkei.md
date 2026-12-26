@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 入札情報ナビの画面と使い方は、前の記事（[入札情報サービスを2日で](https://exbridge.jp/vibeblog/2026-12-05-nyusatsu-jouhou-service-2days-kurage-nyusatsu.html#ref=vibeblog-consul-nyusatsu)）にまとめてあります。
 
+分類で絞ると16件の公告が2件に減ってしまう話は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「公告は誰でも読める」。書類の山を前に話す顧問の女性と会社の社長を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/3257bfc10038241c.jpg)](https://kurage.exbridge.jp/kuragev.php?id=3257bfc10038241c#ref=vibeblog-consul-nyusatsu)
+
 ## 1,000件の上限は、日付で割って越える
 
 公告のもとは、中小企業庁の官公需情報ポータルサイトです。検索のための API（システムどうしがデータをやりとりする窓口）が公開されています。
