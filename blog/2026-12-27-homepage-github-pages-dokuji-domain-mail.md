@@ -24,6 +24,10 @@ GitHubは、ソースコードを置く場所として知られていますが�
 
 答えを先に書くと、**ホームページだけ移して、メールは今のレンタルサーバーに残せます。** これが一番手間がかかりません。サーバーごと解約したいなら、先にメールを Google Workspace や Microsoft 365 などへ移します。
 
+1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「メールはどうなる？」。窓辺の机のノートパソコンから小さな家が浮かび、横に赤い郵便受けが残る背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/379a21d9c69779fd.jpg)](https://kurage.exbridge.jp/kuragev.php?id=379a21d9c69779fd#ref=vibeblog-github-mail)
+
 ## GitHubに置いたファイルが、ホームページになる
 
 文章や写真のファイルをGitHubに入れると、GitHub Pages がホームページとして公開します。独自ドメインを設定すれば、見る人には普通の会社のホームページに見えます。https の証明書も、GitHubが自動で用意します。
