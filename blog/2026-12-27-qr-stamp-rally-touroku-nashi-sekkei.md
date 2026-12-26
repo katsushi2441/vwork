@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、Kurage 製品パスポートというシステムに、QR を読んで1回押すだけのスタンプラリーを足しました。Claude Code と一緒に作っています。この記事では、どう組んだか、どこを割り切ったかを書きます。事業の話は、シリーズ「AI時代に挑戦すべき新規事業」の58冊目の本に回します。
 
+Kurage が1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「スタンプラリーに会員登録はいらない」。秋の商店街を手をつないで歩くお母さんと女の子を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/c9f2bf6e7dbc33c2.jpg)](https://kurage.exbridge.jp/kuragev.php?id=c9f2bf6e7dbc33c2#ref=vibeblog-event-stamp-rally-shinjigyou)
+
 ## 開いただけでは、押さない
 
 QR の中身は、場所ごとに違う鍵の入った URL です。鍵は推測できないでたらめな文字で、場所の番号は入れていません。番号を1つ足して次の場所を開かれると困るからです。
