@@ -24,6 +24,12 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、Copilot を入れた日本の会社が公開している記事と、Microsoft の公式の資料を読み、研修で何を教えるかを順に書きます。料金や機能の話は、2026年12月に Microsoft の公式ページで確かめた時点のものです。最新は Microsoft の公式ページで確かめてください。
 
+この記事の内容を、Kurage が1分ほどで話すショート動画にしました。
+
+[![Copilot 研修で社員に何を教えるか｜配っただけでは使われない](https://kurage.exbridge.jp/thumbs/ed939e63c8486b00.jpg)](https://kurage.exbridge.jp/kuragev.php?id=ed939e63c8486b00#ref=vibeblog-copilot-kenshu)
+
+- [Kurage の解説ショート「Copilot 研修で社員に何を教えるか」（1分）](https://kurage.exbridge.jp/kuragev.php?id=ed939e63c8486b00#ref=vibeblog-copilot-kenshu)
+
 ## 配っただけでは使われない
 
 まず、研修を考える前に知っておきたいのは、ライセンスを配るだけでは使われるようにならない、ということです。これは売る側の会社も認めています。
