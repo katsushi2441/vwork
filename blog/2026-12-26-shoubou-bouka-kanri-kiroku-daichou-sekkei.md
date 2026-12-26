@@ -22,6 +22,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 シリーズ「AI時代に挑戦すべき新規事業」の42冊目として『消防設備会社が始める防火管理の記録支援』という電子書籍を書き、土台になる Kurage 防火管理台帳を Claude Code と一緒に作りました。この記事では、台帳の中の作りを書きます。事業の話は本と X-Direct のブログに回します。
 
+避難訓練の前に消防機関への通報がいる話は、Kurage が1分ほどで話すショート動画にもしました。
+
+[![Kurage の驚きのショート動画「訓練の前に通報がいる」。建物の廊下で、タブレットを持つ消防設備会社の男性と、ファイルを開く店の女性を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/1ddf1033f811903d.jpg)](https://kurage.exbridge.jp/kuragev.php?id=1ddf1033f811903d#ref=vibeblog-shoubou-bouka)
+
 作りながらいちばん考えたのは、「システムがどこまで言ってよいか」でした。
 
 ## 防火管理者が要るかどうかを、2択にしない
@@ -141,5 +145,6 @@ tests/serve_local.sh 18440 demo
 ## キットと本
 
 - [電子書籍『消防設備会社が始める防火管理の記録支援』の紹介ページ（X-Direct Kurage Mind）](https://www.exdirect.net/mind/shoubou-bouka-kanri-shinjigyou#ref=vibeblog-shoubou-bouka)：シリーズ「AI時代に挑戦すべき新規事業」の42冊目です。売る相手、商品の分け方、点検・書類の作成・記録の支援の3つの線引き、収支の見本、書類の棚卸しから契約の終わりまでの手順をまとめました。AI（MCP）にこの本を読ませて、事業計画の下書きや設置を一緒に進められます。
+- 本の中身の紹介：[消防設備会社が始める防火管理の記録支援（X-Direct ブログ）](https://www.exdirect.net/guide/shoubou-bouka-kanri-shinjigyou#ref=vibeblog-shoubou-bouka)
 - Kurage 防火管理台帳：[商品ページ（Kurage App Store）](https://kappstore.exbridge.jp/app.php?id=57f4b5573213f1c9#ref=vibeblog-shoubou-bouka)・[デモ](https://proto.exbridge.jp/kbouka/#ref=vibeblog-shoubou-bouka)・[ソースコード（GitHub）](https://github.com/katsushi2441/kbouka)
 - 建物の法定点検の期限をまとめて管理するなら：[電子書籍『ビルメンテナンス会社が始める法定点検の管理サービス』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/birumente-houtei-tenken#ref=vibeblog-shoubou-bouka)
