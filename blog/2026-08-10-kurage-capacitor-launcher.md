@@ -7,6 +7,7 @@ permalink: /blog/2026-08-10-kurage-capacitor-launcher.html
 seo_title: "Thunderbird と Google カレンダーの連携｜Kurage Capacitor Launcher"
 head_keyword: "Thunderbird Googleカレンダー"
 og_stat: "Thunderbird とカレンダー"
+modified: 2026-12-27
 ---
 
 PCの[Thunderbird](https://www.thunderbird.net/)でカレンダーを管理しています。やりたかったのは「外出先のスマホから、その予定を見て・書きたい」こと。いちばん素直な道は「ThunderbirdとGoogleカレンダーを連携させて、スマホではGoogleカレンダーで見る」でした。ところが——**これがすんなりいかない**。

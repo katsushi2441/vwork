@@ -12,6 +12,7 @@ date: 2026-12-08
 layout: default
 permalink: /blog/2026-12-08-ai-kudo-mail-kurage-ai-mail.html
 og_stat: "メールとAI"
+modified: 2026-12-27
 ---
 
 名古屋でシステム開発をしている小嶋です。

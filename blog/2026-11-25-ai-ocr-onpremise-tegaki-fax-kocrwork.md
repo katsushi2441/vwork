@@ -13,6 +13,7 @@ og_stat_note: "Kurage OCR Work（株式会社エクスブリッジ）"
 date: 2026-11-25
 layout: default
 permalink: /blog/2026-11-25-ai-ocr-onpremise-tegaki-fax-kocrwork.html
+modified: 2026-12-27
 ---
 
 名古屋でAIシステムの開発をしている、株式会社エクスブリッジの小嶋です。当社のAI-OCR「Kurage OCR Work」を紹介します。注文書や手書きのFAX、スキャンしたPDFを読み取り、項目を取り出して受注登録やCSV出力まで行うシステムで、**インターネットにつながない環境で動かせる**のが特長です。

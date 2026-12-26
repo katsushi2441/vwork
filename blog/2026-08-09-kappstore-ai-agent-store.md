@@ -7,6 +7,7 @@ permalink: /blog/2026-08-09-kappstore-ai-agent-store.html
 seo_title: "llms.txt で AI が探せる店に｜Kurage App Store"
 head_keyword: "llms.txt"
 og_stat: "llms.txt"
+modified: 2026-12-27
 ---
 
 「業務システムを探す」という仕事は、これから人間だけのものではなくなります。Claude CodeやCodexに「うちの業務に合う請求書システムを探して」と頼む——そのときAIに見つけてもらえない店は、存在しないのと同じです。

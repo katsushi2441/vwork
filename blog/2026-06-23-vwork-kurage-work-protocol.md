@@ -9,6 +9,7 @@ seo_title: "AI業務改善は、仕事の進め方を入れてから"
 head_keyword: "AI業務改善"
 pickup: [AIシステム基盤・AI導入]
 og_stat: "AI業務改善"
+modified: 2026-12-27
 ---
 
 AIで業務改善を進めるとき、多くの人が最初に考えるのは「どのAIを使うか」です。

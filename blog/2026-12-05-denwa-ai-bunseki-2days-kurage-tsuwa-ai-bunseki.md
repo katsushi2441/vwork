@@ -14,6 +14,7 @@ date: 2026-12-05
 updated: 2026-12-25
 layout: default
 permalink: /blog/2026-12-05-denwa-ai-bunseki-2days-kurage-tsuwa-ai-bunseki.html
+modified: 2026-12-27
 ---
 
 名古屋でシステム開発をしている小嶋です。

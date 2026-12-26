@@ -8,6 +8,7 @@ status: published
 seo_title: "AI動画生成でデモ動画を作る｜Kurage Argo Video"
 head_keyword: "AI動画生成"
 og_stat: "AIでデモ動画"
+modified: 2026-12-27
 ---
 
 株式会社エクスブリッジでは、AIを「文章を書く道具」としてだけではなく、実際の業務画面を動かし、録画し、動画として公開するところまでを一つのパイプラインとして開発しています。

@@ -13,6 +13,7 @@ head_keyword: "脆弱性診断"
 og_stat: "脆弱性診断"
 og_stat_label: "営業DMと一緒に捨てていませんか"
 og_stat_note: "Kurage Security Check で21社を診断（株式会社エクスブリッジ・2026年10月）"
+modified: 2026-12-27
 ---
 
 名古屋でAIシステムの開発をしている小嶋です。Xで相互フォローになった企業の公式サイトを、URLを入れるだけで外から見える範囲を診断する「Kurage Security Check」にかけ、見つかったことの概要をDMで送っています。

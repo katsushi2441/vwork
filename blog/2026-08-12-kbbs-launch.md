@@ -7,6 +7,7 @@ permalink: /blog/2026-08-12-kbbs-launch.html
 seo_title: "被リンクを取り戻す掲示板｜宣伝OK・リンクOKの Kurage BBS"
 head_keyword: "被リンク"
 og_stat: "被リンク"
+modified: 2026-12-27
 ---
 
 **[宣伝OK・リンクOKの掲示板「Kurage BBS」](https://kurage.exbridge.jp/kbbs.php)** を開設しました。会社・お店・サービスのPRを、ホームページへのリンク付きで自由に投稿できる掲示板です（掲載無料）。

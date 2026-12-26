@@ -7,6 +7,7 @@ permalink: /blog/2026-06-19-kurage-argo-video-business.html
 seo_title: "マニュアル動画の作成をAIで｜Kurage Argo Video"
 head_keyword: "マニュアル動画 作成"
 og_stat: "マニュアル動画の作成"
+modified: 2026-12-27
 ---
 
 「この操作、口で説明するより画面を見せたほうが早いんだけど、動画を作る時間がない」

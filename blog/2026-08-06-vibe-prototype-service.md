@@ -7,6 +7,7 @@ permalink: /blog/2026-08-06-vibe-prototype-service.html
 seo_title: "プロトタイプ開発を1営業日で｜設計書から動くものを作る"
 head_keyword: "プロトタイプ 開発"
 og_stat: "プロトタイプ開発"
+modified: 2026-12-27
 ---
 
 「要件はまとまった。でも、これで本当に業務が回るのか、動かしてみないと分からない」

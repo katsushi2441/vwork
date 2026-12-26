@@ -13,6 +13,7 @@ head_keyword: "共有メモ"
 og_stat: "AIが読む共有メモ"
 og_stat_label: "URLを貼るだけでAIが読む・書く"
 og_stat_note: "Kurage Memo（株式会社エクスブリッジ・2026年11月25日）"
+modified: 2026-12-27
 ---
 
 名古屋でAIシステムの開発をしている、株式会社エクスブリッジの小嶋です。自社のサーバーに置けるメモ「Kurage Memo」を、MCP（Model Context Protocol）に対応させました。Claude Code や Codex などの AI エージェントから、メモを読んだり、AI が作った下書きをメモに残したりできます。

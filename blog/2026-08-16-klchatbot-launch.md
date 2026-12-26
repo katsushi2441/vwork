@@ -7,6 +7,7 @@ permalink: /blog/2026-08-16-klchatbot-launch.html
 seo_title: "チャットボットの導入費用｜買い切りの Kurage Light ChatBot"
 head_keyword: "チャットボット 導入費用"
 og_stat: "チャットボットの導入費用"
+modified: 2026-12-27
 ---
 
 AIチャットボットを入れたい。調べた会社が最初にぶつかるのは、機能ではなく**値段**です。

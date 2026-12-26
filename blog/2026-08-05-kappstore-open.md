@@ -7,6 +7,7 @@ permalink: /blog/2026-08-05-kappstore-open.html
 seo_title: "業務システム開発の土台を売る店｜Kurage App Store"
 head_keyword: "業務システム 開発"
 og_stat: "業務システム開発の土台"
+modified: 2026-12-27
 ---
 
 **[Kurage App Store](https://kappstore.exbridge.jp/)** を公開しました。業務システムのダウンロード販売です。

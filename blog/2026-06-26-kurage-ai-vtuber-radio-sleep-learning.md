@@ -7,6 +7,7 @@ permalink: /blog/2026-06-26-kurage-ai-vtuber-radio-sleep-learning.html
 seo_title: "AIラジオで睡眠用・学習用の動画を作る"
 head_keyword: "AIラジオ"
 og_stat: "AIラジオ"
+modified: 2026-12-27
 ---
 
 YouTubeでは、睡眠用BGM、作業用BGM、睡眠導入の朗読、長時間のリラックス動画が大きな再生数を取ることがあります。

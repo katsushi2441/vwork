@@ -13,11 +13,13 @@ for line in (Path(__file__).with_suffix(".tsv")).read_text().splitlines()[1:]:
     slug, hk, og, title, seo = line.split("\t")
     p = B / f"{slug}.md"; t = p.read_text()
     end = t.index("\n---", 3); fm, body = t[:end], t[end:]
-    for key, val in (("head_keyword", hk), ("og_stat", og), ("title", title), ("seo_title", seo)):
+    # modified は本文に「追記」と出さず、サイトマップの lastmod と dateModified にだけ使う（kpayload build-vibeblog.ts）
+    for key, val in (("head_keyword", hk), ("og_stat", og), ("title", title), ("seo_title", seo), ("modified", "2026-12-27")):
         if val == "=": continue
         pat = re.compile(rf'^{key}:.*$', re.M)
-        if pat.search(fm): fm = pat.sub(lambda m: f"{key}: {q(val)}", fm, count=1)
-        else: fm += f"\n{key}: {q(val)}"
+        v = val if key == "modified" else q(val)  # 日付は updated と同じく引用符なし（build の fmGet は引用符を外さない）
+        if pat.search(fm): fm = pat.sub(lambda m: f"{key}: {v}", fm, count=1)
+        else: fm += f"\n{key}: {v}"
     if fm + body != t:
         n += 1
         if not dry: p.write_text(fm + body)

@@ -13,6 +13,7 @@ head_keyword: "自社EC"
 og_stat: "自社ECへ"
 og_stat_label: "モールもSaaSのECも止めた理由"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
+modified: 2026-12-27
 ---
 
 名古屋でAIシステムの開発をしている、株式会社エクスブリッジの小嶋です。

@@ -13,6 +13,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-12-06
 layout: default
 permalink: /blog/2026-12-06-krayin-nihongo-customize-2days.html
+modified: 2026-12-27
 ---
 
 名古屋でシステム開発をしている小嶋です。

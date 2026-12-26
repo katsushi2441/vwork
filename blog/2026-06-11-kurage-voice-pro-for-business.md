@@ -7,6 +7,7 @@ permalink: /blog/2026-06-11-kurage-voice-pro-for-business.html
 seo_title: "動画の翻訳と吹き替えをAIで｜Kurage Voice-Pro"
 head_keyword: "動画 翻訳"
 og_stat: "動画の翻訳・吹き替え"
+modified: 2026-12-27
 ---
 
 海外の動画を日本語で見たい。字幕をつけてSNSで発信したい。そう思っても、翻訳・吹き替えには専門家への依頼とそれなりのコストがかかるのが当たり前でした。

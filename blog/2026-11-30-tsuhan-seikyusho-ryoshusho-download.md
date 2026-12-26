@@ -13,6 +13,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-11-30
 layout: default
 permalink: /blog/2026-11-30-tsuhan-seikyusho-ryoshusho-download.html
+modified: 2026-12-27
 ---
 
 名古屋でシステム開発をしている小嶋です。

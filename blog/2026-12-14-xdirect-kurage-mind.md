@@ -11,6 +11,7 @@ date: 2026-12-14
 layout: default
 permalink: /blog/2026-12-14-xdirect-kurage-mind.html
 og_stat: "電子書籍をファンが応援"
+modified: 2026-12-27
 ---
 
 名古屋でシステム開発をしている小嶋です。

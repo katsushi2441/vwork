@@ -7,6 +7,7 @@ permalink: /blog/2026-08-03-kgeo-exbridge-geo-improvement.html
 seo_title: "GEO対策で自社サイトを38点から90点へ"
 head_keyword: "GEO対策"
 og_stat: "GEO対策"
+modified: 2026-12-27
 ---
 
 生成AIに自社を正しく説明してもらうには、何を直せばよいのでしょうか。

@@ -14,6 +14,7 @@ date: 2026-12-01
 layout: default
 permalink: /blog/2026-12-01-kurage-price-book-kakakuhyo-kanri.html
 pickup: [業務システムの事例]
+modified: 2026-12-27
 ---
 
 名古屋でシステム開発をしている小嶋です。

@@ -12,6 +12,7 @@ layout: default
 permalink: /blog/2026-12-14-kurage-mind-store.html
 pickup: [AIシステム基盤・AI導入]
 og_stat: "電子書籍の販売"
+modified: 2026-12-27
 ---
 
 名古屋でシステム開発をしている小嶋です。

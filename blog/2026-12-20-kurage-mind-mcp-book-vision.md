@@ -10,6 +10,7 @@ permalink: /blog/2026-12-20-kurage-mind-mcp-book-vision.html
 og_stat: "本をAIが読む"
 og_stat_label: "経営者のMindを、ファンと未来へ"
 og_stat_note: "X-Direct Kurage Mindのビジョン"
+modified: 2026-12-27
 ---
 
 名古屋でシステム開発をしている小嶋です。

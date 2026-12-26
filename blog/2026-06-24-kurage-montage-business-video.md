@@ -8,6 +8,7 @@ status: published
 seo_title: "AI動画生成で海外動画を自社の発信資産に"
 head_keyword: "AI動画生成"
 og_stat: "AI動画生成"
+modified: 2026-12-27
 ---
 
 企業の情報発信で難しいのは、「何を発信するか」を毎回ゼロから考えることです。

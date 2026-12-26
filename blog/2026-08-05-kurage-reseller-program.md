@@ -7,6 +7,7 @@ permalink: /blog/2026-08-05-kurage-reseller-program.html
 seo_title: "販売代理店の募集｜AIシステムの再販パートナー"
 head_keyword: "販売代理店 募集"
 og_stat: "販売代理店の募集"
+modified: 2026-12-27
 ---
 
 システム開発の商材を探している方に向けて、**[Kurage 販売代理店・再販パートナー制度](https://kurage.exbridge.jp/reseller.html)** を始めました。

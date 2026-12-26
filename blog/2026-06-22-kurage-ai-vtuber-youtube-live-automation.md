@@ -8,6 +8,7 @@ status: published
 seo_title: "AI VTuber で YouTube ライブを自動配信"
 head_keyword: "AI VTuber"
 og_stat: "AI VTuber"
+modified: 2026-12-27
 ---
 
 株式会社エクスブリッジでは、AIを「話題の技術」として紹介するだけでなく、実際に会社の情報発信を動かす仕組みとして開発しています。
