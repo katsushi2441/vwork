@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 自社で1つ立てて使う手順は、[前の記事](https://exbridge.jp/vibeblog/2026-11-04-docuseal-denshi-keiyaku-nihongo-dounyu-kit.html)に書きました。今回は、よその会社に置いて、何年も面倒を見る場合です。「動いた」だけでは足りず、「おかしくなったら気づける」ところまで作ることになります。架空の会社の取引基本契約書を使って、確かめたことを書きます。
 
+電子契約を入れた会社が、いちばん困っているのは何か。Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「電子契約の困りごと1位は、取引先への説明」。はんこの店の作業台とタブレットを背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/17dc5ebe9526630f.jpg)](https://kurage.exbridge.jp/kuragev.php?id=17dc5ebe9526630f#ref=vibeblog-inshou)
+
 ## 完成した PDF は、外から検査できる
 
 社長に電子契約の話をすると、まず聞かれるのが「あとから書き換えられたらどうするの」です。
