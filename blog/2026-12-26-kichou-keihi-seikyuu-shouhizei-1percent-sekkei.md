@@ -28,6 +28,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 （出典：[国税庁 飲食料品の消費税率引下げの特設ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/zeiritsuhikisage.htm)）
 
+記帳の苦労が、書類の届く前に決まっている理由は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「苦労は届く前に決まる」。店のカウンターで領収書を集める記帳代行の女性と、横で見るエプロン姿の店主を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/52e0e7a9c990c704.jpg)](https://kurage.exbridge.jp/kuragev.php?id=52e0e7a9c990c704#ref=vibeblog-kichou-keihi-seikyuu)
+
 ## 請求書に書くことは、税率と税額のほかは変わらない
 
 まず、インボイス（適格請求書）の書き方です。国税庁の質問集の問2-1によると、飲食料品の請求書は、適用税率を1％と書き、消費税額を1％で計算します。ほかの記載事項に変更はありません。
