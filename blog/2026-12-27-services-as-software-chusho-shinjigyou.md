@@ -22,6 +22,12 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、調べて分かったことを出典つきでまとめたうえで、日本ではこの事業を誰がやるべきかについての私の考えを書きます。先に言っておくと、私は「昔から実業をしている中小企業こそ、やるべきだ」と考えています。ここから先の主張は、ほかの誰かの説ではなく、私の考えです。
 
+この記事の内容を、Kurage が1分ほどで話すショート動画にしました。
+
+[![Services as Software とは｜AI時代の新規事業は、昔からの中小企業がやるべき](https://kurage.exbridge.jp/thumbs/28513bd19a53a02e.jpg)](https://kurage.exbridge.jp/kuragev.php?id=28513bd19a53a02e#ref=vibeblog-services-as-software)
+
+- [Kurage の解説ショート「Services as Software とは」（1分）](https://kurage.exbridge.jp/kuragev.php?id=28513bd19a53a02e#ref=vibeblog-services-as-software)
+
 ## 日本語の記事は「AI で小さく始めよう」まで
 
 「AI時代 新規事業」「中小企業 AI 新規事業」といった言葉で探すと、出てくる記事の多くは、こういう主張です。
