@@ -8,6 +8,8 @@ seo_title: "PlaneをBacklogの代替として導入する手順"
 head_keyword: "Plane 導入方法"
 ---
 
+> **2026年12月27日 追記**：導入キットを Plane v1.5.3 に合わせて作り直しました。この記事の v1.4.1 版は、使っていたイメージを取得できなくなり、いまは新しく導入できません。いまの手順は[Plane を日本語で自社サーバーに入れる](https://exbridge.jp/vibeblog/2026-12-27-plane-nihongo-self-host.html)にあります。
+
 Backlogの代替候補として、オープンソースのプロジェクト管理システム **Plane** を日本企業が自社サーバーへ導入するための **[Plane JP Deployment Kit](https://github.com/katsushi2441/plane-jp)** を公開しました。
 
 今回作ったのは「Planeの日本語翻訳版」ではありません。Plane v1.4.1には、英語版と同じ28ファイルの日本語辞書がすでに収録されています。足りなかったのは翻訳ではなく、**日本の会社が導入し、バックアップし、壊さず更新し続けるための道具と日本語の手順**でした。
