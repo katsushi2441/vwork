@@ -29,6 +29,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 - 読み取りを間違えても困らないようにするには
 - 消したことを、どう証明するか
 
+電子化した紙を捨ててよいのか、画面で消した写しはどこに残るのか。Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「電子化＝捨ててよい？」。書類の箱が並ぶ倉庫を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/32ebe71899cad883.jpg)](https://kurage.exbridge.jp/kuragev.php?id=32ebe71899cad883#ref=vibeblog-bunsho-hokan)
+
 ## AGPL の Ghostscript が、標準の構成に入っている
 
 部品のライセンスを1つずつ調べました。OCRmyPDF は MPL-2.0、中で動く文字認識の tesseract は Apache-2.0、paperless-ngx は GPL-3.0。ここまでは、よく知られています。
