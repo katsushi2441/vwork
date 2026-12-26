@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 条文と版の突き合わせや、1年以内ごとにできる条件の数え方は、前の記事（[特殊健康診断と作業環境測定の台帳システムを、13の法令の条文と版で組み立てる](https://exbridge.jp/vibeblog/2026-12-21-tokushu-kenshin-sagyou-kankyou-sokutei-daichou-egov-kanwa-joken.html#ref=vibeblog-kenshin-tokushu-kigen)）に書いたので、ここでは繰り返しません。
 
+特殊健診の名簿に「いない人」がいる理由は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「名簿にいない人がいる」。工場の作業台で暦を開く健診機関の女性と、横で見る工場の担当者を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/67903abed0d15dbc.jpg)](https://kurage.exbridge.jp/kuragev.php?id=67903abed0d15dbc#ref=vibeblog-kenshin-tokushu-kigen)
+
 ## 期限は保存せず、開くたびに数える
 
 この台帳のデータベースには、「次の健診の期限」という値が入っていません。入っているのは、だれが、どの業務に、いつから就き、いつ健診を受けたか、だけです。期限は、画面を開くたびに数えます。
