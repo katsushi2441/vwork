@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、すでに動いていた Kurage 製品パスポートというシステムに、作品証明書と来歴の機能を足しました。Claude Code と一緒に作っています。この記事では、その組み方を書きます。事業の話は、シリーズ「AI時代に挑戦すべき新規事業」の57冊目『画廊が始める作品証明書と来歴のサービス』と、X-Direct のブログに回します。
 
+Kurage が1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「売った絵の「その後」を記録する」。窓の明るい部屋の壁に、港の油絵を掛ける画廊の人を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/c63310d2a07168da.jpg)](https://kurage.exbridge.jp/kuragev.php?id=c63310d2a07168da#ref=vibeblog-garou-sakuhin-shoumei-shinjigyou)
+
 ## 作品証明書で、最初に決めた線
 
 作る前に、「この証明書は何を示すのか」を決めました。
