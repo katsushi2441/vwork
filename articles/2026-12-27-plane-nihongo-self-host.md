@@ -20,6 +20,10 @@ published: true
 
 12月21日に公開された v1.5.3 を動かし、日本の会社で使うときに困るところを確かめました。当社の導入キット [plane-jp](https://github.com/katsushi2441/plane-jp) も、この版に合わせて作り直しました。
 
+[![Excelの工程表をやめて Plane を自社サーバーに。Kurage の1分動画](https://kurage.exbridge.jp/thumbs/b6cbb6c8332e4340.jpg)](https://kurage.exbridge.jp/kuragev.php?id=b6cbb6c8332e4340#ref=vibeblog-plane)
+
+1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## 結論：先に閉めるところと、直すところがある
 
 | 確かめたこと | 結果 |
