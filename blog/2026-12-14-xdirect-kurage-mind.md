@@ -10,6 +10,7 @@ tags: [電子書籍, 応援, ファン, EPUB, MCP, X-Direct Kurage Mind]
 date: 2026-12-14
 layout: default
 permalink: /blog/2026-12-14-xdirect-kurage-mind.html
+og_stat: "電子書籍をファンが応援"
 ---
 
 名古屋でシステム開発をしている小嶋です。

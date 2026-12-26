@@ -1,11 +1,11 @@
 ---
-title: "AIが操作する、タスク管理できるWebメーラー｜MCPサーバーとClaude Skillsに対応した Kurage AI Mail"
+title: "Webメーラーを AI が操作する｜タスク管理と MCP サーバー・Claude Skills に対応した Kurage AI Mail"
 title_aixsns: "Kurage AI Mail は、AI が操作する、タスク管理できる Web メーラーです。受信箱のメールが「要対応・相手待ち・完了」の看板に並び、返事が止まっている件には「督促どき」と出ます。MCP サーバーでつないだ AI が、メールを読み、返信の下書きを作り、看板を動かし、済んだメールをフォルダへ振り分けます。送るのは、人が下書きの全文を見てからです"
 title_hatena: "いつものメールを、AI と一緒に仕事を進める場所にする Web メーラーを作った話"
 title_blogger: "Webメーラー AI タスク管理 メール タスク管理 MCPサーバー Claude Skills Claude Code Roundcube プラグイン 督促メール Kurage AI Mail"
 tags: [Webメーラー, AI タスク管理, メール タスク管理, MCPサーバー, Claude Skills, Roundcube, Kurage AI Mail]
 description: "Kurage AI Mail は、AI が操作する、タスク管理できる Web メーラーです。ウェブメール Roundcube の受信箱を「要対応・相手待ち・完了」の看板にし、MCP サーバーでつないだ AI が、メールを読む・返信の下書きを作る・看板を動かす・フォルダへ振り分けるところまで行います。送るのは人が全文を見てからです。"
-seo_title: "AIが操作する、タスク管理できるWebメーラー｜Kurage AI Mail"
+seo_title: "Webメーラーを AI が操作する｜Kurage AI Mail"
 head_keyword: "Webメーラー"
 og_stat: "Webメーラー"
 og_stat_label: "AIが操作してタスク管理できる"

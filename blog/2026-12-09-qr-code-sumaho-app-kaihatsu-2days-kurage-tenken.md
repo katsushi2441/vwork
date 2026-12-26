@@ -1,13 +1,13 @@
 ---
-title: "QRコードのスマホアプリ開発を2日で｜iPhone・Android 両対応の設備点検アプリを、御社の設備に合わせてつくる Kurage 点検"
+title: "スマホアプリ開発を2日で｜QRコードで iPhone・Android 両対応の設備点検アプリを、御社の設備に合わせてつくる Kurage 点検"
 title_aixsns: "消火器、AED、フォークリフト、社用車。紙の点検表をスマホアプリにしたくても、iPhone 用と Android 用を別々に作ってストアの審査を通すのは重すぎます。設備に貼った QRコードをスマホで撮ると点検表が開くアプリを、ブラウザで動く方式で、御社の設備に合わせて2日でつくります。シリーズ第82弾の紹介です"
 title_hatena: "iPhone 用と Android 用を別々に作らずに、QRコードを撮る業務アプリを2日で会社に入れる"
 title_blogger: "QRコード スマホアプリ 開発 iPhone Android 業務アプリ 設備点検 点検表 getUserMedia ZXing MCP Kurage 点検 2日 エンジニア バイブコーディング 愛知 名古屋"
 tags: [QRコード アプリ, スマホアプリ 開発, 業務アプリ, 設備点検 アプリ, Kurage 点検, 2日でつくるAI業務システム]
 description: "設備に貼った QRコードをスマホのカメラで撮ると、その設備の点検表が開き、良・不良と写真を記録できる業務アプリを、1日4時間×2日で、御社と一緒にバイブコーディングで開発します。iPhone でも Android でも、アプリを入れずにブラウザで動きます。Kurage 点検のソースコード一式付き。月額の利用料はかかりません。愛知県内の会社さま向け。"
-seo_title: "QRコードのスマホアプリ開発を2日で｜iPhone・Android両対応"
-head_keyword: "QRコードのスマホアプリ"
-og_stat: "QRコードのスマホアプリ"
+seo_title: "スマホアプリ開発を2日で｜QRコードの設備点検アプリ"
+head_keyword: "スマホアプリ 開発"
+og_stat: "スマホアプリ開発"
 og_stat_label: "iPhone・Android 両対応を2日で"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-12-09

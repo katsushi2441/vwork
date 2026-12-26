@@ -1,5 +1,5 @@
 ---
-title: "AI議事録システム「Kurage AI MOM」公開——入手と構築、5つの選択肢（無料〜11万円）"
+title: "議事録をAIで作るシステム｜「Kurage AI MOM」の入手と構築、5つの選択肢"
 description: "音声をサーバーの外に出さないWhisperベースの買い切り議事録システム「Kurage AI MOM」を公開しました。GitHubで無料、kappstoreで完成品55,000円、Brainで導入手順書つき55,000円、バイブプロトタイピング/バイブOSSで受託構築11万円〜。どれを選ぶべきかを、自分で作った立場から正直に仕分けします。検索リサーチの裏話はnoteに書きました。"
 title_aixsns: "AI議事録システムKurage AI MOMを公開。入手方法は無料のGitHubから受託構築まで5通り用意しました"
 title_hatena: "Whisperベースの自社サーバー議事録システム——無料から受託まで5つの入手経路の仕分け"
@@ -7,8 +7,9 @@ title_blogger: "音声を外に出さないAI議事録システムを公開—�
 date: 2026-08-26
 layout: default
 permalink: /blog/2026-08-26-kaimom-guide.html
-seo_title: "Kurage AI MOM｜AI議事録システムの構築と入手方法"
-head_keyword: "AI議事録システム"
+seo_title: "議事録をAIで作るシステム｜Kurage AI MOM"
+head_keyword: "議事録 AI"
+og_stat: "議事録をAIで"
 ---
 
 名古屋でAIシステム開発の会社をやっています。**音声をサーバーの外に出さないAI議事録システム「Kurage AI MOM」**を公開しました。録音（wav/mp3/m4a）をアップすると、自社サーバー内のWhisper（whisper.cpp）が文字起こしし、AIが議事録の下書き（概要・決定事項・ToDo・課題・次回）を作り、**人が承認したものだけが確定議事録になる**、1ファイルPHP+SQLiteの買い切りシステムです。

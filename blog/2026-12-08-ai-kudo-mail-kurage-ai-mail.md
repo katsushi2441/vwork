@@ -1,16 +1,17 @@
 ---
-title: "AI駆動メールとは｜メール・タスク管理・AI をひとつに。メールで来た仕事を、手順書どおりに AI が進める Kurage AI Mail"
+title: "メールとAIとタスク管理をひとつに｜AI駆動メールとは。メールで来た仕事を、手順書どおりに AI が進める Kurage AI Mail"
 title_aixsns: "メールで来た仕事を、手順書どおりに AI が進める。当社はこの考え方を「AI駆動メール」と呼ぶことにしました。メール・タスク管理・AI を、ひとつの画面にまとめたものです。製品は Kurage AI Mail、略して KAI MAIL（貝メール）。貝とクラゲのマスコットもできました"
 title_hatena: "メール・タスク管理・AI をひとつにしたら、新しい名前が要ることに気づいた話（AI駆動メール）"
 title_blogger: "AI駆動メール AI駆動 メール AI メール タスク管理 AI 手順書 MCPサーバー Roundcube Kurage AI Mail KAI MAIL 貝メール"
 tags: [AI駆動メール, AI駆動, メール AI, メール タスク管理, AI 手順書, MCPサーバー, Kurage AI Mail]
 description: "AI駆動メールとは、メール・タスク管理・AI をひとつにして、メールで来た仕事を、会社の手順書どおりに AI が進める考え方です。メールが届くと仕事の1件になり、AI が手順書を引いて進め、止まるところで人が決め、やったことが1行ずつ残ります。当社の Kurage AI Mail（略して KAI MAIL・貝メール）で、自社の受発注のメールを毎日この形で回しています。"
-seo_title: "AI駆動メールとは｜メール・タスク管理・AI をひとつにした Kurage AI Mail"
-head_keyword: "AI駆動メール"
+seo_title: "メールとAIとタスク管理をひとつに｜Kurage AI Mail"
+head_keyword: "メール AI"
 og_image: "assets/2026-12-08-kai-mail/ogp.png"
 date: 2026-12-08
 layout: default
 permalink: /blog/2026-12-08-ai-kudo-mail-kurage-ai-mail.html
+og_stat: "メールとAI"
 ---
 
 名古屋でシステム開発をしている小嶋です。

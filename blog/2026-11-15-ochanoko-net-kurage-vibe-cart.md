@@ -8,9 +8,9 @@ layout: default
 permalink: /blog/2026-11-15-ochanoko-net-kurage-vibe-cart.html
 tags: [おちゃのこネット, ECサイト構築, ネットショップ, Kurage Vibe-Cart, AI, MCP, Stripe, レンタルサーバー]
 description: "当社の通販サイト X-Direct（exdirect.net）を、おちゃのこネットから自社開発のECシステム Kurage Vibe-Cart に移行しました。レンタルサーバーで動き、AIに商品登録・価格改定・受注処理を頼めるネットショップです。メーカーの価格表から211件の価格改定、336件の値上げをAIに任せた実例と、移行で踏んだ落とし穴をまとめます。"
-seo_title: "おちゃのこネットから移行｜AIで運用するECサイト構築"
-head_keyword: "おちゃのこネット 移行"
-og_stat: "ECサイト構築"
+seo_title: "おちゃのこネットから自社のネットショップへ｜AIで運用するECサイト"
+head_keyword: "おちゃのこネット"
+og_stat: "おちゃのこネット"
 og_stat_label: "おちゃのこネットから自社のネットショップへ"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "楽天・Yahoo!ショッピング・Amazon・メルカリから撤退し、AI駆動のECサイトへ｜AIに対応したKurage Vibe-CartでX-Directの全業務をAIで回す"
+title: "自社ECへ移行｜楽天・Yahoo!ショッピング・Amazon・メルカリから撤退し、AIに対応した Kurage Vibe-Cart で X-Direct の全業務を AI で回す"
 title_aixsns: "楽天市場、Yahoo!ショッピングに続いて、Amazonもメルカリも止めました。おちゃのこネットも止めました。モールもSaaSのECサービスも、AIで仕事をする前提で作られていないからです。そこでAIに完全に対応したECシステム Kurage Vibe-Cart を自社で開発し、工具・機械の通販 X-Direct をAI駆動のネット通販サイトに変えました。サイトデザイン、商品登録、マーケティング、問い合わせ対応、受発注、Stripeの導入まで、AIで回すと仕事がどれだけ速く正確になるかを書きました"
 title_hatena: "モールもSaaSのECも止めて、AIで回すネット通販に変えた話"
 title_blogger: "AI駆動のECサイト運営｜Kurage Vibe-CartとX-Direct"
@@ -8,9 +8,9 @@ layout: default
 permalink: /blog/2026-11-17-ai-kudo-ec-x-direct-kurage-vibe-cart.html
 tags: [ECサイト AI, AI駆動経営, 楽天 撤退, Amazon 出品 やめた, ECサイト構築, Kurage Vibe-Cart, X-Direct, ネットショップ 自社開発, Stripe]
 description: "楽天市場・Yahoo!ショッピング・Amazon・メルカリから撤退し、おちゃのこネットも止めました。モールもSaaSのECサービスもAIに対応していないからです。AIに完全に対応したECシステム Kurage Vibe-Cart を開発し、工具・機械の通販 X-Direct を、サイトデザイン・商品登録・マーケティング・問い合わせ対応・受発注・Stripeの導入まですべてAIで回すネット通販に変えました。"
-seo_title: "ECサイトをAIで運営｜楽天・Amazonを止めた理由"
-head_keyword: "ECサイト AI"
-og_stat: "AI駆動のネット通販"
+seo_title: "自社ECへ移行｜楽天・Amazon から撤退してAIで運営"
+head_keyword: "自社EC"
+og_stat: "自社ECへ"
 og_stat_label: "モールもSaaSのECも止めた理由"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---

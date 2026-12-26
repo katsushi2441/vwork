@@ -1,13 +1,13 @@
 ---
-title: "ホームページの脆弱性診断を2日で｜URLだけで外から見える守りを診断・直し方を重い順に、Kurage Security Check"
+title: "ホームページのセキュリティ診断を2日で｜URLだけで外から見える守りを診断し、直し方を重い順に出す、Kurage Security Check"
 title_aixsns: "自社のホームページ、外からどう見えているか分かりますか。URLを入れるだけで、証明書の期限・古いPHPやWordPress・ブラウザへの守りの指示を外から診断し、直し方を重い順に並べて診断書にする仕組みを、エンジニアと一緒に2日でつくります。攻撃に近い検査はしません。シリーズ第29弾の紹介です"
 title_hatena: "自社のサイトが外からどう見えているか分からない会社に、ホームページの守りの診断を2日でつくる"
 title_blogger: "脆弱性診断 ホームページ セキュリティ 診断 証明書 PHP WordPress jQuery CSP 診断書 MCP Kurage Security Check 2日 愛知 名古屋"
 tags: [脆弱性診断, セキュリティ, ホームページ, MCP, Kurage Security Check, 2日でつくるAI業務システム]
 description: "URL を入れるだけで、https で開けるか・証明書の期限、CSP や埋め込みの禁止などブラウザへの守りの指示、サポートの切れた PHP・古い WordPress・既知の脆弱性がある jQuery などの古い部品、入力欄の送り先を外から調べ、直し方を重い順に出し、診断書にまとめる仕組みを、1日4時間×2日で、御社と一緒にバイブコーディングで進めます。ふつうの訪問者がページを開くのと同じ範囲だけを見て、攻撃に近い検査はしません。Kurage Security Check のソースコード一式付き。愛知県内の会社さま向け。"
-seo_title: "脆弱性診断を2日で｜Kurage Security Check"
-head_keyword: "ホームページの脆弱性診断"
-og_stat: "ホームページの脆弱性診断"
+seo_title: "セキュリティ診断を2日で｜Kurage Security Check"
+head_keyword: "セキュリティ診断"
+og_stat: "セキュリティ診断"
 og_stat_label: "攻撃に近い検査はしない"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-12-05

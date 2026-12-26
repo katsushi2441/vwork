@@ -1,13 +1,14 @@
 ---
-title: "AIに仕事を任せる前に、仕事の進め方を入れる。VWorkにKurage Work Protocolを組み込みました"
+title: "AI業務改善は、仕事の進め方を入れてから｜VWork に Kurage Work Protocol を組み込みました"
 description: "SuperpowersというAIエージェント向け開発方法論に着想を得て、株式会社エクスブリッジはVWorkフレームワークにKurage Work Protocolを組み込みました。Codex、Claude Code、kdeck、手作業のどれでも同じ品質基準で業務改善を進めるための仕組みを、経営者向けに解説します。"
 date: 2026-06-23
 layout: default
 permalink: /blog/2026-06-23-vwork-kurage-work-protocol.html
 status: published
-seo_title: "AIへの仕事の任せ方とKurage Work Protocol"
+seo_title: "AI業務改善は、仕事の進め方を入れてから"
 head_keyword: "AI業務改善"
 pickup: [AIシステム基盤・AI導入]
+og_stat: "AI業務改善"
 ---
 
 AIで業務改善を進めるとき、多くの人が最初に考えるのは「どのAIを使うか」です。

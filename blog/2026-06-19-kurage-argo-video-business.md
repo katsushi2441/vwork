@@ -1,11 +1,12 @@
 ---
-title: "「やってみせる動画」をAIが自動で作る — Kurage Argo Video と、エクスブリッジのAI×OSS内製力"
+title: "マニュアル動画の作成をAIで｜「やってみせる動画」を自動で作る Kurage Argo Video と、エクスブリッジのAI×OSS内製力"
 description: "操作マニュアル動画・デモ動画・研修動画は、撮影・ナレーション・編集と手間もコストもかかります。Kurage Argo Videoは、AIが自分でソフトを操作し、その実演をナレーション・字幕つきの動画に自動で仕上げる仕組みです。完全自社内製・追加の月額コストなしで実現する、エクスブリッジのAI×OSS技術力とあわせてご紹介します。"
 date: 2026-06-19
 layout: default
 permalink: /blog/2026-06-19-kurage-argo-video-business.html
-seo_title: "Kurage Argo Videoで手順動画をAIが自動作成"
-head_keyword: "手順動画 自動作成"
+seo_title: "マニュアル動画の作成をAIで｜Kurage Argo Video"
+head_keyword: "マニュアル動画 作成"
+og_stat: "マニュアル動画の作成"
 ---
 
 「この操作、口で説明するより画面を見せたほうが早いんだけど、動画を作る時間がない」

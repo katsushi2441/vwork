@@ -1,11 +1,12 @@
 ---
-title: "AIエージェントが見つけて、導入し、AIエージェントで育てる — Kurage App Storeを「AIが探せる店」にした作業の全記録"
+title: "llms.txt で AI が探せる店にする｜Kurage App Store を AI エージェントが見つけて導入し、育てられる形にした作業の全記録"
 description: "業務システムのダウンロードストア Kurage App Store に新しいコンセプトを実装しました。AIエージェントが見つけて、導入し、AIエージェントで育てる。言葉だけでなく事実にするために、llms.txt・機械可読カタログcatalog.json・Organization/Product JSON-LDを実装し、GPTBot/ClaudeBotの実アクセスを確認し、自社のGEO監査ツールKurage GEOでスコアの証拠を取りました。その作業を全部公開します。"
 date: 2026-08-09
 layout: default
 permalink: /blog/2026-08-09-kappstore-ai-agent-store.html
-seo_title: "AIエージェント向けにWebサイトを最適化する手法"
+seo_title: "llms.txt で AI が探せる店に｜Kurage App Store"
 head_keyword: "llms.txt"
+og_stat: "llms.txt"
 ---
 
 「業務システムを探す」という仕事は、これから人間だけのものではなくなります。Claude CodeやCodexに「うちの業務に合う請求書システムを探して」と頼む——そのときAIに見つけてもらえない店は、存在しないのと同じです。

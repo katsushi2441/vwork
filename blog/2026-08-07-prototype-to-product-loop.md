@@ -1,12 +1,13 @@
 ---
-title: "自社の業務効率化のために作ったものを、そのまま売れるようにしました — 制作サービスとKurage App Storeがつながります"
+title: "自社で作った業務アプリを販売する｜制作サービスと Kurage App Store がつながります"
 description: "10万円で業務効率化のプロトタイプを作り、自社で使い、同じ困りごとを持つ会社へ販売する。Kurage App Store への出品手数料は販売価格の10％＋40,000円（税別）で初期費用なし、売れたときだけ発生します。開発投資を回収し、そのあとは上乗せになる仕組みができました。"
 date: 2026-08-07
 layout: default
 permalink: /blog/2026-08-07-prototype-to-product-loop.html
-seo_title: "業務効率化ツールの販売方法とKurage App Store"
-head_keyword: "業務効率化ツール 販売"
+seo_title: "自社で作った業務アプリを販売する｜Kurage App Store"
+head_keyword: "アプリ 販売"
 pickup: [バイブコーディング]
+og_stat: "業務アプリを販売"
 ---
 
 自社の業務を効率化するために作ったシステムは、たいてい自社の中で眠ります。同じ困りごとを持つ会社は世の中にたくさんあるのに、売る手段が無いからです。

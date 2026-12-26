@@ -1,12 +1,13 @@
 ---
-title: "AIラジオの実画面を、AIがデモ動画にして公開する — Kurage Argo VideoとAIRadioの連携"
+title: "AI動画生成でデモ動画を作る｜AIラジオの実画面を Kurage Argo Video が動画にして公開する"
 description: "Kurage Argo VideoがKurage AI VTuber Radioの実画面を録画し、機能解説付きのデモ動画としてKurageに公開しました。AIラジオ、ブラウザ自動録画、動画公開基盤を組み合わせたエクスブリッジの技術的優位性を経営者向けに解説します。"
 date: 2026-06-26
 layout: default
 permalink: /blog/2026-06-26-kargov-airadio-demo-pipeline.html
 status: published
-seo_title: "Kurage Argo VideoとAIRadioの連携"
+seo_title: "AI動画生成でデモ動画を作る｜Kurage Argo Video"
 head_keyword: "AI動画生成"
+og_stat: "AIでデモ動画"
 ---
 
 株式会社エクスブリッジでは、AIを「文章を書く道具」としてだけではなく、実際の業務画面を動かし、録画し、動画として公開するところまでを一つのパイプラインとして開発しています。

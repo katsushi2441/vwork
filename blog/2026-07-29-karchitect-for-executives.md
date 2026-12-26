@@ -1,12 +1,13 @@
 ---
-title: "「欲しいシステムはあるのに、頼み方がわからない」経営者へ — AIと対話して設計書を作るKurage Architectを公開しました"
+title: "要件定義をAIとの対話で｜「欲しいシステムはあるのに、頼み方がわからない」経営者が設計書を作れる Kurage Architect"
 description: "パッケージが見つからない。開発会社への伝え方がわからない。バイブコーディングで自分で作ろうにも設計がまとまらず失敗する。そんな経営者の悩みを解決するために、AIと対話しながら実装できる設計書を作る「Kurage Architect」を開発・公開しました。1個目の設計は無料です。"
 date: 2026-07-29
 layout: default
 permalink: /blog/2026-07-29-karchitect-for-executives.html
-seo_title: "システム開発の設計書をAIで作成するKurage Architect"
-head_keyword: "システム開発 設計書 作成"
+seo_title: "要件定義をAIとの対話で｜設計書を作る Kurage Architect"
+head_keyword: "要件定義 AI"
 pickup: [システム開発の費用]
+og_stat: "要件定義をAIと"
 ---
 
 「こういうシステムが欲しい」——経営者なら誰でも、一度は思ったことがあるはずです。ところが、そこから先に進めない。私自身も含め、多くの経営者が同じ場所でつまずいています。

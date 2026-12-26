@@ -1,16 +1,17 @@
 ---
-title: "電子書籍の販売システム Kurage Mind-Store を開発しました｜書いている途中から、ファンが応援して読める"
+title: "電子書籍の出版と販売のシステム｜書いている途中から、ファンが応援して読める Kurage Mind-Store を開発しました"
 title_aixsns: "電子書籍の販売システム「Kurage Mind-Store」を開発しました。書いている途中の本を下書きの版から公開し、ファンに応援（購入）してもらいながら完全版まで書き進めます。応援した人は完全版までずっと読め、EPUB で電子書籍のアプリでも、MCP で ChatGPT や Claude と一緒にも読めます。"
 title_hatena: "電子書籍の販売システム Kurage Mind-Store を開発しました"
 title_blogger: "電子書籍 販売システム ファン 応援 EPUB MCP Kurage Mind-Store"
-seo_title: "電子書籍の販売システム｜ファンが制作を応援 Kurage Mind-Store"
-head_keyword: "電子書籍 販売システム"
+seo_title: "電子書籍の出版と販売のシステム｜Kurage Mind-Store"
+head_keyword: "電子書籍 出版"
 description: "書いている途中の電子書籍を「下書きの版」から公開し、ファンに応援（購入）してもらいながら、同じ場所で完全版まで書き進める販売システム Kurage Mind-Store を開発しました。応援した人は完全版が出たあともずっと読め、EPUB で Kindle や iPhone の「ブック」でも、MCP で ChatGPT や Claude と一緒にも読めます。デモで、見本の決済から購入後の画面まで試せます。"
 tags: [電子書籍, 販売システム, ファン, 応援, EPUB, MCP, Kurage Mind-Store]
 date: 2026-12-14
 layout: default
 permalink: /blog/2026-12-14-kurage-mind-store.html
 pickup: [AIシステム基盤・AI導入]
+og_stat: "電子書籍の販売"
 ---
 
 名古屋でシステム開発をしている小嶋です。

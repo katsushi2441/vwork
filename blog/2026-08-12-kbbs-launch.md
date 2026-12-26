@@ -1,11 +1,12 @@
 ---
-title: "「宣伝OK・リンクOK」の掲示板 Kurage BBS を作った理由 — 被リンク文化を取り戻したい"
+title: "被リンクを取り戻す掲示板を作った｜「宣伝OK・リンクOK」の Kurage BBS を作った理由"
 description: "被リンクはいまもSEOの土台なのに、URLを気軽に書き込める掲示板は激減しました。この矛盾を解消するため、宣伝を歓迎する1ファイルPHP掲示板『Kurage BBS（kbbs）』を開設・販売開始。X認証と同一ドメインメール確認でスパムを構造的に防ぎ、投稿されたURLにはSEO・GEO・AEOの改善提案もお返しします。買い切り110,000円でKurage App Storeにて販売中。"
 date: 2026-08-12
 layout: default
 permalink: /blog/2026-08-12-kbbs-launch.html
-seo_title: "Kurage BBS｜宣伝OK・リンクOKの掲示板"
-head_keyword: "被リンク獲得"
+seo_title: "被リンクを取り戻す掲示板｜宣伝OK・リンクOKの Kurage BBS"
+head_keyword: "被リンク"
+og_stat: "被リンク"
 ---
 
 **[宣伝OK・リンクOKの掲示板「Kurage BBS」](https://kurage.exbridge.jp/kbbs.php)** を開設しました。会社・お店・サービスのPRを、ホームページへのリンク付きで自由に投稿できる掲示板です（掲載無料）。

@@ -1,11 +1,12 @@
 ---
-title: "海外の動画を日本語に自動翻訳・吹き替えする：Kurage Voice-Proが変えるコンテンツ活用"
+title: "動画の翻訳と吹き替えをAIで｜海外の動画を日本語にする Kurage Voice-Pro のコンテンツ活用"
 description: "URLを入力するだけで、海外動画を日本語字幕・吹き替え動画に変換して公開できるKurage Voice-Proの価値と活用シーンを経営者目線で解説。"
 date: 2026-06-11
 layout: default
 permalink: /blog/2026-06-11-kurage-voice-pro-for-business.html
-seo_title: "Kurage Voice-Proで海外動画を自動翻訳・吹き替え"
-head_keyword: "動画 自動翻訳 ツール"
+seo_title: "動画の翻訳と吹き替えをAIで｜Kurage Voice-Pro"
+head_keyword: "動画 翻訳"
+og_stat: "動画の翻訳・吹き替え"
 ---
 
 海外の動画を日本語で見たい。字幕をつけてSNSで発信したい。そう思っても、翻訳・吹き替えには専門家への依頼とそれなりのコストがかかるのが当たり前でした。

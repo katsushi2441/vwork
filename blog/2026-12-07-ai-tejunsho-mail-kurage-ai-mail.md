@@ -1,12 +1,12 @@
 ---
-title: "AIへの指示を手順書にする｜メールのURLと「出荷連絡して」だけで、やること・確かめること・止まるところが決まる Kurage AI Mail"
+title: "マニュアルをAIへの指示にする手順書｜メールのURLと「出荷連絡して」だけで、やること・確かめること・止まるところが決まる Kurage AI Mail"
 title_aixsns: "Kurage AI Mail に「手順書」を足しました。問合せ・注文・出荷のメールごとに、AI がやること・確かめること・止まるところを書いておけます。メールの URL や「出荷連絡して」のような短い指示だけで、AI は当たる手順書を選んで示し、1行ずつ、やったことと確かめたことを記録します。どこまで済んだかは、看板のカードに出ます"
 title_hatena: "AI に毎回同じ説明をするのをやめるために、メーラーの中に手順書を作った話"
 title_blogger: "AI 手順書 業務マニュアル AI AIエージェント メール メール対応 AI MCPサーバー Claude Skills Roundcube プラグイン Kurage AI Mail"
 tags: [AI 手順書, 業務マニュアル AI, AIエージェント メール, メール対応 AI, MCPサーバー, Claude Skills, Kurage AI Mail]
 description: "Kurage AI Mail の新しい機能「手順書」の紹介です。問合せ・注文・出荷のメールごとに、AI がやること・確かめること・止まるところを書いておくと、メールの URL や短い指示だけで AI が手順書を引いて進め、1行ずつ記録を付けます。どこまで済んだかは看板のカードに出ます。"
-seo_title: "AIへの指示を手順書にする｜Kurage AI Mail の手順書"
-head_keyword: "AI 手順書"
+seo_title: "マニュアルをAIの手順書に｜Kurage AI Mail"
+head_keyword: "マニュアル AI"
 og_stat: "AIの手順書"
 og_stat_label: "やること・確かめること・止まるところ"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"

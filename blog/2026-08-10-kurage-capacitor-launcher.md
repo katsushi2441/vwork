@@ -1,11 +1,12 @@
 ---
-title: "『Kurage Capacitor Launcher』を作った — ThunderbirdとGoogleカレンダーの連携でつまずき、将来のAndroidアプリの土台にCapacitorを選んだ"
+title: "Thunderbird と Google カレンダーの連携でつまずいて｜『Kurage Capacitor Launcher』を作り、将来の Android アプリの土台に Capacitor を選んだ"
 description: "PCのThunderbirdのカレンダーを、外出先のスマホから読み書きしたい。素直な道はThunderbirdとGoogleカレンダーの連携でしたが、これがすんなりいかず、結局1ファイルのCalDAVサーバー kcaldav を自作しました。あわせて『今後Androidアプリのニーズが出たらCapacitorで開発する』ための土台・技術検証として、Kurage Capacitor Launcher を作りました。Capacitorを土台に選んだ理由と、DAVx5でGoogleカレンダーとも同期できた話を紹介します。"
 date: 2026-08-10
 layout: default
 permalink: /blog/2026-08-10-kurage-capacitor-launcher.html
-seo_title: "Kurage Capacitor Launcherの開発背景"
-head_keyword: "Thunderbird Googleカレンダー同期"
+seo_title: "Thunderbird と Google カレンダーの連携｜Kurage Capacitor Launcher"
+head_keyword: "Thunderbird Googleカレンダー"
+og_stat: "Thunderbird とカレンダー"
 ---
 
 PCの[Thunderbird](https://www.thunderbird.net/)でカレンダーを管理しています。やりたかったのは「外出先のスマホから、その予定を見て・書きたい」こと。いちばん素直な道は「ThunderbirdとGoogleカレンダーを連携させて、スマホではGoogleカレンダーで見る」でした。ところが——**これがすんなりいかない**。

@@ -10,7 +10,7 @@ permalink: /blog/2026-10-30-tobila-plaud-mojiokoshi-ai-bunseki-kcallai.html
 tags: [トビラフォン, PLAUD, 文字起こし, 電話応対, 失注分析, Kurage, kcallai]
 description: "トビラフォン Cloud の不在着信と留守番電話を毎朝取り込み、折り返し漏れを LINE に届ける「Kurage 通話AI分析」。人が出た電話は録音データの文字を取り込むと、成約・失注・失注の理由を規則で判定。PLAUD の現場の会話にも対応。Zapier 不要、AI なしでも動く。"
 seo_title: "トビラフォン Cloud・PLAUD の文字起こしをAI分析｜失注の理由と折り返し漏れ"
-head_keyword: "トビラフォン PLAUD 文字起こし"
+head_keyword: "トビラフォン"
 og_stat: "トビラフォン×PLAUD"
 og_stat_label: "電話と現場の文字起こしをAI分析"
 ---

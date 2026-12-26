@@ -1,5 +1,5 @@
 ---
-title: "MCP対応のメモを作りました｜メモのURLを貼るだけでAIが読み、AIの下書きをメモに残す「Kurage Memo」"
+title: "共有メモをAIが読み書きする｜メモのURLを貼るだけでAIが読み、AIの下書きをメモに残す MCP 対応の「Kurage Memo」"
 title_aixsns: "自社のサーバーに置けるメモ「Kurage Memo」を MCP に対応させました。メモを開くとそのメモ専用の URL になり、その URL を Claude Code などの AI に貼るだけで AI が中身を読みます。AI が作った返信案は「メモに登録して」で新しいメモとして保存され、画面で開いてそのまま直せます"
 title_hatena: "MCP対応のメモを作った（Kurage Memo）"
 title_blogger: "MCP対応のメモ Kurage Memo"
@@ -8,9 +8,9 @@ layout: default
 permalink: /blog/2026-11-25-mcp-memo-ai-agent-kurage-memo.html
 tags: [MCP, Model Context Protocol, メモアプリ, AIエージェント, Claude Code, Codex, セルフホスト, Simplenote, バイブコーディング]
 description: "自社のサーバーに置けるメモ「Kurage Memo」を MCP（Model Context Protocol）に対応させました。メモの URL を AI に貼るだけで中身を読み、AI が作った下書きは「メモに登録して」でメモに残ります。作った理由と、仕組み、安全のための決まりを書きます。"
-seo_title: "MCP対応のメモ｜URLを貼るだけでAIが読む・書く（Kurage Memo）"
-head_keyword: "MCP 対応 メモ"
-og_stat: "MCP対応のメモ"
+seo_title: "共有メモをAIが読み書きする｜MCP対応の Kurage Memo"
+head_keyword: "共有メモ"
+og_stat: "AIが読む共有メモ"
 og_stat_label: "URLを貼るだけでAIが読む・書く"
 og_stat_note: "Kurage Memo（株式会社エクスブリッジ・2026年11月25日）"
 ---

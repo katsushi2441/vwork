@@ -1,12 +1,13 @@
 ---
-title: "海外の有益動画を、自社の発信資産に変える。Kurage Montageで生成したAIショート動画"
+title: "AI動画生成で海外の有益動画を自社の発信資産に｜Kurage Montage で作ったAIショート動画"
 description: "株式会社エクスブリッジは、XやYouTube上の長尺動画から要点を抽出し、日本語のショート動画として生成するKurage Montageを開発しました。実際に生成した動画を紹介しながら、企業の情報発信を継続的に強化する仕組みとしての価値を解説します。"
 date: 2026-06-24
 layout: default
 permalink: /blog/2026-06-24-kurage-montage-business-video.html
 status: published
-seo_title: "AIショート動画生成｜海外動画を自社資産に変える方法"
+seo_title: "AI動画生成で海外動画を自社の発信資産に"
 head_keyword: "AI動画生成"
+og_stat: "AI動画生成"
 ---
 
 企業の情報発信で難しいのは、「何を発信するか」を毎回ゼロから考えることです。

@@ -1,13 +1,13 @@
 ---
-title: "広告効果の分析をAIに頼めるようにした｜通販サイトの広告・Googleショッピング・アクセスを Kurage BI Base につないだ"
+title: "広告効果測定をAIに頼めるようにした｜通販サイトの広告・Googleショッピング・アクセスを Kurage BI Base につないだ"
 title_aixsns: "11/28 に出した Kurage BI Base に、当社の通販サイトの Google 広告・Merchant Center・アクセスの記録・Search Console をつなぎました。「広告にいくら使って何件売れたか」「来た人がどこで帰っているか」「どの商品が審査で落ちているか」を、AI に聞けば数え方つきで返ってきます。実際にこれで、相場より高い商品と、ショッピングに出ていない商品が見つかりました"
 title_hatena: "通販サイトの広告とアクセスを1つのBIに集めたら、直すべき商品がすぐ見つかった"
 title_blogger: "広告効果 分析 通販サイト ECサイト アクセス解析 Google広告 Merchant Center Search Console BI AI"
 tags: [広告効果, ECサイト分析, Google広告, Googleショッピング, BIツール, MCP, AI, Kurage App Store]
 description: "AIが集計する BI「Kurage BI Base」に、通販サイトの運用を見るためのつなぎ先を2つ足しました。Google 広告と Merchant Center（Googleショッピング）の数字、サイトに来た人と経路・Search Console の数字を1日4回取り込み、広告の費用と注文、来た人がどこで帰ったか、審査に落ちている商品を AI に聞けるようにしました。足した数字の定義と、実際に見つかったことを紹介します。"
-seo_title: "広告効果の分析をAIで｜通販サイトの広告とアクセスを1つのBIに"
-head_keyword: "広告効果の分析"
-og_stat: "広告効果の分析"
+seo_title: "広告効果測定をAIで｜通販サイトの広告とアクセスを1つのBIに"
+head_keyword: "広告効果測定"
+og_stat: "広告効果測定をAIで"
 og_stat_label: "通販サイトの広告とアクセスをAIに聞ける"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-11-30

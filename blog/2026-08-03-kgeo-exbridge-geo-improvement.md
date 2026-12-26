@@ -1,11 +1,12 @@
 ---
-title: "Kurage GEOで自社サイトを38点から90点へ改善 — exbridge.jpのGEO・日本語AEO診断記録"
+title: "GEO対策で自社サイトを38点から90点へ｜Kurage GEO による exbridge.jp の GEO・日本語AEO診断の記録"
 description: "Kurage GEOでexbridge.jpを実際に診断し、llms.txt、JSON-LD、FAQ、AI discoveryなどを改善した実践記録です。初回38点から再診断90点になった根拠と、残る改善点を公開します。"
 date: 2026-08-03
 layout: default
 permalink: /blog/2026-08-03-kgeo-exbridge-geo-improvement.html
-seo_title: "GEO・AEO対策｜Kurage GEOでのサイト改善記録"
+seo_title: "GEO対策で自社サイトを38点から90点へ"
 head_keyword: "GEO対策"
+og_stat: "GEO対策"
 ---
 
 生成AIに自社を正しく説明してもらうには、何を直せばよいのでしょうか。

@@ -1,11 +1,12 @@
 ---
-title: "スマホからサーバーのAIに指示する：Kurage Agent Deck（kdeck）でできること"
+title: "スマホからサーバーを遠隔操作する｜サーバーのAIに指示する Kurage Agent Deck（kdeck）でできること"
 description: "出先のスマホからLinuxサーバーのCodex・Claudeに指示して、コーディング・調査・ブログ投稿・動画作成・YouTube投稿まで実行できるシステムの概要と経営的価値。"
 date: 2026-06-10
 layout: default
 permalink: /blog/2026-06-10-kdeck-smartphone-server-control.html
-seo_title: "Kurage Agent DeckでスマホからAIを操作する方法"
-head_keyword: "Kurage Agent Deck"
+seo_title: "スマホからサーバーを遠隔操作｜Kurage Agent Deck"
+head_keyword: "スマホ リモート操作"
+og_stat: "スマホで遠隔操作"
 ---
 
 出先でも、スマホから自社のLinuxサーバーにあるAIエージェント（CodexやClaude）に指示を出して、コーディング・リサーチ・ブログ投稿・動画生成・YouTube投稿まで実行させることができる。

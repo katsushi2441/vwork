@@ -4,7 +4,7 @@ title_aixsns: "AI の文字起こしは、本当らしく間違えます。速�
 title_hatena: "AI議事録の間違いを録音に戻って直すシステム設計（Whisper・文字起こし・理事会の議事録・承認の関門）"
 title_blogger: "AI議事録 文字起こし 間違い 直し方 理事会 議事録 総会 議事録 Whisper whisper.cpp VAD ハルシネーション 録音 同意 消去 速記 反訳 新規事業 PHP SQLite Kurage AI MOM"
 seo_title: "AI議事録の間違いを録音に戻って直すシステム設計｜文字起こし・要点の下書き・承認の関門"
-head_keyword: "AI議事録 文字起こし 間違い"
+head_keyword: "AI議事録"
 description: "AI の文字起こしと要点の下書きは、どこで間違えるのか。Kurage AI MOM を実際に動かして集めた例をもとに、直す前の文を残す作り、文字起こしを先に直す順番、AI に承認を渡さない関門、長い録音の分け方、録音の消し方までを、速記・文字起こしの会社が団体の議事録を手伝う場面で書いています。"
 tags: [AI議事録, 文字起こし, 理事会 議事録, 総会 議事録, Whisper, 録音 同意, 反訳, 速記, 速記・文字起こし会社が始めるAI議事録サービス, 新規事業, PHP, SQLite, Kurage]
 date: 2026-12-26

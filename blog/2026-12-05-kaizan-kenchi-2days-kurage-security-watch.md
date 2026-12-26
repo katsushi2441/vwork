@@ -1,13 +1,13 @@
 ---
-title: "ホームページの改ざん検知を2日で｜レンタルサーバーを毎時見張り、置かれたPHP・書き換えをメールで知らせる、Kurage Security Watch"
+title: "改ざん検知をホームページに2日で｜レンタルサーバーを毎時見張り、置かれたPHP・書き換えをメールで知らせる、Kurage Security Watch"
 title_aixsns: "ホームページの書き換えに、お客様に言われて気づいていませんか。レンタルサーバーの全ファイルを毎時見比べて、置かれた覚えのないPHPや書き換えられた.htaccessを見つけ、自社の更新とは見分けてメールで知らせる仕組みを、エンジニアと一緒に2日でつくります。シリーズ第30弾の紹介です"
 title_hatena: "ホームページの改ざんにお客様からの連絡で気づいた会社に、改ざん検知を2日でつくる"
 title_blogger: "改ざん検知 ホームページ 改ざん 監視 レンタルサーバー マルウェア PHP htaccess WordPress YARA MCP Kurage Security Watch 2日 愛知 名古屋"
 tags: [改ざん検知, セキュリティ, レンタルサーバー, MCP, Kurage Security Watch, 2日でつくるAI業務システム]
 description: "レンタルサーバー（管理者の権限が無い共有サーバー）に置いたホームページの全ファイルの大きさ・更新日時・ctime・権限を毎時見比べ、増えた・変わった PHP や .htaccess、日時を戻した書き換えを見つけ、中身をマルウェアの規則（php-malware-finder）にかけ、自社の更新とは見分けて、知らせるべきものだけをメールで届ける仕組みを、1日4時間×2日で、御社と一緒にバイブコーディングで進めます。Kurage Security Watch のソースコード一式付き。愛知県内の会社さま向け。"
-seo_title: "改ざん検知を2日で｜Kurage Security Watch"
-head_keyword: "ホームページの改ざん検知"
-og_stat: "ホームページの改ざん検知"
+seo_title: "改ざん検知をホームページに2日で｜Kurage Security Watch"
+head_keyword: "改ざん検知"
+og_stat: "改ざん検知"
 og_stat_label: "自社の更新とは見分ける"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 date: 2026-12-05

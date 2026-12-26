@@ -1,12 +1,13 @@
 ---
-title: "Kurage AI VTuberにYouTubeライブ自動配信機能を追加しました"
+title: "AI VTuber で YouTube ライブを自動配信｜Kurage AI VTuber に自動配信の機能を足しました"
 description: "株式会社エクスブリッジは、Kurage AI VTuberに、Kurage動画の投稿チェックからYouTube Live配信、AIxSNSとXでの告知までを自動化するパイプラインを追加しました。AI、動画、ライブ配信、SNS運用をつなげて実運用できる技術的優位性を紹介します。"
 date: 2026-06-22
 layout: default
 permalink: /blog/2026-06-22-kurage-ai-vtuber-youtube-live-automation.html
 status: published
-seo_title: "Kurage AI VTuber YouTubeライブ自動配信"
-head_keyword: "VTuber ライブ配信 自動化"
+seo_title: "AI VTuber で YouTube ライブを自動配信"
+head_keyword: "AI VTuber"
+og_stat: "AI VTuber"
 ---
 
 株式会社エクスブリッジでは、AIを「話題の技術」として紹介するだけでなく、実際に会社の情報発信を動かす仕組みとして開発しています。

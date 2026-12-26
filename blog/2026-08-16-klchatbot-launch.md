@@ -1,11 +1,12 @@
 ---
-title: "AIチャットボットは高すぎる——だから110,000円買い切りの『Kurage Light ChatBot』を作りました（導入は3つの入口から）"
+title: "チャットボットの導入費用｜AIチャットボットは高すぎるので、買い切りの『Kurage Light ChatBot』を作りました（導入は3つの入口から）"
 description: "AIチャットボットの相場はSaaSで月額2〜5万円が永続、受託開発なら50〜200万円。高すぎて中小企業が手を出せない市場に、買い切り110,000円・月額なし・1ファイルPHPのナレッジチャットAI『Kurage Light ChatBot』を投入しました。sources/フォルダにMarkdownを置くだけでFAQ・AI接客・社内ChatGPTになり、LLM実費は1回答数円。完成品を買う/開発手順書で自作する/自社仕様に作ってもらう——すべてのニーズに対応する3つの入口つきで提供開始した経緯と設計判断を書きます。"
 date: 2026-08-16
 layout: default
 permalink: /blog/2026-08-16-klchatbot-launch.html
-seo_title: "AIチャットボットを安く導入するならKurage Light"
-head_keyword: "AIチャットボット 導入費用"
+seo_title: "チャットボットの導入費用｜買い切りの Kurage Light ChatBot"
+head_keyword: "チャットボット 導入費用"
+og_stat: "チャットボットの導入費用"
 ---
 
 AIチャットボットを入れたい。調べた会社が最初にぶつかるのは、機能ではなく**値段**です。

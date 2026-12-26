@@ -1,13 +1,13 @@
 ---
-title: "AI-OCRをオンプレミスで。インターネットにつながない環境で手書きFAX・スキャンPDFを読む「Kurage OCR Work」"
+title: "手書きOCRをオンプレミスで｜インターネットにつながない環境で手書きFAX・スキャンPDFを読む AI-OCR「Kurage OCR Work」"
 title_aixsns: "個人情報を扱う書類を、インターネットに一度も出さずに読み取るAI-OCR「Kurage OCR Work」を紹介します。OCRのエンジンも生成AIも社内のサーバーで動き、注文書・手書きFAX・スキャンしたPDFを読んで、項目を取り出し、受注登録やCSV出力まで行います。読み方は書類ごとに切り替えて読み比べられます"
 title_hatena: "AI-OCRをオンプレミスで。手書きFAX・スキャンPDFを社内だけで読む"
 title_blogger: "オンプレミスのAI-OCR Kurage OCR Work"
 tags: [AI-OCR, オンプレミス, OCR, 手書きOCR, FAX, スキャンPDF, PaddleOCR, Tesseract, Docling, ローカルLLM, 個人情報, 業務システム]
 description: "インターネットにつながない環境で使えるAI-OCR「Kurage OCR Work」を紹介します。OCRのエンジンと生成AIを社内のサーバーで動かし、手書きFAXやスキャンしたPDFから項目を取り出してCSVや受注登録にします。読み方の切り替えと、実測の一致率も載せます。"
-seo_title: "AI-OCRをオンプレミスで｜手書きFAX・スキャンPDFを社内で"
-head_keyword: "AI-OCR オンプレミス"
-og_stat: "AI-OCR オンプレミス"
+seo_title: "手書きOCRをオンプレミスで｜AI-OCR Kurage OCR Work"
+head_keyword: "手書き OCR"
+og_stat: "手書きOCRを社内で"
 og_stat_label: "手書きFAX・スキャンPDFを社内のサーバーだけで読む"
 og_stat_note: "Kurage OCR Work（株式会社エクスブリッジ）"
 date: 2026-11-25

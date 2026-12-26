@@ -1,13 +1,13 @@
 ---
-title: "本をAIが読むと何が変わる？ Kurage MindのMCPと、想いを行動につなげる設計"
-seo_title: "AIが読める本の作り方とMCP｜X-Direct Kurage Mindのビジョン"
-head_keyword: "AIが読める電子書籍"
+title: "AIで読書が変わる？ 本をAIが読む Kurage Mind の MCP と、想いを行動につなげる設計"
+seo_title: "AIで読書が変わる｜本をAIが読む Kurage Mind の MCP"
+head_keyword: "AI 読書"
 description: "経営者のMindを本にし、読者の応援で育てる。AIがMCPを通じて本を読み、理解やシステム導入を支えるX-Direct Kurage Mindの仕組みと、目指す未来を紹介します。"
 tags: [AI, MCP, 電子書籍, Kurage Mind, 企業経営]
 date: 2026-12-20
 layout: default
 permalink: /blog/2026-12-20-kurage-mind-mcp-book-vision.html
-og_stat: "本を、AIが読む"
+og_stat: "本をAIが読む"
 og_stat_label: "経営者のMindを、ファンと未来へ"
 og_stat_note: "X-Direct Kurage Mindのビジョン"
 ---

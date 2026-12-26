@@ -1,11 +1,12 @@
 ---
-title: "業務システムの「土台」を売る店を作りました — Kurage App Store"
+title: "業務システム開発の「土台」を売る店を作りました｜Kurage App Store"
 description: "改変自由な業務システムのダウンロード販売を始めました。完成品でもゼロからでもなく、非エンジニアが自分で育てられる土台を売ります。MITライセンスで再販・改変も自由。デモを触ってから買える形にしました。"
 date: 2026-08-05
 layout: default
 permalink: /blog/2026-08-05-kappstore-open.html
-seo_title: "業務システムを自社で改変・運用するための土台販売"
+seo_title: "業務システム開発の土台を売る店｜Kurage App Store"
 head_keyword: "業務システム 開発"
+og_stat: "業務システム開発の土台"
 ---
 
 **[Kurage App Store](https://kappstore.exbridge.jp/)** を公開しました。業務システムのダウンロード販売です。

@@ -1,11 +1,12 @@
 ---
-title: "AIシステムを、あなたの商材に。Kurage 販売代理店・再販パートナーを募集します"
+title: "販売代理店の募集｜AIシステムを、あなたの商材に。Kurage の再販パートナー"
 description: "Kurage の販売代理店・再販パートナー制度を始めました。成約で受注金額の30%を販売手数料としてお支払いします。登録無料・ノルマなし・仕入れ不要。取次だけの参加も、ご自身で販売する形も選べます。ソースコードはMITライセンスなので、改変して自社ブランドで売ることもできます。"
 date: 2026-08-05
 layout: default
 permalink: /blog/2026-08-05-kurage-reseller-program.html
-seo_title: "AIシステム販売代理店・再販パートナー募集"
-head_keyword: "AIシステム 販売代理店"
+seo_title: "販売代理店の募集｜AIシステムの再販パートナー"
+head_keyword: "販売代理店 募集"
+og_stat: "販売代理店の募集"
 ---
 
 システム開発の商材を探している方に向けて、**[Kurage 販売代理店・再販パートナー制度](https://kurage.exbridge.jp/reseller.html)** を始めました。

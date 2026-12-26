@@ -1,11 +1,12 @@
 ---
-title: "「無料で宣伝できる掲示板」が見つからない問題を、Kurage BBSで解決する"
+title: "宣伝できる掲示板を探している方へ｜宣伝OK・リンクOKの Kurage BBS"
 description: "「無料で宣伝できる掲示板」を検索しても、出てくるのは社内掲示板ツールばかり。外部に自社を無料でPRできて、しかも荒れていない掲示板は驚くほど少ないのが現実です。Kurage BBS（kbbs）は宣伝OK・リンクOK・掲載無料。X認証と同一ドメインメール確認でスパムを構造的に防ぎ、さらに投稿1件ごとに固有URL・構造化データ付きでSEO・AEO・GEOに強いLPになります。求人の掲載もOK。名古屋のAIシステム開発会社エクスブリッジが運営。"
 date: 2026-08-13
 layout: default
 permalink: /blog/2026-08-13-muryou-senden-keijiban.html
-seo_title: "無料で宣伝できる掲示板を探すならKurage BBS"
-head_keyword: "無料 宣伝 掲示板"
+seo_title: "宣伝できる掲示板｜宣伝OK・リンクOKの Kurage BBS"
+head_keyword: "宣伝 掲示板"
+og_stat: "宣伝できる掲示板"
 ---
 
 **「[無料で宣伝できる掲示板](https://kurage.exbridge.jp/muryou-senden-keijiban.php)」を探したことのある方なら、心当たりがあると思います**——検索して出てくるのは"社内掲示板ツール"ばかりで、外部に自社を無料でPRできる掲示板が見つからない。宣伝OKの場所を探しても、荒れ気味の匿名コミュニティくらいしかない。
