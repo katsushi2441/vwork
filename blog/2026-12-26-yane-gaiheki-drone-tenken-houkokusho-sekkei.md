@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、その作りを書きます。事業の話は、本と X-Direct のブログに回します。
 
+屋根の点検についての相談がどれくらい増えているかと、記録の残し方は、Kurage が1分あまりで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「屋根の点検商法の相談が、4年で3倍」。朝の住宅地で屋根のそばを飛ぶ小さなドローンを背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/ef7fa08d932542fe.jpg)](https://kurage.exbridge.jp/kuragev.php?id=ef7fa08d932542fe#ref=vibeblog-yane-gaiheki)
+
 ## 台帳の単位は、建物でも写真でもなく「面」
 
 はじめに決めたのは、何に記録をぶら下げるかでした。
