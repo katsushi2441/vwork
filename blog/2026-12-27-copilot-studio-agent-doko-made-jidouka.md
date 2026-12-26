@@ -24,6 +24,12 @@ Microsoft 365 Copilot を入れた会社で、次に話に出るのが「エー�
 
 料金や機能の話は、2026年12月22日に Microsoft の公式ページで確かめた時点のものです。この分野は数か月ごとに名前も料金も変わっているので、最新は Microsoft の公式ページで確かめてください。
 
+この記事の内容を、Kurage が1分ほどで話すショート動画にしました。
+
+[![Copilot Studio で業務はどこまで自動化できるか｜エージェントはデータに届かないと動けない](https://kurage.exbridge.jp/thumbs/396af74fc1fd8ef2.jpg)](https://kurage.exbridge.jp/kuragev.php?id=396af74fc1fd8ef2#ref=vibeblog-copilot-studio)
+
+- [Kurage の解説ショート「Copilot Studio で業務はどこまで自動化できるか」（1分）](https://kurage.exbridge.jp/kuragev.php?id=396af74fc1fd8ef2#ref=vibeblog-copilot-studio)
+
 ## Copilot の「エージェント」は4種類ある
 
 Microsoft は2024年9月に、エージェントを「人と一緒に、または人の代わりに、業務プロセスを自動化し実行する AI アシスタント」と説明しています。そのあと製品がいくつも出たので、2026年12月の時点では、次の4つに分けて考えると分かりやすいと思います。
