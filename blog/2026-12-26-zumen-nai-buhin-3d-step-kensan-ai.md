@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 当社はシステムの会社で、部品は削っていません。確かめたのは、AI の作った形と STEP のファイルまでです。
 
+画面では正しいのに CAD では壊れていた、という話は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「図面のない部品をAIで」。作業台の欠けた金具から、青い光の立体が浮かび上がる場面を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/2a19f8092aebd44a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=2a19f8092aebd44a#ref=vibeblog-shisaku-buhin-3d)
+
 ## 測るのは人、AI は1工程だけ
 
 写真を AI に見せれば部品が出来上がる、という話ではありません。写真から寸法は決まらないからです。
