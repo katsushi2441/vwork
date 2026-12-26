@@ -24,6 +24,12 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 当社は Copilot を売る会社でも研修の会社でもなく、業務を AI で自動化するシステムを作っている会社です。良い声と悪い声の両方を引くようにしました。
 
+この記事の内容を、Kurage が1分ほどで話すショート動画にしました。
+
+[![Copilot はどこで効くか｜Excel・Teams・Outlook・PowerPoint の活用事例](https://kurage.exbridge.jp/thumbs/d344bd34b8602dde.jpg)](https://kurage.exbridge.jp/kuragev.php?id=d344bd34b8602dde#ref=vibeblog-copilot-katsuyou)
+
+- [Kurage の解説ショート「Copilot はどこで効くか」（1分）](https://kurage.exbridge.jp/kuragev.php?id=d344bd34b8602dde#ref=vibeblog-copilot-katsuyou)
+
 ## まず全体の傾向：いちばん使われているのは Teams
 
 英国政府は2024年の秋から冬にかけて、12の政府機関の約2万人に3か月 Copilot を使ってもらい、その結果を公表しています。節約できた時間は利用者の自己申告で1日平均26分でした。いちばん使われたのは Teams で、Excel と PowerPoint の利用率は最高でもそれぞれ23%と24%にとどまったと書かれています。複雑な仕事やデータの多い仕事では限界があった、とも書いています。
