@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:45:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:55:57 +0000</lastBuildDate>
     <item>
       <title>pace-quittingで読む：Erik Voorheesの10億ドル規模のプライベートAI企業「Venice」と、加速するAI開発… 12-26</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news-3.html</link>
@@ -27,6 +27,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news.html</guid>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
       <description>Coinbaseで預け入れ処理のバグにより8,000万ドル以上の資金流出が発生したニュースや、AIエージェントOpusの自律性に関する課題、SECによる暗号資産と伝統的金融の統合加速など最新動向を解説します。</description>
+    </item>
+    <item>
+      <title>Anthropicの動向とビットコイン先駆者による10億ドルのプライベートAI企業「Venice」の衝撃 12-26</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news-4.html</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
+      <description>ビットコイン先駆者のErik Voorhees氏が設立した10億ドル規模のプライベートAI企業「Venice」の内幕や、Anthropicの動向、Freenet 1.0のリリースなど最新の技術ニュースを要約します。</description>
     </item>
     <item>
       <title>anacronのバックドア発見とdbshare.townによるSQLiteデータベース共有の新手法 12-25</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-onlyoffice-kumikomi-jwt-callback-key.html</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
       <description>Word・Excel・PowerPoint をブラウザで編集できる ONLYOFFICE Docs（10.0.0.1）の編集画面を、社内の Web システムや文書管理に組み込むときのやりとりを確かめた記録です。JWT で署名する設定のいちばん小さい形、保存の知らせ（callbackUrl）で届いた status と返し方、同じ key で別のファイルを開くと中身が前の版になる罠、nginx の X-Forwarded-Host を $host にすると文書が読み込まれない罠をまとめました。電子書籍『ONLYOFFICE 入門』の第5章と第7章から抜き出した内容です。</description>
-    </item>
-    <item>
-      <title>OpenAIとAnthropicの安全基準への懸念とGoogleの新モデル「Titanium」の衝撃 12-17</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-3.html</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIとAnthropicが市場競争のために安全基準を妥協したとの疑惑や、Googleの新モデル「Titanium」によるサイバー防衛への活用など、最新のAI動向を解説します。またカナダのBill C-22等のニュースも網羅しています。</description>
     </item>
   </channel>
 </rss>

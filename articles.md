@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年8月の記事（63本）
 
+- [Anthropicの動向とビットコイン先駆者による10億ドルのプライベートAI企業「Venice」の衝撃 12-26](2026-12-26-ai-news-4.html)
 - [pace-quittingで読む：Erik Voorheesの10億ドル規模のプライベートAI企業「Venice」と、加速するAI開発… 12-26](2026-12-26-ai-news-3.html)
 - [Coinbaseの脆弱性被害とErik Voorhees氏による10億ドルのAI企業「Venice」への投資 12-26](2026-12-26-ai-news-2.html)
 - [Coinbaseの脆弱性とSECによる暗号資産の金融統合加速 12-26](2026-12-26-ai-news.html)
