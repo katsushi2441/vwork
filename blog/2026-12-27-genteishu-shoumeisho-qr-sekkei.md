@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 Kurage 製品パスポートに「限定品」の証明書を足したので、どう組んだかを書きます。Claude Code と一緒に作りました。酒販店の事業としての話は、シリーズ「AI時代に挑戦すべき新規事業」の60冊目の本に回しています。
 
+Kurage が1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「限定酒の1本を、造った人に返す」。町の酒屋で日本酒の瓶をそっと拭く店主の手元を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/c414925aee485e44.jpg)](https://kurage.exbridge.jp/kuragev.php?id=c414925aee485e44#ref=vibeblog-shuhan-genteishu-shoumei-shinjigyou)
+
 ## QR を、外と中の2つに分ける
 
 1本につき、QR を2つ出します。
