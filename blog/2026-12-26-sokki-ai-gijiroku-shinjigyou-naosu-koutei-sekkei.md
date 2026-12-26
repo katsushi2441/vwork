@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 画面の紹介や、作る側から見た2日間の進め方は、[前の記事](https://exbridge.jp/vibeblog/2026-12-03-ai-gijiroku-2days-kurage-ai-mom.html#ref=vibeblog-sokki-ai-gijiroku)にあります。
 
+AI議事録が間違いをきれいな文に整えてしまう話は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage の驚きのショート動画「きれいな文ほど危ない」。ヘッドホンで録音を聞き直し、鉛筆で印を付ける文字起こしの専門の女性を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/060ec90d7f774c94.jpg)](https://kurage.exbridge.jp/kuragev.php?id=060ec90d7f774c94#ref=vibeblog-sokki-ai-gijiroku)
+
 ## 間違いは、2回起きる
 
 AI議事録の中では、性格の違う2つの AI が順番に働きます。
