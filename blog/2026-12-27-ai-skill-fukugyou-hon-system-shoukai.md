@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この2つの道を並べたページを作りました。[AIスキルで副業](https://www.exdirect.net/business/fukugyou.html#ref=vibeblog-fukugyou)です。この記事では、その中身と、なぜ AI を使える人に向いているのかを書きます。収入を約束するものではありません。
 
+1分のショート動画にもまとめました。
+
+[![Kurage のショート動画「AIスキルで副業｜使って良かった本と業務システムを紹介して、売れたら手数料」。朝の机で本を読みノートPCに向かう人の背景に大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/a8ef6c6b4532f687.jpg)](https://kurage.exbridge.jp/kuragev.php?id=a8ef6c6b4532f687#ref=vibeblog-fukugyou)
+
 ## 道は2つあります
 
 ### 1. 本を紹介する（Mind の紹介パートナー）
