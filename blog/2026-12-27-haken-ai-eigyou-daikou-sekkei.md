@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、コードと資料で確かめた作りを書きます。事業の話は、本と X-Direct のブログに回します。
 
+Kurage が1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「新規開拓を手伝って」。朝の人材派遣の事務所で、ヘッドセットの男性が名簿を手に電話をかけようとする姿を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/a37ca327ca242913.jpg)](https://kurage.exbridge.jp/kuragev.php?id=a37ca327ca242913#ref=vibeblog-haken-eigyou)
+
 ## 流れは「AI が下書き、人が電話して送る、決めるのは取引先」
 
 先に、全体の形を決めておきます。
