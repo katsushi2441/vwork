@@ -26,6 +26,12 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 2つ目。当社は自社の業務を Linux のサーバーの上で、Claude Code と業務システムを使って回しています。Windows のパソコンで Claude Code を業務に使った記録は、当社にはありません。Claude Code の Windows での入れ方や機能は、2026年12月27日に Anthropic の公式ドキュメントを読んで確かめた内容です。Copilot については、当社がこれまでの記事で、Microsoft の公式の資料と公的機関の試験の報告を読んで書いたことをもとにしています。どちらも最新は公式のページで確かめてください。
 
+この記事の内容を、Kurage が1分ほどで話すショート動画にしました。
+
+[![Copilot と Claude Code の違い｜Office の中で手伝う AI と、ファイルをまたいで作業を進める AI](https://kurage.exbridge.jp/thumbs/1ca3f2347ec0dab1.jpg)](https://kurage.exbridge.jp/kuragev.php?id=1ca3f2347ec0dab1#ref=vibeblog-claude-code-copilot)
+
+- [Kurage の解説ショート「Copilot と Claude Code の違い」（1分）](https://kurage.exbridge.jp/kuragev.php?id=1ca3f2347ec0dab1#ref=vibeblog-claude-code-copilot)
+
 ## 先に結論：競合というより、働く場所が違う
 
 2つは同じ仕事を取り合う関係ではない、と私は考えています。
