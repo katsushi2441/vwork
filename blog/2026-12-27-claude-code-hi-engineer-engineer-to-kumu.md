@@ -11,8 +11,8 @@ date: 2026-12-27
 layout: default
 permalink: /blog/2026-12-27-claude-code-hi-engineer-engineer-to-kumu.html
 pickup: [AIシステム基盤・AI導入]
-og_stat: "Claude Code 非エンジニア"
-og_stat_label: "次の一歩は、エンジニアと組む"
+og_stat: "非エンジニア"
+og_stat_label: "Claude Code を仕事に使う次の一歩"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
