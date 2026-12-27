@@ -11,8 +11,8 @@ date: 2026-12-27
 layout: default
 permalink: /blog/2026-12-27-claude-code-hi-engineer-shigoto-4tsu-ni-wakeru.html
 pickup: [AIシステム基盤・AI導入]
-og_stat: "Claude Code 非エンジニア"
-og_stat_label: "仕事を4つに分けて、任せる順番を決める"
+og_stat: "Claude Code"
+og_stat_label: "非エンジニアの使い方"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
