@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、そのサービスを当社の3つのシステムでどう組むかを、技術の側から書きます。事業の話は本と X-Direct のブログに回します。
 
+Kurage が1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「FAXの注文、誰が打つ」。朝の倉庫の事務所で、FAX の注文書を画面と見比べる担当者を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/cba045c3e8ad0690.jpg)](https://kurage.exbridge.jp/kuragev.php?id=cba045c3e8ad0690#ref=vibeblog-souko-juchu)
+
 ## 3つのシステムの受け持ち
 
 土台にしたのは次の3つです。
