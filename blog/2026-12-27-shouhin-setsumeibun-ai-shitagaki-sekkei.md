@@ -22,6 +22,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 その本の土台にするために、当社の PHP だけで動くネット通販のシステム Kurage Vibe-Cart（以下 Vibe-Cart）に、商品説明文の下書きを AI が作る機能を足しました。この記事は、その機能をどういう考えで作ったかを、コードで確かめたことだけで書いたものです。考え方のもとは、[Services as Software とは ― AI時代に中小企業が挑戦すべき新規事業](https://exbridge.jp/vibeblog/2026-12-27-services-as-software-chusho-shinjigyou.html) に書きました。
 
+本の要点は、Kurage が1分ほどで話すショート動画でもご覧いただけます。
+
+[![Kurage のショート動画「写真スタジオが始める商品登録代行」。夕方の撮影スタジオの撮影台に置いた麻のシャツとメジャーを背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/3a26d8071185eaf2.jpg)](https://kurage.exbridge.jp/kuragev.php?id=3a26d8071185eaf2#ref=vibeblog-shouhin-setsumeibun)
+
 ## 決めたことは「保存するまで、商品ページは変わらない」
 
 いちばん先に決めたのは、AI が作った文を、そのまま店に出さないことです。商品の編集画面に「説明文の下書きを AI で作る」という入口を足し、そこから開く画面で下書きを作ります。下書きは画面のテキストの欄に出るだけで、データベースには何も書きません。
