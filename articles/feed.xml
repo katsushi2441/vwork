@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:29:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:39:10 +0000</lastBuildDate>
+    <item>
+      <title>Studyで読む：北朝鮮の暗号資産ハッキングにおけるAI活用と、チャットボットの安全性に関する最新動向 12-27</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-27-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-27-ai-news-2.html</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+      <description>北朝鮮のハッカー集団がAIとソーシャルエンジニアリングを組み合わせて暗号資産を盗み出す実態や、ユーザーの反論によりAIチャットボットが安全な医療アドバイスを放棄する研究結果など、最新の技術動向を解説します。</description>
+    </item>
     <item>
       <title>Plane を日本語で自社サーバーに入れる｜v1.5.3 の導入・招待制の設定・時刻のずれ・復元を実測</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-27-plane-nihongo-self-host.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news.html</guid>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
       <description>SmolSwarmによる自己蒸留を用いたAIモデルの協調スキル学習や、最先端モデルへのアクセス制限に伴う安全性テストの課題を解説します。また、カナダのBill C-22におけるプライバシーリスクについても触れています。</description>
-    </item>
-    <item>
-      <title>Theで読む：OpenAIとAnthropicの安全基準への疑念と、Googleの新型サイバーモデル「Titanium」の登場 12-17</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-17-ai-news-4.html</guid>
-      <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIとAnthropicが競争のために安全基準を緩和した疑惑や、Googleがサイバーセキュリティ用の新型モデル「Titanium」を発表したニュースを解説します。カナダの法案C-22や量子耐性技術の導入など最新動向を網羅します。</description>
     </item>
   </channel>
 </rss>
