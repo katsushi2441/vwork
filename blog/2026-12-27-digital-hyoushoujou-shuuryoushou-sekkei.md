@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、名前をどう扱ったかを中心に書きます。トロフィー店の事業としての話は、シリーズ「AI時代に挑戦すべき新規事業」の61冊目の本に回します。
 
+Kurage が1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「名前を出すかは、もらった本人が決める」。工房で金色のトロフィーを磨く職人を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/3fcc1fce9eba5a76.jpg)](https://kurage.exbridge.jp/kuragev.php?id=3fcc1fce9eba5a76#ref=vibeblog-trophy-digital-shoumei-shinjigyou)
+
 ## はじめは、出さない
 
 QR を読むと、大会の名前、賞、主催者、授与日が出ます。氏名の欄には「氏名は公開していません」と出ます。
