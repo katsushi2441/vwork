@@ -26,6 +26,10 @@ Claude Code は、もともとプログラムを書く人のために作られ�
 
 Claude Code の仕様は、Anthropic の公式ドキュメントを2026年12月に読んだ時点のものです。当社は Linux のサーバーで Claude Code を使っていて、Windows の実機で業務に使った記録はありません。
 
+1分のショート動画にもまとめました。
+
+[![Kurage のショート動画「非エンジニアの Claude Code 仕事術｜自分の仕事を4つに分けて、任せる順番を決める」。事務所の机で書類を確かめる人の背景に大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/26045a1a43f6887d.jpg)](https://kurage.exbridge.jp/kuragev.php?id=26045a1a43f6887d#ref=vibeblog-claude-code-shigoto)
+
 ## 効くのは、プログラムの知識より仕事の知識
 
 プログラムが書けないのに使ってよいのだろうか、と迷う方がいます。私は、それは正しい入口だと考えています。
