@@ -24,6 +24,12 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 Claude Code の仕様は、Anthropic の公式ドキュメントを2026年12月27日に読んだ時点のものです。変わることがあるので、最新は公式のドキュメントで確かめてください。
 
+この記事の内容を、Kurage が1分ほどで話すショート動画にしました。
+
+[![Claude Code の Skill の作り方｜AI社員を育てるとは、手順書を書いて直し続けること](https://kurage.exbridge.jp/thumbs/2614cfd50eb49811.jpg)](https://kurage.exbridge.jp/kuragev.php?id=2614cfd50eb49811#ref=vibeblog-claude-code-skill)
+
+- [Kurage の解説ショート「Claude Code の Skill の作り方」（1分）](https://kurage.exbridge.jp/kuragev.php?id=2614cfd50eb49811#ref=vibeblog-claude-code-skill)
+
 ## Skill の正体は、SKILL.md という文書
 
 Skill は、フォルダ1つと、その中の SKILL.md というファイルでできています。
