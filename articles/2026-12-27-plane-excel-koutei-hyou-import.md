@@ -20,6 +20,10 @@ published: true
 
 そこで、工程表を CSV で保存して Plane に登録するプログラムを作りました。Plane の Community Edition v1.5.3 で動かし、公式の API だけを使っています。作るときに決めたことと、動かして分かったことを書きます。
 
+[![Excelの工程表をプロジェクト管理へ移す。Kurage の1分動画](https://kurage.exbridge.jp/thumbs/700801ec95f8018b.jpg)](https://kurage.exbridge.jp/kuragev.php?id=700801ec95f8018b#ref=vibeblog-plane-import)
+
+1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## どの列が、Plane のどこに入るか
 
 ![取り込む工程表の見本。管理番号・作業名・状態・担当者・開始日・期限・優先度・分類・区切りの列がある](assets/plane-import-sheet.png)
