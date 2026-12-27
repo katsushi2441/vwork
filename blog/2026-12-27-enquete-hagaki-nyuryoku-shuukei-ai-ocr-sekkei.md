@@ -24,6 +24,8 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、そのサービスを当社の3つのシステムでどう組むかを、技術の側から書きます。事業の話は本と X-Direct のブログに回します。
 
+[![Kurage のショート動画「はがき、誰が打つ」。DM 発送代行の事務所で、返信はがきを撮って画面で確かめる担当者を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/246fa6035f6cf0f1.jpg)](https://kurage.exbridge.jp/kuragev.php?id=246fa6035f6cf0f1#ref=vibeblog-dm-enquete)
+
 ## 3つのシステムの受け持ち
 
 土台にしたのは次の3つです。
