@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 事業としての話は、シリーズ「AI時代に挑戦すべき新規事業」の74冊目の本に回しています。
 
+Kurage が1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「ボツの案に、日付を付ける｜デザイン会社が始める「いつ作ったか」の証明」。夜のデザイン事務所で、波の柄を描いた紙を下書きの束に重ねる人を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/af09fe32e40b7bd5.jpg)](https://kurage.exbridge.jp/kuragev.php?id=af09fe32e40b7bd5#ref=vibeblog-design-itsu-tsukutta-shoumei-shinjigyou)
+
 ## 言えることは、1つだけ
 
 存在証明という言葉は、少し大げさに聞こえます。言えるのは、この1文だけです。
