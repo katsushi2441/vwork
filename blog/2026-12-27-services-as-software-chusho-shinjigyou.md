@@ -118,6 +118,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 業種も規模も問いません。何十年も実業を続けてきた会社が持っているお客様と信用は、スタートアップがお金で買えないものです。そこに AI を足せば、大手にしかできなかった事業に、中小企業でも挑戦できます。システムは私たちが作ります。
 
+- [エクスブリッジがAIで引き受けるパソコン業務の一覧（業務別・業種別）](https://exbridge.jp/outsourcing/#ref=vibeblog_services-as-software)
 - [エクスブリッジに相談する（問い合わせのページ）](https://exbridge.jp/contact.php?ref=vibeblog_services-as-software&subject=%E6%96%B0%E8%A6%8F%E4%BA%8B%E6%A5%AD%E3%81%AE%E7%9B%B8%E8%AB%87#form)
 
 ## この記事の出典
