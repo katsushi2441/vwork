@@ -24,6 +24,8 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、その仕事を当社の3つのシステムでどう組むかを、技術の側から書きます。制度と事業の話は本と X-Direct のブログに回します。
 
+[![Kurage のショート動画「入力を、事業所で」。就労継続支援の事業所の部屋で、紙の書類と画面を見比べる利用者さんと、横でうなずく支援員を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/f4cc8c9cfbffc725.jpg)](https://kurage.exbridge.jp/kuragev.php?id=f4cc8c9cfbffc725#ref=vibeblog-shuurou-nyuryoku)
+
 ## 3つのシステムの受け持ち
 
 土台にしたのは次の3つです。
