@@ -126,9 +126,11 @@ python3 tools/ja_project.py <ワークスペースの URL の名前> --apply  # 
 
 [Plane JP Deployment Kit](https://github.com/katsushi2441/plane-jp)
 
-これに、Excel の工程表を取り込むプログラムと見本、部署と案件の分け方の型、担当者に渡す使い方、症状から引ける対応表、AI 用の指示書を足したものを、Kurage App Store に出しました。取り込みは130件の表で2分11秒、もう一度実行しても増えないことを確かめています。
+これに、Excel の工程表を取り込むプログラムと見本、部署と案件の分け方の型、担当者に渡す使い方、症状から引ける対応表、AI 用の指示書を足したものを、Kurage App Store に出しました。取り込みは、作業名と期限だけの130件の表で2分11秒、もう一度実行しても増えないことを確かめています。
 
 [工程表と課題管理を自社サーバーで — Plane 日本語導入キット](https://kappstore.exbridge.jp/app.php?id=e690895923390ca7#ref=vibeblog-plane)
+
+取り込みのプログラムの作りは、[Excel の工程表を Plane に取り込む記事](2026-12-27-plane-excel-koutei-hyou-import.html)に書きました。
 
 選び分け、公開前の設定、案件の回し方、困ったときの直し方までは、電子書籍『Plane 入門』にまとめました。Claude Code に読ませて、AI と一緒に進められます。
 

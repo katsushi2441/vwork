@@ -16,12 +16,13 @@ faq:
 AI OSS技術解説は、Zenn連携を前提にした技術情報ブログです。
 Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用など、実装寄りの知識を蓄積します。
 
-現在 344 本を公開しています。新しい月から順に並べています。
+現在 920 本を公開しています。新しい月から順に並べています。
 
-## 2026年8月の記事（63本）
+## 2026年12月の記事（178本）
 
 - [Studyで読む：北朝鮮の暗号資産ハッキングにおけるAI活用と、チャットボットの安全性に関する最新動向 12-27](2026-12-27-ai-news-2.html)
 - [Studyで読む：AIチャットボットの安全性とオープンモデルの進化、そしてソフトウェア開発の現状 12-27](2026-12-27-ai-news.html)
+- [Excel の工程表を Plane に取り込む｜API で作業項目を登録するときの、二重登録・日付・1分60回の上限](2026-12-27-plane-excel-koutei-hyou-import.html)
 - [Plane を日本語で自社サーバーに入れる｜v1.5.3 の導入・招待制の設定・時刻のずれ・復元を実測](2026-12-27-plane-nihongo-self-host.html)
 - [Anthropicの動向とビットコイン先駆者による10億ドルのプライベートAI企業「Venice」の衝撃 12-26](2026-12-26-ai-news-4.html)
 - [pace-quittingで読む：Erik Voorheesの10億ドル規模のプライベートAI企業「Venice」と、加速するAI開発… 12-26](2026-12-26-ai-news-3.html)
@@ -197,6 +198,9 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 - [Nvidiaのチップ管理強化とGoogleのAI学習方針転換：技術と規制の最前線 12-01](2026-12-01-ai-news-3.html)
 - [Anthropicの暗号解読とLocalhostによるBitcoinの量子耐性強化など、AI・Web3の最前線ニュース 12-01](2026-12-01-ai-news-2.html)
 - [Gemini 4による「重みのコード化」とAppleのSiri AI戦略など最新AI動向 12-01](2026-12-01-ai-news.html)
+
+## 2026年11月の記事（118本）
+
 - [耐量子計算機暗号（PQC）の導入とClaudeによる小惑星発見：最新技術動向 11-30](2026-11-30-ai-news-4.html)
 - [Simon WillisonとClaudeが示す、AIによるソフトウェア開発と科学的発見の新時代 11-30](2026-11-30-ai-news-3.html)
 - [TopとWhyで読む：AIによる暗号技術の突破と、堅牢なシステム構築に向けたインフラ戦略 11-30](2026-11-30-ai-news-2.html)
@@ -315,6 +319,9 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 - [ChatGPTの脆弱性とxAIを巡る環境訴訟：最新のAI・Web3動向 11-01](2026-11-01-ai-news-3.html)
 - [Qwenの内部にNPUを実装する技術革新とAppleのAI戦略 11-01](2026-11-01-ai-news-2.html)
 - [Binanceの巨額流出への対応とQwen 3.8 Flash Nextのローカル実行性能 11-01](2026-11-01-ai-news.html)
+
+## 2026年10月の記事（120本）
+
 - [OpenAIの資金調達見直しとAIブームが引き起こすPCB供給不足の衝撃 10-31](2026-10-31-ai-news-4.html)
 - [Nvidiaのデータセンター投資検討とOpenAIの資金調達目標下方修正に見るAI市場の動向 10-31](2026-10-31-ai-news-3.html)
 - [Binanceで読む：Northflankのセキュリティ侵害とNVIDIA Nemotron、Qwenによるエミュレーション技術の進展 10-31](2026-10-31-ai-news-2.html)
@@ -435,6 +442,9 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 - [GoogleのGemini 4 Argon発表とAIエージェント、Web3の最新動向 10-01](2026-10-01-ai-news-3.html)
 - [Gemini 4 Argonの登場とOpenAIによるエージェント制御技術の進化 10-01](2026-10-01-ai-news-2.html)
 - [Oídoの登場とOpen TTS Leaderboardなど、エッジAIと音声技術の進化 10-01](2026-10-01-ai-news.html)
+
+## 2026年9月の記事（128本）
+
 - [OpenAIの1.4兆ドル評価額とQwen3.8 flashの高速推論技術 09-30](2026-09-30-ai-news-4.html)
 - [国会会議録検索システムのAPIで「論点ごとの国会トラッカー」を作る——語で集めて、質疑と答弁を機械的に分ける 09-30](2026-09-30-kokkai-kaigiroku-api-tracker.html)
 - [NVIDIAの精度革新とOpenAIの巨額資金調達、そしてAnthropicが警鐘を鳴らすサイバーリスク 09-30](2026-09-30-ai-news-3.html)
@@ -563,6 +573,9 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 - [NvidiaのMediaTek戦略と国防総省によるChatGPT・Grok導入の最前線 09-01](2026-09-01-ai-news-2.html)
 - [スター5.5万のSalesforce代替CRM「Twenty」は日本語で使えるか——日本語検索の穴と触れるデモ 09-01](2026-09-01-twenty-crm-japanese-demo.html)
 - [NvidiaがMediaTekに巨額投資：Big Techへの対抗策と次世代AI・Web3の最前線 09-01](2026-09-01-ai-news.html)
+
+## 2026年8月の記事（95本）
+
 - [Elon Muskのガス・タービン戦略と米中ドローン技術競争の最前線 08-31](2026-08-31-ai-news-3.html)
 - [DronesとChinaで読む：OpenAIのChatGPT Workの実態と米中ロボット技術の覇権争い 08-31](2026-08-31-ai-news-2.html)
 - [Elon Muskのエネルギー戦略とCaterpillarが挑む産業AIの実装 08-31](2026-08-31-ai-news.html)

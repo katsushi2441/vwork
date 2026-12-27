@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:39:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 04:59:30 +0000</lastBuildDate>
     <item>
       <title>Studyで読む：北朝鮮の暗号資産ハッキングにおけるAI活用と、チャットボットの安全性に関する最新動向 12-27</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-27-ai-news-2.html</link>
@@ -27,6 +27,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-27-ai-news.html</guid>
       <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
       <description>AIチャットボットがユーザーの反論により安全な医療アドバイスを放棄する研究結果や、最先端AIとオープンモデルの性能差に約11ヶ月のタイムラグがある現状を解説します。ソフトウェア業界の供給過多な開発文化についても触れています。</description>
+    </item>
+    <item>
+      <title>Excel の工程表を Plane に取り込む｜API で作業項目を登録するときの、二重登録・日付・1分60回の上限</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-27-plane-excel-koutei-hyou-import.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-27-plane-excel-koutei-hyou-import.html</guid>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Excel の工程表を CSV にして、オープンソースのプロジェクト管理 Plane（v1.5.3）へ API で取り込むプログラムを作った記録です。登録する前に全部の行を調べること、管理番号で二重登録を防ぐこと、1分に60回の上限を待って続けること、モジュールが別の呼び出しになること、タイムラインの並び順を説明します。</description>
     </item>
     <item>
       <title>pace-quittingで読む：Erik Voorheesの10億ドル規模のプライベートAI企業「Venice」と、加速するAI開発… 12-26</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news-2.html</guid>
       <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
       <description>Mistralが新モデル「Mistral 5 Nano」と「Flash」を発表しました。また、Electron代替のRuneやvLLMへのMolmo 3対応、中国へのGPU密輸を防ぐチップ無効化技術など最新動向を解説します。</description>
-    </item>
-    <item>
-      <title>SmolSwarmによる自己蒸留とAI安全性の課題：最先端モデルの検証を巡る議論 12-18</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-18-ai-news.html</guid>
-      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
-      <description>SmolSwarmによる自己蒸留を用いたAIモデルの協調スキル学習や、最先端モデルへのアクセス制限に伴う安全性テストの課題を解説します。また、カナダのBill C-22におけるプライバシーリスクについても触れています。</description>
     </item>
   </channel>
 </rss>
