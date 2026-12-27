@@ -22,7 +22,7 @@ published: true
 
 ## どの列が、Plane のどこに入るか
 
-![取り込む工程表の見本。管理番号・作業名・状態・担当者・開始日・期限・優先度・分類・区切り・説明の列がある](assets/plane-import-sheet.png)
+![取り込む工程表の見本。管理番号・作業名・状態・担当者・開始日・期限・優先度・分類・区切りの列がある](assets/plane-import-sheet.png)
 
 | Excel の列 | Plane | API の項目 |
 | --- | --- | --- |
