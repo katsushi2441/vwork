@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、募集の条件と、なぜこの形にしたのかを書きます。収入を約束するものではありません。
 
+1分のショート動画にもまとめました。
+
+[![Kurage のショート動画「電子書籍の紹介パートナー募集｜読んだ本を紹介して、売れたら税別価格の5割」。窓辺の机でタブレットの本を読む人の背景に大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/d9f8b4c09407e1ab.jpg)](https://kurage.exbridge.jp/kuragev.php?id=d9f8b4c09407e1ab#ref=vibeblog-partner)
+
 ## 募集の条件
 
 - **人数**: まず10人です。審査があります。
