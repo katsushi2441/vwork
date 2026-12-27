@@ -26,6 +26,12 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 先に断っておきます。当社は Windows の実機で Claude Code を業務に使ったことがありません。Windows での使い方について書いていることは、2026年12月27日に Claude Code の公式ドキュメントを読んで確かめた内容です。当社が自分でやっているのは、Linux サーバーの業務システムと MCP のほうです。
 
+この記事の内容を、Kurage が1分ほどで話すショート動画にしました。
+
+[![Claude Code の業務自動化は Skill だけでは任せきれない｜Excel とフォルダの次は、業務システムと MCP](https://kurage.exbridge.jp/thumbs/ebbfeb1639ce0d7a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=ebbfeb1639ce0d7a#ref=vibeblog-claude-code-system)
+
+- [Kurage の解説ショート「Claude Code の業務自動化は Skill だけでは任せきれない」（1分）](https://kurage.exbridge.jp/kuragev.php?id=ebbfeb1639ce0d7a#ref=vibeblog-claude-code-system)
+
 ## Skill は、当社の手順書と同じものだった
 
 調べてみると、Skill は難しいものではありませんでした。SKILL.md という文書を、決まったフォルダに置くだけです。文書の頭に、名前と「どういうときに使うか」の説明を書き、その下に仕事の手順を書きます。Claude Code はその説明を見て、当たる仕事が来たら自分でその Skill を読んで進めます。
