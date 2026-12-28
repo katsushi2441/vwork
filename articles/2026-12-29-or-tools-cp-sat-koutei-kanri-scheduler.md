@@ -28,6 +28,10 @@ OR-Tools のジョブショップの例題は、機械に工程を重ならな�
 
 ![Kurage Factory Desk の計画ボード。機械ごとの行に工程の帯が並び、下に人・金型の行がある](assets/kfactorydesk-plan-board.png)
 
+[![Kurage のショート動画「Excelの工程表を手で組み直さない」。工場で計画の札を動かす場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/572392215185788a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=572392215185788a#ref=vibeblog-ortools)
+
+1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## もとの形：受注の中の順番と、機械の上の重なり
 
 時刻は「いまからの分」の整数です。工程ごとに、始まり・終わり・区間を作ります。

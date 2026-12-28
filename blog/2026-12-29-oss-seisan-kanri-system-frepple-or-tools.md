@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 ![Kurage Factory Desk の計画ボード。機械ごとの行に工程の帯が並び、下に人・金型の行がある](assets/kfactorydesk-plan-board.png)
 
+[![Kurage のショート動画「Excelの工程表を手で組み直さない」。工場で計画の札を動かす場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/572392215185788a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=572392215185788a#ref=vibeblog-seisan-kanri)
+
+1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## 1つにまとめたもの
 
 生産管理、工程管理、生産スケジューラ、倉庫管理は、別々のシステムとして売られていることが多いものです。受注生産の工場では、この4つが受注番号でつながっています。

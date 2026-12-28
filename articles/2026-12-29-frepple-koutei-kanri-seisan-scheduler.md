@@ -20,6 +20,10 @@ published: true
 
 「いつ、どの材料が、どの受注の分として入るか」を計算してくれるオープンソースが frePPLe です。当社の工程管理システム Kurage Factory Desk から、frePPLe Community Edition 10.0 を API でつなぎました。その手順と、つまずいた所を書きます。
 
+[![Kurage のショート動画「Excelの工程表を手で組み直さない」。工場で計画の札を動かす場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/572392215185788a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=572392215185788a#ref=vibeblog-frepple)
+
+1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## frePPLe が出してくれるもの
 
 frePPLe は、受注・工程・機械・材料を入れると、次のものを計算します。
