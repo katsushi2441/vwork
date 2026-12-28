@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:01:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:11:27 +0000</lastBuildDate>
     <item>
       <title>AnthropicのClaude Desktopにおける脆弱性とGoogle Geminiのセキュリティ強化 12-28</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-28-ai-news-3.html</link>
@@ -27,6 +27,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-28-ai-news.html</guid>
       <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
       <description>SHA-512に対する新たな衝突攻撃の発見や、Simon Willison氏によるエージェント工学の展望を解説します。AIコーディングエージェントが技術的負債への許容度をどう変えるかなど、最新の技術動向を網羅しています。</description>
+    </item>
+    <item>
+      <title>GoogleのGeminiにセキュリティ強化：暗号技術への悪用を防ぐガードレールを導入 12-28</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-28-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-28-ai-news-4.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+      <description>GoogleはAIモデル「Gemini」において、暗号技術の脆弱性を突く悪用を防ぐための新しいガードレールを導入しました。また、Lidoがセキュリティ侵害を受けて4億ドル相当のEtherを移動させたニュースも紹介します。</description>
     </item>
     <item>
       <title>Studyで読む：北朝鮮の暗号資産ハッキングにおけるAI活用と、チャットボットの安全性に関する最新動向 12-27</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-3.html</guid>
       <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenAIがChatGPTにライブビデオチャット機能を追加したほか、MetaのMuse Glimmer 1.5公開やEFFによるGoogleへのAI機能制限要求など、最新のAI動向をまとめました。Anthropicの開発姿勢についても解説します。</description>
-    </item>
-    <item>
-      <title>Qwen4のLoRAアダプターとAIベンチマークの信頼性を巡る最新動向 12-19</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news.html</guid>
-      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Qwen4向けのharnessアダプターによる効率的なLoRA調整手法や、AIベンチマークの信頼性に関する批判的分析を解説します。また、Anna&#x27;s Archiveの重要性やドイツでのISPによるIPアドレス保持義務化の動向も紹介します。</description>
     </item>
   </channel>
 </rss>

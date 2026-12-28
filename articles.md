@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [GoogleのGeminiにセキュリティ強化：暗号技術への悪用を防ぐガードレールを導入 12-28](2026-12-28-ai-news-4.html)
 - [AnthropicのClaude Desktopにおける脆弱性とGoogle Geminiのセキュリティ強化 12-28](2026-12-28-ai-news-3.html)
 - [NvidiaのEUV占有率急増とGoogle Geminiのセキュリティ強化 12-28](2026-12-28-ai-news-2.html)
 - [SHA-512への新攻撃とSimon Willisonが予測するAIエージェントの衝撃 12-28](2026-12-28-ai-news.html)
