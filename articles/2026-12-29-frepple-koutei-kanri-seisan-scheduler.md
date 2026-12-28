@@ -188,5 +188,7 @@ OR-Tools の側の式は、[OR-Tools（CP-SAT）で工程管理・生産スケ�
 
 - [Kurage Factory Desk（GitHub・MIT）](https://github.com/katsushi2441/kfactorydesk)
 - [Kurage Factory Desk のデモ](https://proto.exbridge.jp/kfactorydesk/#ref=vibeblog-frepple)（架空の紙器の工場。「材料の手配」で発注の案が見られます）
+- [Kurage Factory Desk（Kurage App Store・導入の手順書つき）](https://kappstore.exbridge.jp/app.php?id=510d8b6ef7d9ed68#ref=vibeblog-frepple)
+- [何ができるか・どんな工場に向くか（X-Direct ブログ）](https://www.exdirect.net/guide/seisan-kanri-system-jisha-server-kurage-factory-desk#ref=vibeblog-frepple)
 
 自社の工場の計画に使えるか見てほしい、いまの生産管理のデータからつなげるか知りたい、という場合は、[業務システムの相談](https://exbridge.jp/contact.php?topic=system&kw=frepple&ref=vibeblog-frepple#form)からどうぞ。

@@ -245,5 +245,7 @@ time = x + off
 
 - [Kurage Factory Desk（GitHub・MIT）](https://github.com/katsushi2441/kfactorydesk)
 - [Kurage Factory Desk のデモ](https://proto.exbridge.jp/kfactorydesk/#ref=vibeblog-ortools)（架空の紙器の工場。計画ボードで帯をつかんで動かせます）
+- [Kurage Factory Desk（Kurage App Store・導入の手順書つき）](https://kappstore.exbridge.jp/app.php?id=510d8b6ef7d9ed68#ref=vibeblog-ortools)
+- [何ができるか・どんな工場に向くか（X-Direct ブログ）](https://www.exdirect.net/guide/seisan-kanri-system-jisha-server-kurage-factory-desk#ref=vibeblog-ortools)
 
 自社の工場の計画に使えるか見てほしい、という場合は、[業務システムの相談](https://exbridge.jp/contact.php?topic=system&kw=ortools&ref=vibeblog-ortools#form)からどうぞ。

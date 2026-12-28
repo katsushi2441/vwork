@@ -159,6 +159,8 @@ frePPLe が出した発注の案は、「材料の手配」の画面に並びま
 ## デモとソースコード
 
 - [Kurage Factory Desk のデモ](https://proto.exbridge.jp/kfactorydesk/#ref=vibeblog-seisan-kanri)（架空の紙器の工場。計画ボードで帯を動かし、現場の画面で看板を読めます）
+- [Kurage Factory Desk（Kurage App Store・導入の手順書つき）](https://kappstore.exbridge.jp/app.php?id=510d8b6ef7d9ed68#ref=vibeblog-seisan-kanri)
+- [何ができるか・どんな工場に向くか（X-Direct ブログ）](https://www.exdirect.net/guide/seisan-kanri-system-jisha-server-kurage-factory-desk#ref=vibeblog-seisan-kanri)
 - [ソースコード（GitHub・MIT）](https://github.com/katsushi2441/kfactorydesk)
 
 自社の工場に合わせて入れたい、いまの生産管理のデータから移せるか見てほしい、という場合は、[業務システムの相談](https://exbridge.jp/contact.php?topic=system&kw=seisan-kanri&ref=vibeblog-seisan-kanri#form)からどうぞ。
