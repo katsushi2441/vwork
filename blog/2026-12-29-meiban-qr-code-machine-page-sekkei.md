@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 事業としての話は、シリーズ「AI時代に挑戦すべき新規事業」の79冊目の本に回しています。
 
+Kurage が1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「銘板から、説明書が開く｜銘板会社が始める機械1台ごとの製品パスポート」。古い工場で、金属の銘板が付いた緑の旋盤を布で拭く手元を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/d96eb6218d5e0313.jpg)](https://kurage.exbridge.jp/kuragev.php?id=d96eb6218d5e0313#ref=vibeblog-meiban-seihin-passport-shinjigyou)
+
 ## 銘板会社のコラムに、教わったこと
 
 作る前に、銘板を実際に作っている会社の話を読みました。富山プレートが2026年8月に出した[技術コラム](https://www.t-pla.co.jp/column/column-3001/)が、とてもよくできています。
