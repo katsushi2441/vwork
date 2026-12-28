@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:11:27 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:35:19 +0000</lastBuildDate>
+    <item>
+      <title>Asia-Pacificで読む：アジア太平洋地域で深刻化するAI支援型のサイバー攻撃とデータ流出の脅威 12-29</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-29-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-29-ai-news.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+      <description>アジア太平洋地域で深刻化するAI支援型のサイバー攻撃とデータ流出の脅威を解説します。中国の決済部門を標榜とした攻撃事例や2026年末に向けた警戒レベルの引き上げなど、技術革新に伴う重要インフラへのリスクを明らかにします。</description>
+    </item>
     <item>
       <title>AnthropicのClaude Desktopにおける脆弱性とGoogle Geminiのセキュリティ強化 12-28</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-28-ai-news-3.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-2.html</guid>
       <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
       <description>OpenAIがChatGPTにライブビデオチャット機能を導入し、リアルタイムな視覚情報の共有が可能になりました。また、Qwen4向けLoRAアダプターの公開や、Anthropicとウォール街の間で生じるAI開発速度を巡る論争についても解説します。</description>
-    </item>
-    <item>
-      <title>OpenAIのライブビデオチャット導入とGoogleへのAI機能制限要求など、最新AI動向まとめ 12-19</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-19-ai-news-3.html</guid>
-      <pubDate>Sat, 19 Dec 2026 09:00:00 +0000</pubDate>
-      <description>OpenAIがChatGPTにライブビデオチャット機能を追加したほか、MetaのMuse Glimmer 1.5公開やEFFによるGoogleへのAI機能制限要求など、最新のAI動向をまとめました。Anthropicの開発姿勢についても解説します。</description>
     </item>
   </channel>
 </rss>
