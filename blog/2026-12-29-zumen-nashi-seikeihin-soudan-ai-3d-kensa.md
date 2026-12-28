@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 事業としての話は、シリーズ「AI時代に挑戦すべき新規事業」の75冊目の本に回しています。
 
+Kurage が1分ほどで話すショート動画もあります。
+
+[![Kurage のショート動画「図面がなくても、樹脂の部品を相談できる｜成形会社が始める言葉から3Dの相談窓口」。成形の工場で、切り欠きのある灰色の樹脂の箱を手に持つ場面を背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/047aa8090a09dac2.jpg)](https://kurage.exbridge.jp/kuragev.php?id=047aa8090a09dac2#ref=vibeblog-seikei-kotoba-3d-soudan-shinjigyou)
+
 ## 流れは、6つ
 
 1. お客様が、作りたい物を言葉で書く
