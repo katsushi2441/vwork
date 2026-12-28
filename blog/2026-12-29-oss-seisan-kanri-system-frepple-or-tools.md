@@ -11,8 +11,8 @@ date: 2026-12-29
 layout: default
 permalink: /blog/2026-12-29-oss-seisan-kanri-system-frepple-or-tools.html
 pickup: [業務システムの事例]
-og_stat: "生産管理システムをオープンソースで"
-og_stat_label: "工程管理・スケジューラ・倉庫管理を1つに"
+og_stat: "生産管理システム"
+og_stat_label: "オープンソースで工程管理・スケジューラまで"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
