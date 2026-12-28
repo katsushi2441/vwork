@@ -99,6 +99,10 @@ GET  /api/input/purchaseorder/?format=json … 発注の案を読む
 
 発注の案は、`status` が `proposed` の purchaseorder として返ります。`plan.pegging` に、どの受注の分かが入っています。
 
+受け取った計画は、本体の側で前の計画と比べ、動いた工程を記録に残します。どのエンジンで組んだかも残ります。
+
+![組み直しの記録の画面。いつ・だれが・理由・エンジン（frePPLe、OR-Tools、frePPLe＋OR-Tools）・動いた工程の数・遅れる受注の数が並ぶ](assets/kfactorydesk-plan-runs.png)
+
 ## 実際に詰まった所
 
 説明書どおりにいかなかった所を、実測のまま並べます。frePPLe 10.0 での話です。
@@ -116,6 +120,8 @@ GET  /api/input/purchaseorder/?format=json … 発注の案を読む
 **「この時刻より前に始めさせない」は、稼働の時間で数える。** 工程の fence を暦の時間で渡すと、夜と休みの分だけ遅くなりました。
 
 **同じ calendar に、priority が同じ区切りは2つ入らない。** 日勤だけなら気づきません。日勤と夕勤の2交替を入れたときに、2つ目が重複のエラーで落ちました。交替ごとに priority を 10、11、12 と変えると入ります。夜勤（22時から翌朝6時）は、22時〜24時と0時〜6時の2つに分けて入れます。
+
+![打抜機に3交替の稼働を付けた計画ボード。横軸が24時間に広がり、ほかの機械が動いていない時間は灰色になっている](assets/kfactorydesk-shift.png)
 
 **接続が足りなくなる。** 全部を送り直す処理が続いたときに、PostgreSQL が「too many clients already」を返しました。既定の 100 を 300 に上げています。
 
