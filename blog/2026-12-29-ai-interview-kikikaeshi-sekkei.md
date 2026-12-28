@@ -24,7 +24,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 先に断っておきます。**試したのは AI が作った架空の回答だけで、人の回答では確かめていません。** この記事の数字は、全部その条件の数字です。
 
-<!-- VIDEO -->
+[![Kurage のショート動画「「味がちょっと」の続き」。夜の食卓でスマートフォンを手にした女性が、答えを考えながら窓の外を見る場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/c9932d22e4697c30.jpg)](https://kurage.exbridge.jp/kuragev.php?id=c9932d22e4697c30#ref=vibeblog-ai-interview)
 
 ## AI に渡したのは、文を1つ作る仕事だけ
 
