@@ -20,6 +20,8 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [OR-Tools（CP-SAT）で工程管理・生産スケジューラを作る｜段取り替え・代わりの機械・人と金型・交替勤務を式にする](2026-12-29-or-tools-cp-sat-koutei-kanri-scheduler.html)
+- [frePPLe で工程管理・生産スケジューラを作る｜オープンソースの生産計画を API でつないで材料の手配まで出す](2026-12-29-frepple-koutei-kanri-seisan-scheduler.html)
 - [Asia-Pacificで読む：アジア太平洋地域で深刻化するAI支援型のサイバー攻撃とデータ流出の脅威 12-29](2026-12-29-ai-news.html)
 - [GoogleのGeminiにセキュリティ強化：暗号技術への悪用を防ぐガードレールを導入 12-28](2026-12-28-ai-news-4.html)
 - [AnthropicのClaude Desktopにおける脆弱性とGoogle Geminiのセキュリティ強化 12-28](2026-12-28-ai-news-3.html)
