@@ -24,6 +24,8 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 BtoB の受注システム Kurage Web Order の 1.1.0 に、得意先の AI が注文を申し込める窓口を足しました。Claude Code と一緒に作っています。考えたことの半分は「どう注文させるか」ではなく、「どこで止めるか」でした。
 
+[![Kurage のショート動画「AIが部品を頼む時代、だれが止める？」。工場の作業机で、作業服の男性が小さな軸受を拡大鏡で見比べる場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/460730c44c75bbd2.jpg)](https://kurage.exbridge.jp/kuragev.php?id=460730c44c75bbd2#ref=vibeblog-mcp-buhin)
+
 事業としての話は、シリーズ「AI時代に挑戦すべき新規事業」の76冊目の本に回しています。
 
 ## 「注文する」という操作を、作らなかった
