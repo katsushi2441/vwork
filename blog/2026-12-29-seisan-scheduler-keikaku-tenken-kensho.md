@@ -120,6 +120,10 @@ Kurage Factory Desk は、組み直すたびに、いつ・だれが・どんな
 
 本では、受注番号を軸にしたシステムの全体、frePPLe で材料を見立てる章、OR-Tools の CP-SAT で機械の順番を決める章、段取り・代わりの機械・人と金型、交替勤務と分納、現場のバーコード、自社サーバーへの置き方、マスタの合わせ方、AI の入口までを、15章と付録にまとめています。Claude Code に読ませると、AI が本を読みながら導入を手伝える形で書きました。いまは下書きの版を公開して、書き進めています。
 
+[![Kurage のショート動画「生産管理システムを自社サーバーに置くまでを1冊に」。工場の机でタブレットを読む場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/686ed1673200d409.jpg)](https://kurage.exbridge.jp/kuragev.php?id=686ed1673200d409#ref=vibeblog-seisan-kensho)
+
+本の中身は、1分ほどの動画でも紹介しています（画像を押すと再生のページが開きます）。
+
 ## キットと本
 
 - [電子書籍『AI駆動 生産管理システムの始め方』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/seisan-kanri#ref=vibeblog-seisan-kensho)
