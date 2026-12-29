@@ -6,7 +6,7 @@ topics: ["ohif", "電子書籍", "oss", "医療画像", "mcp"]
 description: "ブラウザで動く DICOM ビューア OHIF Viewer と画像サーバー Orthanc を、自社のサーバー1台に Docker Compose で立てる電子書籍『OHIF Viewer＋Orthanc 入門』の紹介です。v3.13.15 で本家の日本語が665語中63語だったこと、日本語にした仕組み、公開データの CT・MRI で3断面と長さの計測を確かめたこと、バックアップを空の Orthanc に戻して385枚が戻ったことを、当社が確かめた範囲で書いています。"
 seo_title: "OHIF Viewer 入門｜研究・教育用の DICOM ビューアを日本語で"
 head_keyword: "ohif viewer 入門"
-og_stat: "OHIF Viewer＋Orthanc 入門"
+og_stat: "OHIF 入門"
 og_stat_label: "665語の訳・CTとMRIで確認"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 published: true
