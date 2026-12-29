@@ -13,6 +13,7 @@ VWork ブログ記事公開スクリプト
 """
 
 import argparse
+import fcntl
 import json
 import os
 import re
@@ -329,8 +330,11 @@ def main():
 
     print("[2/4] /vibeblog/ を作って送る（kpayload build-vibeblog.ts → deploy.sh vibeblog）")
     env = _env_with_secrets()
-    subprocess.run([NODE_BIN + "/npx", "tsx", "scripts/build-vibeblog.ts"], cwd=KPAYLOAD, env=env, check=True, timeout=900)
-    subprocess.run(["bash", "scripts/deploy.sh", "vibeblog"], cwd=KPAYLOAD, env=env, check=True, timeout=2400)
+    # 同時に2本公開すると、作る先（kpayload/dist/vibeblog）を消し合って止まる（2026-12-30）。先の公開が送り終わるまで待つ
+    with open("/tmp/vibeblog_publish.lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        subprocess.run([NODE_BIN + "/npx", "tsx", "scripts/build-vibeblog.ts"], cwd=KPAYLOAD, env=env, check=True, timeout=900)
+        subprocess.run(["bash", "scripts/deploy.sh", "vibeblog"], cwd=KPAYLOAD, env=env, check=True, timeout=2400)
 
     print("[3/4] 公開確認")
     wait_for_vibeblog(article_url, title)
