@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 使ったのは、当社のサーバーで動いている Gemma 4（12B）というAIです。材料は全部、作りものです。ほかのAIなら結果は変わりますが、どこを見ればよいかは参考になると思います。
 
+1分ほどのショート動画でも紹介しています（画像を押すと再生のページが開きます）。
+
+[![Kurage のショート動画「AIの間違いはどこを見る？｜仕事の頼みごと19個で試したら、11個に直す所があった」](https://kurage.exbridge.jp/thumbs/44a5859cdd9d57e4.jpg)](https://kurage.exbridge.jp/kuragev.php?id=44a5859cdd9d57e4#ref=vibeblog-tanomikata)
+
 ## 間違いは、5つに分かれた
 
 ![19個のうち、直す所があった11個。渡していないことを書いた4個、渡したことが抜けた3個、字数を超えた2個、合計を間違えた1個、要確認を付け忘れた1個](assets/2026-12-29-seisei-ai-machigai-rei-19-tanomigoto/shurui.jpg)
