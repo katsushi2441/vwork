@@ -11,7 +11,7 @@ date: 2026-12-29
 layout: default
 permalink: /blog/2026-12-29-excel-shanai-app-uwagaki-doujini-hozon.html
 pickup: [業務システムの事例]
-og_stat: "Excelの上書き、もう消さない"
+og_stat: "Excelの上書きを止める"
 og_stat_label: "複数人で使う表を、社内アプリに"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
