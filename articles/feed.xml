@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:27:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:39:24 +0000</lastBuildDate>
     <item>
       <title>GoogleのGemini 4でコード流出：AI開発における知的財産の脆弱性 12-30</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-30-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-30-ai-news.html</guid>
       <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
       <description>GoogleのGemini 4 HydrogenおよびCarbonの機密コードが攻撃者にコピーされた事案を解説します。AI開発における知的財産の窃取という深刻なセキュリティ上の課題と脆弱性を明らかにします。</description>
+    </item>
+    <item>
+      <title>Zcashの量子耐性強化とGoogleのAIデータ流出、そしてXPengのロボット事業への野心 12-30</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-30-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-30-ai-news-2.html</guid>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Zcashが量子耐性を高めるHinokiアップグレードを発表したほか、GoogleのAI機密コード流出やglibcの脆弱性など最新のセキュリティ情報を網羅します。XPengの人型ロボット事業への野心も紹介します。</description>
     </item>
     <item>
       <title>SECの提案で変わる資産運用：暗号資産とトークン化資産が証券口座へ統合へ 12-29</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news-4.html</guid>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
       <description>米上院で半導体チップへの厳格な輸出規制を課す新法案が可決されました。先端技術の流出を防ぐ地政学的戦略によるサプライチェーンやハードウェアセキュリティへの影響、スマホ法の施行から1年後のアプリ料金の変化などを解説します。</description>
-    </item>
-    <item>
-      <title>TheとSECで読む：米上院による半導体輸出規制とAnthropicを巡るAI安全性の動向 12-21</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news-3.html</guid>
-      <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
-      <description>米上院で半導体の輸出規制案が可決されたことや、SECおよびCFTCの暗号資産規制担当候補者の承認など、最新の技術動向を解説します。またGeminiの脆弱性やdatasette-liteのリリース情報も網羅しています。</description>
     </item>
   </channel>
 </rss>
