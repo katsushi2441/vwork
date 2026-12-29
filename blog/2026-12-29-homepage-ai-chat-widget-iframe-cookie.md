@@ -32,6 +32,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 画面の「見本工務店」は架空の会社で、金額も見本です。
 
+[![Kurage のショート動画「ホームページにAIチャットボットを付けるまでを1冊に」。作業着の人が事務所で電話を受ける様子を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/e9ca8b07eaa95164.jpg)](https://kurage.exbridge.jp/kuragev.php?id=e9ca8b07eaa95164#ref=vibeblog-chat-widget)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## 貼るのは1行
 
 ホームページに貼るのは、この1行です。
