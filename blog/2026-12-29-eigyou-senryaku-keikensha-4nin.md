@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 当時の「日中間ブリッジSE社長日記」を読み返したら、同じことを2008年にも書いていました。
 
+[![Kurage のショート動画「営業経験者を4人雇った」。展示会の会場で、出展者と話すスーツの人を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/434fbd93adf3cf9b.jpg)](https://kurage.exbridge.jp/kuragev.php?id=434fbd93adf3cf9b#ref=vibeblog-eigyou-senryaku)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## 「今回も目新しい戦略なし」
 
 2008年の12月は、営業の2人に、翌月の営業戦略を月に1回発表してもらっていました。その日の日記です。
