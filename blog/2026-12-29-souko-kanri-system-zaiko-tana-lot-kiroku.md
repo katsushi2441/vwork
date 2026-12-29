@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 ![Kurage Warehouse Desk のホーム。あしたまでの出荷、入荷の予定、補充の目安を下回る品目が並ぶ](assets/kwarehousedesk-home.png)
 
+[![Kurage のショート動画「どの棚に何が幾つあるかを人の記憶に頼らない」。倉庫の棚の間でバーコードを読む作業服の男性を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/40d778863fd752fe.jpg)](https://kurage.exbridge.jp/kuragev.php?id=40d778863fd752fe#ref=vibeblog-souko-kanri)
+
+1分ほどのショート動画でも、要点を紹介しています。
+
 ## 在庫は「品目 × 棚 × ロット」の1行で持つ
 
 最初に決めたのは、在庫の持ち方です。品目ごとに数を1つ持つだけでは、「どこにあるか」が分かりません。棚ごとに持っても、期限の違うものが同じ棚に入ると、どれを先に出すかが決められません。
