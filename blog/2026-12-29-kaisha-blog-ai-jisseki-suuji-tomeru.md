@@ -115,12 +115,13 @@ AIが足したネタにも印を付けました。人が「事実を確かめた
 
 システムを入れなくても、試せることがあります。次にAIへブログを頼むとき、「実績も入れて」の代わりに、事実を5つ書いて渡してください。返ってきた文の数字に線を引き、5つの中にあるかを1つずつ見る。無ければ消す。やっていることは同じです。
 
-ネタの集め方、読んだ人が次に進む書き方、検索の数字を見て直す手順は、電子書籍『AI駆動 会社のブログの書き方と続け方』にまとめているところです。このシステムを入れて、Claude Code と一緒に書いていく手順も入れます。
+ネタの集め方、読んだ人が次に進む書き方、検索の数字を見て直す手順は、電子書籍『[AI駆動 会社のブログの書き方と続け方](https://www.exdirect.net/mind/kaisha-blog#ref=vibeblog-kaisha-blog)』にまとめました。Claude Code に読ませると、質問を受けながら、このシステムを入れて、ブログを書いていけます。いまは下書きの版です。
 
 ## 関連するページ
 
 - [Kurage VibeBlog のデモ](https://proto.exbridge.jp/kvibeblog/#ref=vibeblog-kaisha-blog)
 - [Kurage VibeBlog の導入の一式](https://kappstore.exbridge.jp/app.php?id=4379957c1329df94#ref=vibeblog-kaisha-blog)・[ソースコード（GitHub）](https://github.com/katsushi2441/kvibeblog)
+- [電子書籍『AI駆動 会社のブログの書き方と続け方』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/kaisha-blog#ref=vibeblog-kaisha-blog)
 - [電子書籍『AI駆動 会社のSNS発信の続け方』](https://www.exdirect.net/mind/sns-hasshin#ref=vibeblog-kaisha-blog)
 - [会社のSNSの投稿を、元のネタと突き合わせる](https://exbridge.jp/vibeblog/2026-12-29-ai-sns-toukou-neta-suuji-tenken.html)
 
