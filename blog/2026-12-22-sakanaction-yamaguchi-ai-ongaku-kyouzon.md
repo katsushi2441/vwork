@@ -26,7 +26,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事の要点は、Kurage が1分足らずで話すショート動画でもご覧いただけます。サカナクションの曲・映像・写真は使っていません。
 
-[![Kurage の驚きのショート動画「Xに9本の考察」。開演前の誰もいない舞台のマイクの背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/bd8472ca0728c6be.jpg)](https://kurage.exbridge.jp/kuragev.php?id=bd8472ca0728c6be#ref=vibeblog-sakanaai)
+[![Kurage のショート動画「Xに9本の考察」。開演前の誰もいない舞台のマイクの背景に、大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/bd8472ca0728c6be.jpg)](https://kurage.exbridge.jp/kuragev.php?id=bd8472ca0728c6be#ref=vibeblog-sakanaai)
 
 ## なぜ一字一句にこだわったか
 
@@ -83,7 +83,7 @@ HeartMuLa は、コマンドを1回動かすたびにモデルを読み込んで
 | VRAM のピーク | ACE-Step 17.6GB（長さによらず一定）、HeartMuLa 14.1GB（180秒指定で22.7GB） |
 | 歌詞が原文どおり聞き取れた行（8行中） | ACE-Step 3行、HeartMuLa 6行 |
 
-聞き取りは whisper で文字にして、行ごとに原文と比べました。HeartMuLa は歌詞が終わると曲も終わり、ACE-Step は指定した長さを埋めます。いま実際に使っているのは ACE-Step のほうで、当社の驚きのショート動画の BGM に、11月22日に ACE-Step で作った1曲を使っています。
+聞き取りは whisper で文字にして、行ごとに原文と比べました。HeartMuLa は歌詞が終わると曲も終わり、ACE-Step は指定した長さを埋めます。いま実際に使っているのは ACE-Step のほうで、当社のショート動画の BGM に、11月22日に ACE-Step で作った1曲を使っています。
 
 山口さんは3本目の投稿で、AI は音楽の構造には大きな可能性を持っているが、日本語の歌詞には、少なくとも本人が触れている AI がまだ十分に届いていないと感じる領域がある、と書いています（[3.の投稿](https://x.com/SAKANAICHIRO/status/2135154854901485861)）。言葉のリズムが意味を上回る瞬間や、助詞を一つ抜くことで生まれる哀愁の話です。
 
@@ -115,3 +115,7 @@ HeartMuLa は、コマンドを1回動かすたびにモデルを読み込んで
 - [前の本『Stray Kids と K-POP の AI 活用』の紹介ページ](https://www.exdirect.net/mind/kpop-ai#ref=vibeblog-sakanaai)：Suno で作った曲の題名に名前を入れたとき、再生数がどう動いたかを数えた本です。
 - [X-Direct Kurage Mind](https://www.exdirect.net/mind/#ref=vibeblog-sakanaai)：書いている途中から読める、AI が読める電子書籍の売り場です。
 - [AIRadio（GitHub）](https://github.com/katsushi2441/airadio)：キーワードからニュースを集め、AI が台本を書いて読み上げるラジオのシステムです。
+
+## 続きの記事
+
+- [山口一郎さんのAI論を時系列で読む：5月の取材・9月のラジオ・12月のX](https://exbridge.jp/vibeblog/2026-12-30-yamaguchi-ichiro-ai-ron-jikeiretsu.html)
