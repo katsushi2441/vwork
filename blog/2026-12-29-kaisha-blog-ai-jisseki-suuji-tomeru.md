@@ -30,6 +30,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、会社のブログを書くシステムを作り、事実に無い数字があると承認できないようにしました。名前は Kurage VibeBlog です。
 
+[![Kurage のショート動画「会社のブログをAIに書かせると、無い実績が混ざる」。事務所の机で、電話を受けながらパソコンに書く人を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/92f481fa21875953.jpg)](https://kurage.exbridge.jp/kuragev.php?id=92f481fa21875953#ref=vibeblog-kaisha-blog)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## 先に、聞かれたことと事実を書く
 
 AIに渡す前に「ネタ」を1つ書きます。中身は短いものです。
