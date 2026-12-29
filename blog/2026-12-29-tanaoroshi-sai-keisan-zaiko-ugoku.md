@@ -175,6 +175,10 @@ Inventory::approveStocktake($st2, $chief);
 
 本では、在庫が合わなくなる理由、品目 × 棚 × ロットで持つシステムの全体、入荷を予定と照らして受け入れる章、期限の近い順・先に入った順の引当、ピッキングと積み込み、読んだ番号を見分ける現場の画面、消せない記録、棚卸し、自社サーバーへの置き方、マスタの合わせ方、生産管理システムとの連携、AI の入口までを、14章と付録にまとめています。Claude Code に読ませると、AI が本の手順を説明しながら、自社のサーバーに一緒に置いていけます。いまは下書きの版を、応援してくださった方に読んでいただきながら書き進めています。
 
+[![Kurage のショート動画「倉庫管理システムを自社サーバーに置くまでを1冊に」。倉庫の棚の前で端末を見ながら話す作業服の2人を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/07b32c3a5c764af5.jpg)](https://kurage.exbridge.jp/kuragev.php?id=07b32c3a5c764af5#ref=vibeblog-tanaoroshi-sai)
+
+1分ほどの動画でも紹介しています。
+
 ## キットと本
 
 - [電子書籍『AI駆動 倉庫管理システムの始め方』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/souko-kanri#ref=vibeblog-tanaoroshi-sai)
