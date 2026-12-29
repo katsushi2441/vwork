@@ -8,6 +8,7 @@ head_keyword: "サカナクション AI"
 description: "サカナクションの山口一郎さんが2026年12月22日の朝に X に書いた AI と音楽についての9本の投稿を、原文のまま記録して本に引くまでの確かめ方と、当社が手元の GPU で動かしている作曲 AI（ACE-Step 1.5 と HeartMuLa）を順番待ちのキューで回す仕組みを書きます。日本語の歌詞についての山口さんの言葉と、当社の計測の数字も並べます。"
 tags: [サカナクション, 山口一郎, AI 音楽, 生成 AI, ACE-Step, HeartMuLa, Suno, 電子書籍, Claude Code]
 date: 2026-12-22
+modified: 2026-12-30
 layout: default
 permalink: /blog/2026-12-22-sakanaction-yamaguchi-ai-ongaku-kyouzon.html
 pickup: [AIシステム基盤・AI導入]
