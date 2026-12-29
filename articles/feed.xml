@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:14:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:38:17 +0000</lastBuildDate>
     <item>
       <title>SECの提案で変わる資産運用：暗号資産とトークン化資産が証券口座へ統合へ 12-29</title>
       <link>https://katsushi2441.github.io/vwork/articles/2026-12-29-ai-news-2.html</link>
@@ -41,6 +41,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-29-frepple-koutei-kanri-seisan-scheduler.html</guid>
       <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
       <description>オープンソースの生産計画 frePPLe（Community Edition 10.0）を Docker で動かし、自社の工程管理システムから REST API でつないだ記録です。受注・工程・機械・材料の入れ方、計画の走らせ方、発注の案の読み方と、1回 66 秒かかった組み直しを 15 秒にした手順、交替勤務の入れ方でつまずいた所をまとめました。</description>
+    </item>
+    <item>
+      <title>Claudeで読む：OpenRouterの検閲なしモデル提供とDeepSeekエンジニアの視点から見るAIの動向 12-29</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2026-12-29-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-29-ai-news-4.html</guid>
+      <pubDate>Tue, 29 Dec 2026 09:00:00 +0000</pubDate>
+      <description>OpenRouterが検閲なしモデルへのアクセスを提供し、自由なLLM利用が可能になります。DeepSeekエンジニアの視点から見るOSSの未来や、Claude Codeを狙う最新のマイニング攻撃など、AI動向を網羅します。</description>
     </item>
     <item>
       <title>AnthropicのClaude Desktopにおける脆弱性とGoogle Geminiのセキュリティ強化 12-28</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-21-ai-news-2.html</guid>
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
       <description>米上院で新たな半導体チップ輸出規制が可決されました。この動きは国際的なテクノロジー貿易に多大な影響を与えることが予想されます。あわせてHacker Newsで議論されている2027年に向けた技術や社会への予測についても紹介します。</description>
-    </item>
-    <item>
-      <title>AnthropicのClaudeとAI安全性の境界：規制か、戦略的優位性か 12-20</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-20-ai-news-2.html</guid>
-      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Anthropic社のClaudeにおけるAI安全性の境界線を考察します。Opus 5.5が生物学コードを拒否する事例や新ライセンスMITNCの登場を通じ、厳格なガードレールが安全性か戦略的優位性かを分析します。</description>
     </item>
   </channel>
 </rss>
