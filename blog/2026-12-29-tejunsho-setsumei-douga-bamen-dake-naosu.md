@@ -31,6 +31,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 ![できあがった動画の4つの場面。見出しと要点、字幕が出る](https://exbridge.jp/vibeblog/assets/ksetsumei-narabi.png)
 
+[![Kurage のショート動画「社内の同じ説明を、手順書から短い動画にする」。店の調理場で、スマホの動画を見る従業員を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/379a668890b18e24.jpg)](https://kurage.exbridge.jp/kuragev.php?id=379a668890b18e24#ref=vibeblog-setsumei-douga)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## 台本は、文字だけ
 
 1つの場面は、4種類の行でできています。
