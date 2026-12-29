@@ -4,7 +4,7 @@ emoji: "📘"
 type: "tech"
 topics: ["sculta", "電子書籍", "oss", "cad", "mcp"]
 description: "部品の形を文章で書いて3Dにするオープンソースの AI CAD「Sculta」を、Claude Code に日本語で頼んで使い、社内の CAD で開ける STEP にするまでを書いた電子書籍『Sculta 入門』の紹介です。面取りを穴のあとにすると STEP が平面1,264枚に崩れる実測、日本語の刻印の入れ方、AI が書ける場所を作業フォルダに閉じる設定を、v0.4.6 で確かめた範囲で書いています。"
-seo_title: "Sculta 入門｜AI CAD で部品の3Dと STEP を作る使い方"
+seo_title: "Sculta の使い方｜AIに日本語で頼む3D CAD・STEP書き出し"
 head_keyword: "sculta 入門"
 og_stat: "Sculta 入門"
 og_stat_label: "CAD で穴径を測れる STEP の決まり"

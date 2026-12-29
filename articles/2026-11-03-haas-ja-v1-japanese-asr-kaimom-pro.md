@@ -4,7 +4,7 @@ emoji: "🎧"
 type: "tech"
 topics: ["haas", "文字起こし", "音声認識", "議事録", "oss"]
 description: "2026年10月に公開された日本語の文字起こしAI「Haas-ja-v1.0」（Apache 2.0）を解説します。公開モデルで最も低い文字誤り率6.12%、Whisper large-v3の15〜17倍の速さという公表値、使い方、NVIDIAのGPUが必須などの弱点、当社のAI議事録システムに組み込む Kurage AI MOM Pro（Haas版）の計画までまとめました。"
-seo_title: "文字起こしAI Haas-ja-v1.0とは｜精度・使い方と弱点"
+seo_title: "Haas-ja-v1.0の使い方｜日本語の文字起こしAIの精度と弱点"
 head_keyword: "Haas-ja-v1.0"
 published: true
 title_hatena: "日本語の文字起こしAI「Haas-ja-v1.0」——Whisperより速くて正確な公開モデルを、自社サーバーの議事録に使えるか"

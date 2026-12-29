@@ -4,7 +4,7 @@ emoji: "🔩"
 type: "tech"
 topics: ["sculta", "cad", "3d", "mcp", "oss"]
 description: "AI に3Dの部品を作らせるオープンソース Sculta（v0.4.6）を、町工場でよく作る部品10個で確かめた記録です。STEP の穴が本物の円筒になる条件（面取りの順番）、日本語の文字が使えないことと書体から作る方法、AI から使う窓口が作業フォルダの外にも書けること、ローカルの AI（gemma4）に日本語で頼んだ結果をまとめました。"
-seo_title: "AI CAD の Sculta を日本語で使う｜STEP・日本語の刻印・AI への頼み方"
+seo_title: "Sculta を日本語で使う｜AI CAD の STEP・日本語の刻印を実測"
 head_keyword: "AI CAD"
 og_stat: "AI CAD"
 og_stat_label: "Sculta で部品の3Dと STEP を作る"
