@@ -24,7 +24,11 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事は、その「お礼」を数える台帳をどう作ったかの記録です。
 
-![Kurage Mind On Demand の応募のページ。「みんなで作る電子書籍、みんなで稼ぐ電子書籍。」のコピー、進み方の6つの番号、読みたい本・知りたいこと・お名前・メールアドレスの入力欄が並んでいる](assets/mind-ondemand-oubo.png)
+![Kurage Mind On Demand の応募のページ。「みんなで作る電子書籍、みんなで稼ぐ電子書籍。」のコピー、応募するボタン、クラゲが開いた本から光が輪になった人たちへ広がる挿絵、3つの特長のカード、税別価格の50%を応募した方へ渡す説明が並んでいる](assets/mind-ondemand-oubo.png)
+
+[![Kurage のショート動画「読みたい本を応募すると本になる」。机でカードに読みたい本を書く人の場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/2f402ef145312413.jpg)](https://kurage.exbridge.jp/kuragev.php?id=2f402ef145312413#ref=vibeblog-ondemand)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 何をもらって、何を渡すのか
 
