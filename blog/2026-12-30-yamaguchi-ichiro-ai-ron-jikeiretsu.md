@@ -26,6 +26,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 なお、この記事はサカナクション・山口一郎さん・所属のレコード会社とは関係がなく、取材もしていません。
 
+1分ほどのショート動画でも紹介しています（画像を押すと再生のページが開きます）。
+
+[![Kurage のショート動画「山口一郎さんのAI論を日付順に読む｜5月の取材・9月のラジオ・12月のX」](https://kurage.exbridge.jp/thumbs/10005eb6ff114087.jpg)](https://kurage.exbridge.jp/kuragev.php?id=10005eb6ff114087#ref=vibeblog-sakana2)
+
 ## AIについて話した日の一覧
 
 | 日付 | 場所 | 話したこと |
@@ -180,3 +184,4 @@ AIが進化していく過程で、自分の考え方も変わっていくと思
 
 - [電子書籍『サカナクションとAI音楽 ― 山口一郎が語った「共存」と、音楽業界の生成AI』](https://www.exdirect.net/mind/sakanaction-ai#ref=vibeblog-sakana2)
 - [1本目の記事：9本の投稿を一字一句で確かめた方法と、手元で動かす作曲AI](https://exbridge.jp/vibeblog/2026-12-22-sakanaction-yamaguchi-ai-ongaku-kyouzon.html)
+- [9本を1本ずつやさしく読む（X-Directブログ）](https://www.exdirect.net/guide/yamaguchi-ichiro-ai-9hon-yomu#ref=vibeblog-sakana2)
