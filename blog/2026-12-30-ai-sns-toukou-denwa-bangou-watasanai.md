@@ -28,6 +28,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事は、それを直した記録です。例の会社と出来事は、すべて架空です。
 
+[![Kurage のショート動画「AIのSNS投稿が全部電話番号で終わった」。工務店の作業机で、スマートフォンを見ながらノートに書く人の場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/8ce7557cbbb36d2b.jpg)](https://kurage.exbridge.jp/kuragev.php?id=8ce7557cbbb36d2b#ref=vibeblog-ksnsdraft)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## 電話番号は、私が渡していた
 
 AIに送っていた材料は、こうでした。
