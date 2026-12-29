@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [Ansibleの公式レジストリへの大規模な侵害と、SECによる暗号資産のトークン化構想 12-29](2026-12-29-ai-news-3.html)
 - [SECの提案で変わる資産運用：暗号資産とトークン化資産が証券口座へ統合へ 12-29](2026-12-29-ai-news-2.html)
 - [OR-Tools（CP-SAT）で工程管理・生産スケジューラを作る｜段取り替え・代わりの機械・人と金型・交替勤務を式にする](2026-12-29-or-tools-cp-sat-koutei-kanri-scheduler.html)
 - [frePPLe で工程管理・生産スケジューラを作る｜オープンソースの生産計画を API でつないで材料の手配まで出す](2026-12-29-frepple-koutei-kanri-seisan-scheduler.html)
