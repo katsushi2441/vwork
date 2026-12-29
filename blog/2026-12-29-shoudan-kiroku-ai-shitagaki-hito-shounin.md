@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 この記事では、商談管理システム Kurage Deal Desk（ソースコードを公開しています）で、AIに任せる所と、任せない所をどう分けたかを書きます。PHP 8 と SQLite だけで動くシステムです。例に出てくる会社は、すべて架空です。
 
+[![Kurage のショート動画「だれに何を売るかを1枚に決めてから始める法人営業」。町工場の打ち合わせの机で、部品を手に話を聞く人を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/e30c9a07193866f9.jpg)](https://kurage.exbridge.jp/kuragev.php?id=e30c9a07193866f9#ref=vibeblog-shoudan-kiroku)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## 全体の流れ
 
 1. 打ち合わせのメモや、AIへの相談の会話を渡す
