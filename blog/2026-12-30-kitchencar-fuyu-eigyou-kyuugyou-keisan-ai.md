@@ -11,8 +11,8 @@ date: 2026-12-30
 layout: default
 permalink: /blog/2026-12-30-kitchencar-fuyu-eigyou-kyuugyou-keisan-ai.html
 pickup: [業務システムの事例]
-og_stat: "キッチンカー 冬の営業と休業"
-og_stat_label: "月ごとに、数で比べる"
+og_stat: "キッチンカーの冬"
+og_stat_label: "営業と休業を、数で比べる"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
 
