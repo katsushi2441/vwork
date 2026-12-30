@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [Zcashの量子耐性強化とGoogleのAIデータ流出、そしてNVIDIAの戦略的投資 12-30](2026-12-30-ai-news-3.html)
 - [Zcashの量子耐性強化とGoogleのAIデータ流出、そしてXPengのロボット事業への野心 12-30](2026-12-30-ai-news-2.html)
 - [GoogleのGemini 4でコード流出：AI開発における知的財産の脆弱性 12-30](2026-12-30-ai-news.html)
 - [Claudeで読む：OpenRouterの検閲なしモデル提供とDeepSeekエンジニアの視点から見るAIの動向 12-29](2026-12-29-ai-news-4.html)
