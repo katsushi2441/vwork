@@ -29,6 +29,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 ところが、同じ画面にこう出ます。「この数では、たまたまかもしれません。言い切れません。」
 
+[![Kurage のショート動画「LPを直して1.8倍、でも「たまたま」かも」。夕方の菓子店の奥で、店の人がノートパソコンを見て喜んだあと、考え込む場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/306a4ca9ec9424cd.jpg)](https://kurage.exbridge.jp/kuragev.php?id=306a4ca9ec9424cd#ref=vibeblog-kshouhinpage)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## 同じページを、2回見せてみる
 
 本当にそうなのか、計算で確かめました。
