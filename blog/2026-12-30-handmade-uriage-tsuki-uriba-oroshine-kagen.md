@@ -11,7 +11,7 @@ date: 2026-12-30
 layout: default
 permalink: /blog/2026-12-30-handmade-uriage-tsuki-uriba-oroshine-kagen.html
 pickup: [業務システムの事例]
-og_stat: "ハンドメイドの卸値と掛け率"
+og_stat: "ハンドメイドの卸値"
 og_stat_label: "掛け率の前に、下限を出す"
 og_stat_note: "株式会社エクスブリッジ（名古屋）"
 ---
