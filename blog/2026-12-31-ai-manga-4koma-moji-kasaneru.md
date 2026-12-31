@@ -171,12 +171,12 @@ AIが使う入口（MCP）は7つ。決まりを読む、事実を読む、漫�
 
 困りごとの選び方、4コマの役目、人物をそろえる頼み文、使ってよい絵かの確かめ方、載せたあとの差し替えは、電子書籍『AI駆動 商品を伝えるマンガの作り方 ― 事実を1行ずつ書き、1人の困りごとを4コマにし、文字は自分で重ねる』にまとめました。
 
-台本を点検して1枚に組むプログラムの全文、AIへの指示書、ひな形、システムの入れ方を付録に載せています。Claude Code に読ませると、AIが商品のことを1つずつ質問しながら、台本を一緒に作っていきます。いまは下書きの版を、応援してくださった方に読んでいただきながら書き進めています。
+台本を点検して1枚に組むプログラムの全文、AIへの指示書、ひな形、システムの入れ方を付録に載せています。Claude Code に読ませると、AIが商品のことを1つずつ質問しながら、台本を一緒に作っていきます。システムのプログラムは、[GitHub で公開しています](https://github.com/katsushi2441/kcomic)。いまは下書きの版を、応援してくださった方に読んでいただきながら書き進めています。
 
 ## 本と、関連するページ
 
 - [電子書籍『AI駆動 商品を伝えるマンガの作り方』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/shouhin-manga#ref=vibeblog-shouhin-manga)
-- [Kurage Comic](https://kappstore.exbridge.jp/app.php?id=19c8b7fd9349e512#ref=vibeblog-shouhin-manga)・[デモ](https://proto.exbridge.jp/kcomic/)
+- [Kurage Comic](https://kappstore.exbridge.jp/app.php?id=19c8b7fd9349e512#ref=vibeblog-shouhin-manga)・[デモ](https://proto.exbridge.jp/kcomic/)・[ソースコード（GitHub）](https://github.com/katsushi2441/kcomic)
 - [人手不足の会社のための、AIの使い方の入口](https://www.exdirect.net/business/#ref=vibeblog-shouhin-manga)
 
 いまお使いの商品管理や通販のシステムに合わせて作りたい場合は、[業務システムの相談](https://exbridge.jp/contact.php?topic=system&kw=kcomic&ref=vibeblog-shouhin-manga#form)からどうぞ。
