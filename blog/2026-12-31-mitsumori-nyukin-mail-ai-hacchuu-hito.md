@@ -22,7 +22,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 このメールをAIに読ませたら、どうするでしょうか。見積から入金までの案件を追うシステムに Claude Code をつなぎ、架空のメールを3通読ませてみました。その結果と、AIに渡す入口をどう決めたかを書きます。出てくる会社、品、数は、すべて架空です。
 
-<!-- SHORT -->
+[![Kurage のショート動画「見積から入金まで、いまだれの番か」。机で白い札を次の箱へ移す会社員を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/90ee664c6b51563d.jpg)](https://kurage.exbridge.jp/kuragev.php?id=90ee664c6b51563d#ref=vibeblog-mitsumori-nyukin)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 止まるのは、書類と書類の間
 
