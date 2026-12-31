@@ -32,7 +32,7 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、絵と文字を分けて作るシステムにしました。以下、その作りと、台本のほうで見つかった、もっと困ったことを書きます。例の会社と商品は、すべて架空です。
 
-
+<!-- SHORT -->
 
 ## AIに頼むのは、人と場面だけ
 
@@ -174,7 +174,7 @@ AIが使う入口（MCP）は7つ。決まりを読む、事実を読む、漫�
 ## 本と、関連するページ
 
 - [電子書籍『AI駆動 商品を伝えるマンガの作り方』（X-Direct Kurage Mind）](https://www.exdirect.net/mind/shouhin-manga#ref=vibeblog-shouhin-manga)
-- [Kurage Comic](https://kappstore.exbridge.jp/app.php?id=19c8b7fd9349e512#ref=vibeblog-shouhin-manga)・[デモ](https://proto.exbridge.jp/kcomic/)・[ソースコード（GitHub）](https://github.com/katsushi2441/kcomic)
+- [Kurage Comic](https://kappstore.exbridge.jp/app.php?id=19c8b7fd9349e512#ref=vibeblog-shouhin-manga)・[デモ](https://proto.exbridge.jp/kcomic/)
 - [人手不足の会社のための、AIの使い方の入口](https://www.exdirect.net/business/#ref=vibeblog-shouhin-manga)
 
 いまお使いの商品管理や通販のシステムに合わせて作りたい場合は、[業務システムの相談](https://exbridge.jp/contact.php?topic=system&kw=kcomic&ref=vibeblog-shouhin-manga#form)からどうぞ。
