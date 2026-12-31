@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [AnthropicのClaudeにおけるプライバシー懸念：Sift Scienceを介した機密データ収集の疑惑 01-01](2027-01-01-ai-news.html)
 - [NSAが警告するポスト量子暗号への移行と、ビットコインの耐量子性アップデートの動向 12-31](2026-12-31-ai-news-4.html)
 - [NISTの暗号規格移行とBitcoinの量子耐性アップデート：次世代セキュリティへの動き 12-31](2026-12-31-ai-news-3.html)
 - [CoinbaseのSolana預け入れバグとLadybirdのWindows対応など、最新Web3・AI動向まとめ 12-31](2026-12-31-ai-news-2.html)
