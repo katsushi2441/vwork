@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [NISTの暗号規格移行とBitcoinの量子耐性アップデート：次世代セキュリティへの動き 12-31](2026-12-31-ai-news-3.html)
 - [CoinbaseのSolana預け入れバグとLadybirdのWindows対応など、最新Web3・AI動向まとめ 12-31](2026-12-31-ai-news-2.html)
 - [CoinbaseのSolana預け入れバグとBittensorのハッキング被害から見るWeb3セキュリティの課題 12-31](2026-12-31-ai-news.html)
 - [glibcの脆弱性とMeta、XPengによるAI・ロボット戦略の動向 12-30](2026-12-30-ai-news-4.html)
