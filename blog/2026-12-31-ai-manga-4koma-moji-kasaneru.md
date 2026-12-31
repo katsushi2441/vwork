@@ -32,7 +32,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、絵と文字を分けて作るシステムにしました。以下、その作りと、台本のほうで見つかった、もっと困ったことを書きます。例の会社と商品は、すべて架空です。
 
-<!-- SHORT -->
+[![Kurage のショート動画「商品の漫画は、絵より先に事実を書く」。机で白い4枚の紙を並べる店の人を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/43537df1bd9c6a1f.jpg)](https://kurage.exbridge.jp/kuragev.php?id=43537df1bd9c6a1f#ref=vibeblog-shouhin-manga)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## AIに頼むのは、人と場面だけ
 
