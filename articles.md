@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [Anthropicのメール変更不可問題とlocalhostの自動サブドメイン設定術 01-02](2027-01-02-ai-news.html)
 - [River-1-Baseの登場とCodex Desktopにおけるデータプライバシーの問題 01-01](2027-01-01-ai-news-4.html)
 - [River-1-Baseの登場とAIによる数学的発見：次世代モデルが拓く新領域 01-01](2027-01-01-ai-news-3.html)
 - [River-1-Baseの登場とGrok 5への期待、ChatGPTデスクトップ版のプライバシー懸念 01-01](2027-01-01-ai-news-2.html)
