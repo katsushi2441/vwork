@@ -191,7 +191,9 @@ AIは、聞けばもっともらしい答えを返します。だからこそ、
 
 この本は、読者の方から「作って欲しい本」の依頼をいただいて作りました。読みたい本がある方は、Kurage Mind On Demand からお寄せください。
 
-<!-- SHORT -->
+[![Kurage のショート動画「大切にしたいことと、使ったお金を並べて見る」のサムネイル。大きな見出しと、右下に話す Kurage](https://kurage.exbridge.jp/thumbs/7b65fdeb7a68c10f.jpg)](https://kurage.exbridge.jp/kuragev.php?id=7b65fdeb7a68c10f#ref=vibeblog-spiritual-okane)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 本と、関連するページ
 
