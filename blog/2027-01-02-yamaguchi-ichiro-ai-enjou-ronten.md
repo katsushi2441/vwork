@@ -24,6 +24,10 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 どちらの読み方に軍配を上げるかは書きません。批判した人や擁護した人の名前やアカウントも出しません。扱うのは論点と、山口さん本人が書いた原文だけです。なお、この記事はサカナクション・山口一郎さん・所属のレコード会社とは関係がなく、取材もしていません。
 
+1分ほどのショート動画でも紹介しています（画像を押すと再生のページが開きます）。
+
+[![Kurage のショート動画「山口一郎さんのAI発言、批判と擁護を原文で見比べる｜無断学習・悪用・電力・怖さ」](https://kurage.exbridge.jp/thumbs/3743313ef057f657.jpg)](https://kurage.exbridge.jp/kuragev.php?id=3743313ef057f657#ref=vibeblog-sakana3)
+
 ## 何が起きたのか
 
 山口さんが「1.」から「9.」までの番号を付けた投稿を出したのは、日本時間の12月22日8時23分から8時28分にかけてです。8時37分には、1本目を引用する形で「９つに分けて投稿してあります。今のAIについての考えです。」と添えています（[山口一郎さんのXの投稿](https://x.com/SAKANAICHIRO/status/2135157662258254226)）。
@@ -201,6 +205,7 @@ AIを動かすための電力や、データセンターが環境に与える負
 12月22日の9本を番号の順に読み、音楽の生成AIをめぐる訴訟や判決と並べた電子書籍を出しています。無断学習をめぐる訴訟の流れも、本の中で扱っています。
 
 - [電子書籍『サカナクションとAI音楽 ― 山口一郎が語った「共存」と、音楽業界の生成AI』](https://www.exdirect.net/mind/sakanaction-ai#ref=vibeblog-sakana3)
+- [同じ論点を、一般の方向けにやさしく見比べた記事（X-Directブログ）](https://www.exdirect.net/guide/yamaguchi-ichiro-ai-enjou-genbun#ref=vibeblog-sakana3)
 - [山口一郎さんのAI論を時系列で読む（5月の取材・9月のラジオ・12月のX）](https://exbridge.jp/vibeblog/2026-12-30-yamaguchi-ichiro-ai-ron-jikeiretsu.html)
 - [9本の投稿を一字一句で確かめた方法と、手元で動かす作曲AI](https://exbridge.jp/vibeblog/2026-12-22-sakanaction-yamaguchi-ai-ongaku-kyouzon.html)
 - [9本を1本ずつやさしく読む（X-Directブログ）](https://www.exdirect.net/guide/yamaguchi-ichiro-ai-9hon-yomu#ref=vibeblog-sakana3)
