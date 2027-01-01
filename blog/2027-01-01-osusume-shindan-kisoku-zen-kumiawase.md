@@ -24,7 +24,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、結果は店の人が決めた規則だけで出し、AIには下書きと点検を手伝ってもらう形のシステムを作りました。その中身を書きます。出てくる店と商品は、すべて架空です。
 
-<!-- SHORT -->
+[![Kurage のショート動画「おすすめ診断は、点と外すで決める」。お茶の缶を並べる店の人の手元を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/014317eb36c8158a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=014317eb36c8158a#ref=vibeblog-osusume-shindan)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 規則は、点と「外す」の2つだけ
 
