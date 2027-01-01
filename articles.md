@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [River-1-Baseの登場とAIによる数学的発見：次世代モデルが拓く新領域 01-01](2027-01-01-ai-news-3.html)
 - [River-1-Baseの登場とGrok 5への期待、ChatGPTデスクトップ版のプライバシー懸念 01-01](2027-01-01-ai-news-2.html)
 - [AnthropicのClaudeにおけるプライバシー懸念：Sift Scienceを介した機密データ収集の疑惑 01-01](2027-01-01-ai-news.html)
 - [NSAが警告するポスト量子暗号への移行と、ビットコインの耐量子性アップデートの動向 12-31](2026-12-31-ai-news-4.html)
