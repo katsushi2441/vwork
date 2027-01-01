@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:35:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:51:36 +0000</lastBuildDate>
     <item>
       <title>Anthropicのメール変更不可問題とlocalhostの自動サブドメイン設定術 01-02</title>
       <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news.html</guid>
       <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
       <description>Anthropicで登録メールアドレスの変更ができない問題と、そのUX上の課題について解説します。また、ローカル開発環境においてlocalhostのサブドメインを自動的に構成するための高度なネットワーク設計手法についても紹介します。</description>
+    </item>
+    <item>
+      <title>TRELLIS.3の登場とソフトウェア需要の再定義、そして暗号資産規制の動向 01-02</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news-2.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news-2.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <description>最新の3DモデリングツールTRELLIS.3の登場と、AI時代のソフトウェア開発における需要定義の重要性を考察します。また、米上院銀行委員会による暗号資産規制の動向が仮想通貨エコシステムに与える影響についても分析します。</description>
     </item>
     <item>
       <title>River-1-Baseの登場とGrok 5への期待、ChatGPTデスクトップ版のプライバシー懸念 01-01</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-2.html</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
       <description>AnthropicでAIエージェントが主導権を握る体制への移行や、Cloudflareが報告したAI悪用によるサイバー攻撃依頼の3,000%急増など、最新のAI動向とセキュリティリスクを解説します。</description>
-    </item>
-    <item>
-      <title>Sam Altmanが提言する新連邦機関とPalo Alto NetworksによるAIセキュリティ強化の動向 12-24</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-3.html</guid>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Sam Altman氏がAI安全性のための新連邦機関設立を提言したほか、Palo Alto NetworksによるTerra Security買収など最新の動向を解説します。また、Cloudflareの報告にあるサイバー攻撃3,000%急増の現状も紹介します。</description>
     </item>
   </channel>
 </rss>
