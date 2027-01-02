@@ -22,7 +22,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、**仕事がどの工程で、なぜ止まっているかを数で出し、直す所を1つに決める**ためのシステムを作りました。名前は Kurage 詰まり点検です。この記事では、計算の中身と、作りながら決めたことを書きます。出てくる「くらげ商会」は架空の会社で、件も時刻もすべて作ったものです。
 
-<!-- SHORT -->
+[![みんな忙しいのに、仕事が進まない](https://kurage.exbridge.jp/thumbs/6d7aace4bbdbcf21.jpg)](https://kurage.exbridge.jp/kuragev.php?id=6d7aace4bbdbcf21#ref=vibeblog-shigoto-no-tsumari)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 付けるのは、時刻を3つ
 
