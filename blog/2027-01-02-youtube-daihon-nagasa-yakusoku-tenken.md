@@ -24,7 +24,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、台本を撮る前に点検するシステムを作りました。文章のうまさは見ません。**数えられることと、つながっているかどうかだけ**を見ます。その中身を書きます。出てくる表具店と台本は、すべて架空です。
 
-<!-- SHORT -->
+[![Kurage のショート動画「会社のYouTubeは、撮る前に台本を点検する」。作業台で紙を扱う手もとを背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/8c5bd8c694b512a3.jpg)](https://kurage.exbridge.jp/kuragev.php?id=8c5bd8c694b512a3#ref=vibeblog-kaisha-youtube)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 長さは、声に出す字だけを数える
 
