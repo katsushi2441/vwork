@@ -22,6 +22,10 @@ published: true
 
 もとの Kurage のニュース動画は[こちら](https://kurage.exbridge.jp/kuragev.php?id=79363cab227742d4#ref=vibeblog-gptada)です。
 
+[![Kurage のショート動画「GPT-Ada とは」。金色の光がもれる少しだけ開いた重い扉を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/b5bbe357e359595a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=b5bbe357e359595a#ref=vibeblog-gptada)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## GPT-Ada とは
 
 GPT-Ada は、OpenAI が新しく始めた「Voyager」という仕組みで、最初に出したモデルです。OpenAI の発表では、Voyager は「企業と研究機関を AI の最前線に近づける新しいプログラム」と書かれていて、選ばれた少数の協力企業が、まだ一般に出していない力を先に使い、OpenAI と一緒に新しい使い方を作る、という形です。

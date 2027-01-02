@@ -22,6 +22,10 @@ Kurage のニュース動画で「Qwen4-35B-A3B」の名前を出したところ
 
 もとの Kurage のニュース動画は[こちら](https://kurage.exbridge.jp/kuragev.php?id=d07b0625123341b3#ref=vibeblog-qwen4)です。
 
+[![Kurage のショート動画「Qwen4 35B A3B とは」。暗い部屋のワークステーションの中で一部の光だけが点く場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/4ccf6802b36f176a.jpg)](https://kurage.exbridge.jp/kuragev.php?id=4ccf6802b36f176a#ref=vibeblog-qwen4)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## Qwen4-35B-A3B とは
 
 Qwen4-35B-A3B は、Alibaba の Qwen チームが作った Qwen 4 の最初のモデルで、Hugging Face のブログでは「ネイティブにマルチモーダルな Mixture-of-Experts（MoE）モデル」と紹介されています。入力には文章のほか画像と動画を渡せて、返ってくるのは文章です。ライセンスは Apache-2.0 で、重みは Hugging Face からそのまま落とせます。

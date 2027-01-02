@@ -22,6 +22,10 @@ published: true
 
 もとの Kurage の動画は[こちら](https://kurage.exbridge.jp/kuragev.php?id=1f4707aab21740a2#ref=vibeblog-airllm)です。
 
+[![Kurage のショート動画「AirLLM とは」。積み重ねたガラスの板を1枚ずつ光が通る場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/3356731dd3bb3e5d.jpg)](https://kurage.exbridge.jp/kuragev.php?id=3356731dd3bb3e5d#ref=vibeblog-airllm)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## AirLLM とは
 
 AirLLM は、推論のときに使うメモリを大きく減らし、70B（700億パラメータ）級の言語モデルを、4GB の GPU 1枚でも動かせるようにする、という Python のライブラリです。ライセンスは Apache-2.0 で、`pip install airllm` で入ります。

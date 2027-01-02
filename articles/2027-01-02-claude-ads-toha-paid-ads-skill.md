@@ -20,6 +20,10 @@ published: true
 
 この記事では、その中でいちばん多く使われている [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) を中心に、GitHub の公式の説明から中身を整理し、最後に同じ名前の別のものとの違いを書きます。当社ではまだ、このスキルを実際の広告アカウントにつないで試していません。
 
+[![Kurage のショート動画「claude-ads とは」。夜の机の上の紙を光が1枚ずつ照らす場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/f38aae810569dd85.jpg)](https://kurage.exbridge.jp/kuragev.php?id=f38aae810569dd85#ref=vibeblog-claudeads)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## claude-ads とは
 
 claude-ads は、Claude Code、Codex、claude.ai など、エージェントのスキルを読み込める環境で使う、有料広告の運用のためのスキル（プラグイン）です。広告アカウントから書き出したデータや API のデータを渡すと、無駄な出費、予算の配分、広告費に対する売上の割合などを、決まった手順で点検します。ライセンスは MIT です。

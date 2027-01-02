@@ -22,6 +22,10 @@ published: true
 
 もとの Kurage のニュース動画は[こちら](https://kurage.exbridge.jp/kuragev.php?id=4f09d45b59784a12#ref=vibeblog-museai)です。
 
+[![Kurage のショート動画「Muse AI とは」。夕方の台所で2つの光の玉が糸を行き来させる場面を背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/0b3286e4626126e3.jpg)](https://kurage.exbridge.jp/kuragev.php?id=0b3286e4626126e3#ref=vibeblog-museai)
+
+1分弱のショート動画でも、要点を紹介しています。
+
 ## Muse とは
 
 Muse は、Meta が2026年9月8日に発表した、個人向けの AI エージェントです。Meta の[発表](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)では、Muse は質問に答えるだけでなく、実際に仕事をする、と書かれています。メールを送る、旅行を予約する、目標を計画に分ける、アプリを閉じたあとも作業を続ける、一度話したことを覚えておいて、頼まれる前に提案する、といったことです。
