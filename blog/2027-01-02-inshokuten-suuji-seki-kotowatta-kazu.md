@@ -24,7 +24,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、**どこで止まっているかを見分けて、直す所を1つに決める**ためのシステムを作りました。名前は Kurage お店の数字です。この記事では、計算の中身と、作りながら決めたことを書きます。出てくる「くらげ食堂」は架空の店で、24席、10卓。数もすべて作ったものです。
 
-<!-- SHORT -->
+[![満席なのに、残らない](https://kurage.exbridge.jp/thumbs/4401b0bb25cfc4c0.jpg)](https://kurage.exbridge.jp/kuragev.php?id=4401b0bb25cfc4c0#ref=vibeblog-inshokuten-suuji)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 断った人数だけでは、分からない
 
