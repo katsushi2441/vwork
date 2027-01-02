@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [Stewart Brandで読む：未来思想の巨星、スチュアート・ブランド氏の逝去とテクノロジー文化への遺産 01-03](2027-01-03-ai-news.html)
 - [Qwen4 35B A3B とは｜総35B・動くのは約3Bの MoE、100万トークンと画像・動画の入力、手元で動かす方法](2027-01-02-qwen4-35b-a3b-toha-moe-gguf.html)
 - [GPT-Ada とは｜OpenAI が Voyager で協力企業だけに出した未公開のモデルと、昔の ada との違い](2027-01-02-gpt-ada-toha-openai-voyager.html)
 - [AirLLM とは｜4GBの GPU で70Bの LLM を動かす仕組みは「1層ずつ読み込む」こと、速さと引き換えにするもの](2027-01-02-airllm-toha-4gb-gpu-layer-load.html)

@@ -6,7 +6,14 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 02 Jan 2027 11:26:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:38:24 +0000</lastBuildDate>
+    <item>
+      <title>Stewart Brandで読む：未来思想の巨星、スチュアート・ブランド氏の逝去とテクノロジー文化への遺産 01-03</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2027-01-03-ai-news.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2027-01-03-ai-news.html</guid>
+      <pubDate>Sun, 03 Jan 2027 09:00:00 +0000</pubDate>
+      <description>未来学者でテクノロジー評論家であるスチュアート・ブランド氏の逝去を受け、彼が技術思想や文化に残した功績を振り返ります。AIやWeb3を含む現代のテクノロジーに対する思考への影響について、コミュニティでの議論をまとめました。</description>
+    </item>
     <item>
       <title>AirLLM とは｜4GBの GPU で70Bの LLM を動かす仕組みは「1層ずつ読み込む」こと、速さと引き換えにするもの</title>
       <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-airllm-toha-4gb-gpu-layer-load.html</link>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news.html</guid>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
       <description>Coinbaseで預け入れ処理のバグにより8,000万ドル以上の資金流出が発生したニュースや、AIエージェントOpusの自律性に関する課題、SECによる暗号資産と伝統的金融の統合加速など最新動向を解説します。</description>
-    </item>
-    <item>
-      <title>Anthropicの動向とビットコイン先駆者による10億ドルのプライベートAI企業「Venice」の衝撃 12-26</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news-4.html</guid>
-      <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
-      <description>ビットコイン先駆者のErik Voorhees氏が設立した10億ドル規模のプライベートAI企業「Venice」の内幕や、Anthropicの動向、Freenet 1.0のリリースなど最新の技術ニュースを要約します。</description>
     </item>
   </channel>
 </rss>
