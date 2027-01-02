@@ -24,7 +24,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、公開の前に抜けを見つけることを中心にした講座のシステムを作りました。その中身を書きます。出てくる教室、講座、受講者の数は、すべて架空です。
 
-<!-- SHORT -->
+[![Kurage のショート動画「オンライン講座は、教え忘れを表で見つける」。粘土の器づくりの教室の手もとを背景に、大きな見出しと、右下に話す Kurage のサムネイル](https://kurage.exbridge.jp/thumbs/91bc63aafff5ee12.jpg)](https://kurage.exbridge.jp/kuragev.php?id=91bc63aafff5ee12#ref=vibeblog-online-kouza)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## できるようになることに、番号を付ける
 
