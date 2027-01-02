@@ -20,6 +20,11 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [Qwen4 35B A3B とは｜総35B・動くのは約3Bの MoE、100万トークンと画像・動画の入力、手元で動かす方法](2027-01-02-qwen4-35b-a3b-toha-moe-gguf.html)
+- [GPT-Ada とは｜OpenAI が Voyager で協力企業だけに出した未公開のモデルと、昔の ada との違い](2027-01-02-gpt-ada-toha-openai-voyager.html)
+- [AirLLM とは｜4GBの GPU で70Bの LLM を動かす仕組みは「1層ずつ読み込む」こと、速さと引き換えにするもの](2027-01-02-airllm-toha-4gb-gpu-layer-load.html)
+- [Muse AI とは｜Meta の個人の AI エージェント Muse と、Muse 同士で予定を決める Muse Network](2027-01-02-muse-ai-toha-meta-muse-network.html)
+- [claude-ads とは｜Claude Code で広告アカウントを監査するスキル、既定は読むだけで変更は承認のあと](2027-01-02-claude-ads-toha-paid-ads-skill.html)
 - [TheとAsk HNで読む：AIベンダーロックインの回避策と2026年の「ツールループ」予測：LLM活用の最前線 01-02](2027-01-02-ai-news-4.html)
 - [Theで読む：AIベンダーロックインの回避戦略と、Simon Willisonが予測する2026年のLLM進化 01-02](2027-01-02-ai-news-3.html)
 - [TRELLIS.3の登場とソフトウェア需要の再定義、そして暗号資産規制の動向 01-02](2027-01-02-ai-news-2.html)

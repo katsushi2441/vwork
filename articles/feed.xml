@@ -6,13 +6,34 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:25:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:26:10 +0000</lastBuildDate>
+    <item>
+      <title>AirLLM とは｜4GBの GPU で70Bの LLM を動かす仕組みは「1層ずつ読み込む」こと、速さと引き換えにするもの</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-airllm-toha-4gb-gpu-layer-load.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-airllm-toha-4gb-gpu-layer-load.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <description>AirLLM は、4GB ほどの小さな GPU でも70B級の大規模言語モデルを動かせるようにする Apache-2.0 のオープンソースの Python ライブラリです。モデルを層ごとに分けて1層ずつ GPU に載せる仕組み、4bit・8bit の圧縮、対応するモデルと Mac での制限、入れ方と最小のコード、そして速さとディスクの容量で何を引き換えにするのかを、GitHub の公式の説明から整理しました。</description>
+    </item>
+    <item>
+      <title>GPT-Ada とは｜OpenAI が Voyager で協力企業だけに出した未公開のモデルと、昔の ada との違い</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-gpt-ada-toha-openai-voyager.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-gpt-ada-toha-openai-voyager.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <description>GPT-Ada は、OpenAI が2026年12月に始めた協力企業向けの Voyager で、最初に出したまだ一般には公開していないモデルです。誰が、どこから使えるのか、OpenAI が発表した半導体の設計や GDPx の数字、安全性の評価の書き方、報道が指摘した点、そして2024年に終わった昔の ada や Ada という会社との違いを、OpenAI の公式の発表から整理しました。</description>
+    </item>
     <item>
       <title>Anthropicのメール変更不可問題とlocalhostの自動サブドメイン設定術 01-02</title>
       <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news.html</guid>
       <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
       <description>Anthropicで登録メールアドレスの変更ができない問題と、そのUX上の課題について解説します。また、ローカル開発環境においてlocalhostのサブドメインを自動的に構成するための高度なネットワーク設計手法についても紹介します。</description>
+    </item>
+    <item>
+      <title>claude-ads とは｜Claude Code で広告アカウントを監査するスキル、既定は読むだけで変更は承認のあと</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-claude-ads-toha-paid-ads-skill.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-claude-ads-toha-paid-ads-skill.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <description>claude-ads は、Claude Code などで Google 広告や Meta 広告のアカウントを監査する MIT ライセンスのオープンソースのスキルです。12の広告の場を3段に分けて扱う考え方、/ads audit などのコマンド、入れ方、既定では読むだけで、変更には承認や元に戻す道が要る作り、v3.0.0 で paid-ads に名前が変わった点、同じ名前の別のリポジトリや Anthropic の「Claude に広告は入れない」という話との違いを、GitHub の公式の説明から整理しました。</description>
     </item>
     <item>
       <title>Theで読む：AIベンダーロックインの回避戦略と、Simon Willisonが予測する2026年のLLM進化 01-02</title>
@@ -34,6 +55,20 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news-4.html</guid>
       <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
       <description>AIベンダーロックインを回避するための戦略やツールについて解説します。2026年にはLLMが複数のツールをループさせる「Tool Use」の時代になると予測される中、実用的な評価の重要性や暗号資産規制の動向についても網羅しています。</description>
+    </item>
+    <item>
+      <title>Qwen4 35B A3B とは｜総35B・動くのは約3Bの MoE、100万トークンと画像・動画の入力、手元で動かす方法</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-qwen4-35b-a3b-toha-moe-gguf.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-qwen4-35b-a3b-toha-moe-gguf.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <description>Qwen4-35B-A3B は、Alibaba の Qwen チームが2026年12月に Apache-2.0 で公開した、画像と動画も読める MoE 型の言語モデルです。名前の 35B と A3B の意味、256個の専門家のうち1トークンで動く数、100万トークンの文脈、思考の深さの指定、vLLM・SGLang・llama.cpp で動かすときのコマンドと GGUF の大きさを、Hugging Face の公式の記事とモデルカードから整理しました。</description>
+    </item>
+    <item>
+      <title>Muse AI とは｜Meta の個人の AI エージェント Muse と、Muse 同士で予定を決める Muse Network</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-muse-ai-toha-meta-muse-network.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-muse-ai-toha-meta-muse-network.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <description>Muse は、Meta が2026年9月に米国で始めた個人向けの AI エージェントで、中では Meta Superintelligence Labs のモデル Muse Spark が動いています。12月に始まった Muse Network は、信頼する相手の Muse と直接やりとりして、予定の調整や連絡を代わりにする仕組みです。何ができるのか、送る前に確かめる仕組み、日本での扱い、同じ名前の別の AI との違いを、Meta の公式の発表から整理しました。</description>
     </item>
     <item>
       <title>River-1-Baseの登場とGrok 5への期待、ChatGPTデスクトップ版のプライバシー懸念 01-01</title>
@@ -251,41 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-26-ai-news-4.html</guid>
       <pubDate>Sat, 26 Dec 2026 09:00:00 +0000</pubDate>
       <description>ビットコイン先駆者のErik Voorhees氏が設立した10億ドル規模のプライベートAI企業「Venice」の内幕や、Anthropicの動向、Freenet 1.0のリリースなど最新の技術ニュースを要約します。</description>
-    </item>
-    <item>
-      <title>anacronのバックドア発見とdbshare.townによるSQLiteデータベース共有の新手法 12-25</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-3.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-3.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Linuxシステムに影響を与えるanacronのバックドア発見と、dbshare.townを用いたSQLiteデータベース共有の新手法を解説します。2025年12月以降に遡る脆弱性の影響範囲や、サーバーレスでのデータ公開方法について紹介します。</description>
-    </item>
-    <item>
-      <title>Sveltia CMS を日本語のサイトで使う｜日付が1日ずれる原因と直し方・GitHub ログインの中継・Decap CMS からの移行を実測</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-sveltia-cms-nihongo-dounyu-kit.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-sveltia-cms-nihongo-dounyu-kit.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Netlify CMS・Decap CMS の後継にあたるオープンソース Sveltia CMS（5.22.0）を、日本語のサイトで使えるかを確かめた記録です。画面は初めから日本語。ただし朝の記事はファイル名が前日に、夜の記事は公開ページで翌日になります。原因と設定、GitHub ログインの中継を PHP で置く方法、Decap CMS の記事を開いたときの差分をまとめました。</description>
-    </item>
-    <item>
-      <title>Jensen Huangが語るNVIDIAの戦略転換とMetaスマートグラスへの規制動向 12-25</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
-      <description>NVIDIAのジェンスン・ファンCEOが、ハードウェア販売から最先端AIモデル企業への戦略転換を発表しました。また、オランダではプライバシー侵害を懸念しMeta社のスマートグラス販売禁止判決が出るなど、最新技術の規制動向も解説します。</description>
-    </item>
-    <item>
-      <title>AnthropicのOpusにおけるデータ整合性の問題と中国によるビットコイン採掘規制の動向 12-25</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-4.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-4.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
-      <description>AnthropicのOpusモデルからタンパク質配列が消失するデータ整合性の問題や、中国によるビットコイン採掘機器の製造・販売禁止などの規制動向を解説します。dbshare.townでのSQLite共有イベントについても紹介します。</description>
-    </item>
-    <item>
-      <title>ArmアーキテクチャとAMD RDNA3 GPUで実現する「Hackintosh」の衝撃 12-25</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-2.html</guid>
-      <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
-      <description>ArmアーキテクチャとAMD RDNA3 GPU、さらにMetalドライバを組み合わせたHackintoshの構築に成功した事例を紹介します。Appleハードウェアのエミュレーションにおける最新技術や動向について詳しく解説します。</description>
     </item>
   </channel>
 </rss>
