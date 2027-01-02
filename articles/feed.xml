@@ -6,7 +6,7 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Sat, 02 Jan 2027 04:14:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:25:14 +0000</lastBuildDate>
     <item>
       <title>Anthropicのメール変更不可問題とlocalhostの自動サブドメイン設定術 01-02</title>
       <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news.html</link>
@@ -27,6 +27,13 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news-2.html</guid>
       <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
       <description>最新の3DモデリングツールTRELLIS.3の登場と、AI時代のソフトウェア開発における需要定義の重要性を考察します。また、米上院銀行委員会による暗号資産規制の動向が仮想通貨エコシステムに与える影響についても分析します。</description>
+    </item>
+    <item>
+      <title>TheとAsk HNで読む：AIベンダーロックインの回避策と2026年の「ツールループ」予測：LLM活用の最前線 01-02</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news-4.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news-4.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <description>AIベンダーロックインを回避するための戦略やツールについて解説します。2026年にはLLMが複数のツールをループさせる「Tool Use」の時代になると予測される中、実用的な評価の重要性や暗号資産規制の動向についても網羅しています。</description>
     </item>
     <item>
       <title>River-1-Baseの登場とGrok 5への期待、ChatGPTデスクトップ版のプライバシー懸念 01-01</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-25-ai-news-2.html</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
       <description>ArmアーキテクチャとAMD RDNA3 GPU、さらにMetalドライバを組み合わせたHackintoshの構築に成功した事例を紹介します。Appleハードウェアのエミュレーションにおける最新技術や動向について詳しく解説します。</description>
-    </item>
-    <item>
-      <title>Hacker Newsの隠れた機能を解明する：高度なデータ抽出のための技術的アプローチ 12-24</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news.html</guid>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-      <description>Hacker Newsの未ドキュメントな隠れた機能を網羅したリポジトリを紹介します。公式には公開されていない難解な挙動や高度なデータ抽出のための技術的アプローチを解説しており、開発者にとって非常に有用な資料です。</description>
     </item>
   </channel>
 </rss>
