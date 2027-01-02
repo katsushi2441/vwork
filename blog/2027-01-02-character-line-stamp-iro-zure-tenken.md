@@ -24,7 +24,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 目で見て迷うくらいなら、数で測ろうと思いました。この記事では、AIに6枚かかせて測った結果と、そのあとに作った点検のしくみを書きます。出てくる園芸店と、じょうろのキャラクターは架空です。
 
-<!-- SHORT -->
+[![会社のキャラクター、同じ緑のはずが6枚とも違った](https://kurage.exbridge.jp/thumbs/0567181980eda8dd.jpg)](https://kurage.exbridge.jp/kuragev.php?id=0567181980eda8dd#ref=vibeblog-character-line-stamp)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 同じ頼み方で、6枚
 
