@@ -6,13 +6,20 @@
     <description>OSSの日本語化・本家貢献・セルフホストの技術解説。</description>
     <atom:link href="https://katsushi2441.github.io/vwork/articles/feed.xml" rel="self" type="application/rss+xml"/>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:51:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:14:32 +0000</lastBuildDate>
     <item>
       <title>Anthropicのメール変更不可問題とlocalhostの自動サブドメイン設定術 01-02</title>
       <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news.html</link>
       <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news.html</guid>
       <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
       <description>Anthropicで登録メールアドレスの変更ができない問題と、そのUX上の課題について解説します。また、ローカル開発環境においてlocalhostのサブドメインを自動的に構成するための高度なネットワーク設計手法についても紹介します。</description>
+    </item>
+    <item>
+      <title>Theで読む：AIベンダーロックインの回避戦略と、Simon Willisonが予測する2026年のLLM進化 01-02</title>
+      <link>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news-3.html</link>
+      <guid>https://katsushi2441.github.io/vwork/articles/2027-01-02-ai-news-3.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:00:00 +0000</pubDate>
+      <description>AI開発におけるベンダーロックインを回避するための戦略やセルフホスティングの重要性を解説します。また、Simon Willison氏が予測する2026年のLLM進化や、米上院銀行委員会による暗号資産への規制動向についても分析します。</description>
     </item>
     <item>
       <title>TRELLIS.3の登場とソフトウェア需要の再定義、そして暗号資産規制の動向 01-02</title>
@@ -279,13 +286,6 @@
       <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news.html</guid>
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
       <description>Hacker Newsの未ドキュメントな隠れた機能を網羅したリポジトリを紹介します。公式には公開されていない難解な挙動や高度なデータ抽出のための技術的アプローチを解説しており、開発者にとって非常に有用な資料です。</description>
-    </item>
-    <item>
-      <title>AnthropicのAIエージェント化とCloudflareが警鐘を鳴らすAIハッキングの急増 12-24</title>
-      <link>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-2.html</link>
-      <guid>https://katsushi2441.github.io/vwork/articles/2026-12-24-ai-news-2.html</guid>
-      <pubDate>Thu, 24 Dec 2026 09:00:00 +0000</pubDate>
-      <description>AnthropicでAIエージェントが主導権を握る体制への移行や、Cloudflareが報告したAI悪用によるサイバー攻撃依頼の3,000%急増など、最新のAI動向とセキュリティリスクを解説します。</description>
     </item>
   </channel>
 </rss>

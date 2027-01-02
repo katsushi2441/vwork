@@ -20,6 +20,7 @@ Codex、Claude、Ollama、AIエージェント、OSS、自動化、GitHub活用�
 
 ## 2026年12月の記事（178本）
 
+- [Theで読む：AIベンダーロックインの回避戦略と、Simon Willisonが予測する2026年のLLM進化 01-02](2027-01-02-ai-news-3.html)
 - [TRELLIS.3の登場とソフトウェア需要の再定義、そして暗号資産規制の動向 01-02](2027-01-02-ai-news-2.html)
 - [Anthropicのメール変更不可問題とlocalhostの自動サブドメイン設定術 01-02](2027-01-02-ai-news.html)
 - [River-1-Baseの登場とCodex Desktopにおけるデータプライバシーの問題 01-01](2027-01-01-ai-news-4.html)
