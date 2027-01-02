@@ -24,7 +24,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 出てくる店は架空です。写真は、AIで作った場面を使っています。
 
-<!-- SHORT -->
+[![そのバナー、スマホの一覧で読めますか](https://kurage.exbridge.jp/thumbs/8072e088af727351.jpg)](https://kurage.exbridge.jp/kuragev.php?id=8072e088af727351#ref=vibeblog-banner-thumbnail)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 縮めた大きさは、掛け算1つ
 
