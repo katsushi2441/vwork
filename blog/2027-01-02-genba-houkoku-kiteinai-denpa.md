@@ -24,7 +24,9 @@ og_stat_note: "株式会社エクスブリッジ（名古屋）"
 
 そこで、現場の人がスマートフォンで写真と一言を送り、事務所では来ていない報告から見るシステムを作りました。名前は Kurage 現場報告です。この記事では、来ていない分の出し方と、電波の無い所での送り方を中心に書きます。例に出てくる「くらげ工務」と3つの現場は架空で、画面の写真はAIで作った絵です。
 
-<!-- SHORT -->
+[![現場の報告、来ていない1件に気づく](https://kurage.exbridge.jp/thumbs/b58eab3a5e0bea78.jpg)](https://kurage.exbridge.jp/kuragev.php?id=b58eab3a5e0bea78#ref=vibeblog-genba-houkoku)
+
+1分弱のショート動画でも、要点を紹介しています。
 
 ## 来るはずの報告を、先に持つ
 
