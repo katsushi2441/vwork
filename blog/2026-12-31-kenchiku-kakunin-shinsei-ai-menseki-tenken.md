@@ -8,6 +8,7 @@ head_keyword: "建築確認申請 AI"
 description: "建築確認申請の図面と書類づくりにAIをどう使うか。図面の画像から寸法を読ませず、CADの面積表から建ぺい率と容積率を規則で計算し、書類どうしの数字の食い違いを探す作りを、Pythonの例で説明します。条文はe-Gov法令APIから取り出し、建築士の確認はAIから押せない命令の設計にしました。確かめたことと、まだのことも書いています。"
 tags: [建築確認申請, 確認申請書, 建ぺい率, 容積率, 建築士, CAD, MCP, Claude Code, e-Gov, 電子書籍, Kurage]
 date: 2026-12-31
+modified: 2027-01-03
 layout: default
 permalink: /blog/2026-12-31-kenchiku-kakunin-shinsei-ai-menseki-tenken.html
 pickup: [業務システムの事例]
